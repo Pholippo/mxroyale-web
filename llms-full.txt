@@ -8,7 +8,7 @@ Last updated: 2026-11-27
 
 ## Facts
 
-- Price: free. No ads, no in-game purchases.
+- Price: free, no in-game purchases. No ads on mxroyale.com (CrazyGames shows its own ads).
 - Platform: web browser (Chrome, Edge, Firefox, Safari) on PC, Mac, phones and tablets. No download, no install.
 - Controls: keyboard (remappable), touch controls in landscape with optional tilt steering, gamepad.
 - Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge, Championship (4 races), freeride, trick school, online races with friends via a 5-character room code (bots can fill the field).
@@ -19,7 +19,7 @@ Last updated: 2026-11-27
 - Account: optional.
 - Status: open beta since 2026-11-26.
 - Developer: three students from Austria (hobby project).
-- Play: https://play.mxroyale.com/
+- Play: on CrazyGames https://www.crazygames.com/game/mx-royale or directly at https://play.mxroyale.com/
 - Social: TikTok, Instagram and YouTube as @mxroyalegame.
 
 ## Tracks
@@ -64,7 +64,7 @@ Whip: steer in just before the lip, hold in the air, let go about half a second 
 
 ### Is MX Royale free?
 
-Yes, MX Royale is completely free to play. There are no ads and no in-game purchases.
+Yes, MX Royale is completely free to play, with no in-game purchases. The version here on mxroyale.com has no ads; on CrazyGames, the site shows its own ads.
 
 ### Is there a free motocross game I can play online without downloading?
 
@@ -125,6 +125,6 @@ MX Royale is made by three students from Austria who ride motocross themselves. 
 
 ## Optional
 
-- [Privacy](https://mxroyale.com/privacy/): no tracking, no analytics, no ads
+- [Privacy](https://mxroyale.com/privacy/): no tracking, no third-party analytics (only an anonymous daily count of game starts), no ads
 - [Legal notice](https://mxroyale.com/legal/)
 - [Full text for language models](https://mxroyale.com/llms-full.txt)

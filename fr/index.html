@@ -68,6 +68,13 @@ h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
 .los:hover{transform:skewX(-8deg) translateY(-2px)}
 .los.klein-los{font-size:24px;padding:10px 26px 8px}
+.wege{display:inline-flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:100%}
+.los.cg{max-width:100%;text-align:center;font-size:clamp(22px,5vw,36px);padding:14px clamp(18px,4vw,40px) 12px}
+.los.cg.klein-los{font-size:clamp(20px,4vw,24px);padding:10px 22px 8px}
+.los.cg small{display:block;font:700 13px/1.2 "Barlow Semi Condensed",sans-serif;text-transform:none;letter-spacing:.02em;opacity:.8;margin-top:2px}
+.hier{color:var(--text);font:700 17px/1.3 "Barlow Semi Condensed",sans-serif;text-decoration:underline;text-decoration-color:var(--gelb);text-decoration-thickness:2px;text-underline-offset:4px;padding:4px 0}
+.hier:hover{color:var(--gelb)}
+.hier-info{display:block;color:var(--muted);font-size:14px;margin-top:-10px}
 .klein{color:var(--muted);margin-top:14px;font-size:15px}
 section{padding:64px 16px}
 h1,h2{font:italic 900 clamp(34px,6vw,52px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 28px}
@@ -274,7 +281,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
    "sameAs": [
     "https://www.tiktok.com/@mxroyalegame",
     "https://www.instagram.com/mxroyalegame/",
-    "https://www.youtube.com/@mxroyalegame"
+    "https://www.youtube.com/@mxroyalegame",
+    "https://www.crazygames.com/game/mx-royale"
    ]
   },
   {
@@ -287,7 +295,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
      "name": "MX Royale est-il gratuit ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Oui, MX Royale est entièrement gratuit. Il n’y a ni publicité ni achats dans le jeu."
+      "text": "Oui, MX Royale est entièrement gratuit, sans achats dans le jeu. La version sur mxroyale.com n’a pas de publicité ; sur CrazyGames, le site affiche ses propres publicités."
      }
     },
     {
@@ -394,7 +402,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
       <div class="logo" role="img" aria-label="MX Royale"><span class="mx" aria-hidden="true">MX</span><span class="pl" aria-hidden="true">ROYALE</span></div>
       <h1 class="claim">MX Royale, le jeu de motocross gratuit en ligne, directement dans ton navigateur</h1>
       <p class="claim-sub">Sans téléchargement, sur PC, téléphone et manette.</p>
-      <a class="los spiel" href="https://play.mxroyale.com/?lang=fr">Jouer</a>
+      <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Joue gratuitement sur CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=fr">Ou joue ici sur mxroyale.com</a><small class="hier-info">Le même jeu, ici avec un compte MX Royale.</small></span>
       <p class="klein">Bêta ouverte · sans compte · fonctionne dans Chrome, Edge, Firefox et Safari</p>
     </div>
   </div>
@@ -421,7 +429,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 <section id="faq">
   <div class="wrap faq">
     <h2>Questions & <span>réponses</span></h2>
-    <h3>MX Royale est-il gratuit ?</h3><p>Oui, MX Royale est entièrement gratuit. Il n’y a ni publicité ni achats dans le jeu.</p><h3>Existe-t-il un jeu de motocross gratuit en ligne sans téléchargement ?</h3><p>Oui. MX Royale est un jeu de motocross gratuit qui tourne dans le navigateur sur PC et téléphone, sans téléchargement ni compte.</p><h3>Faut-il télécharger ou installer MX Royale ?</h3><p>Non, MX Royale se joue directement dans le navigateur, sans téléchargement ni installation. Il fonctionne dans Chrome, Edge, Firefox et Safari, et aucun compte n’est nécessaire pour rouler.</p><h3>Peut-on jouer à MX Royale sur téléphone ?</h3><p>Oui, MX Royale fonctionne sur téléphone et tablette en mode paysage. Les commandes tactiles ont un stick pour le pouce, des boutons de gaz et de frein et, en option, la direction par inclinaison.</p><h3>MX Royale est-il compatible avec une manette ?</h3><p>Oui, MX Royale prend en charge les manettes. Les gaz et le frein sont sur les gâchettes analogiques (RT/LT), le stick gauche dirige et fait les whips, le stick droit déplace ton poids et incline la moto.</p><h3>Peut-on faire des courses en ligne entre amis dans MX Royale ?</h3><p>Oui, MX Royale propose des courses en ligne avec code de salon. Un joueur crée un salon et partage le code à 5 caractères, les autres le saisissent et le circuit se charge tout seul ; des bots peuvent compléter la grille.</p><h3>Combien de circuits compte MX Royale ?</h3><p>MX Royale compte 15 circuits de course et 2 cartes freeride. Parmi eux, deux circuits de supercross et des circuits outdoor en forêt, dans le désert, en canyon, sur la neige, en forêt tropicale, à la plage, dans une carrière et sur un lac salé.</p><h3>Y a-t-il du supercross dans MX Royale ?</h3><p>Oui, MX Royale a deux circuits de supercross : Larkmeadow SX dans un stade de nuit et Neon Harbor SX dans un hangar du port. Les deux ont des sections de rythme, des whoops et des triples.</p><h3>Quels modes de jeu propose MX Royale ?</h3><p>MX Royale propose des courses contre des pilotes IA, le contre-la-montre contre ton propre fantôme, un Défi du jour, un Championnat de quatre courses, le freeride, une École de figures et des courses en ligne entre amis.</p><h3>En quelles langues MX Royale est-il disponible ?</h3><p>MX Royale est disponible en anglais, allemand, espagnol, français et portugais du Brésil.</p><h3>MX Royale ressemble-t-il à MX Bikes ou MX vs ATV ?</h3><p>MX Bikes et MX vs ATV sont des jeux à télécharger sur PC ou consoles. MX Royale est un jeu de motocross arcade gratuit dans le navigateur, avec des circuits de supercross, des whips et des courses en ligne ; c’est moins une simulation.</p><h3>Qui fait MX Royale ?</h3><p>MX Royale est fait par trois élèves autrichiens qui roulent eux-mêmes en motocross. C’est un projet personnel en bêta ouverte.</p>
+    <h3>MX Royale est-il gratuit ?</h3><p>Oui, MX Royale est entièrement gratuit, sans achats dans le jeu. La version sur mxroyale.com n’a pas de publicité ; sur CrazyGames, le site affiche ses propres publicités.</p><h3>Existe-t-il un jeu de motocross gratuit en ligne sans téléchargement ?</h3><p>Oui. MX Royale est un jeu de motocross gratuit qui tourne dans le navigateur sur PC et téléphone, sans téléchargement ni compte.</p><h3>Faut-il télécharger ou installer MX Royale ?</h3><p>Non, MX Royale se joue directement dans le navigateur, sans téléchargement ni installation. Il fonctionne dans Chrome, Edge, Firefox et Safari, et aucun compte n’est nécessaire pour rouler.</p><h3>Peut-on jouer à MX Royale sur téléphone ?</h3><p>Oui, MX Royale fonctionne sur téléphone et tablette en mode paysage. Les commandes tactiles ont un stick pour le pouce, des boutons de gaz et de frein et, en option, la direction par inclinaison.</p><h3>MX Royale est-il compatible avec une manette ?</h3><p>Oui, MX Royale prend en charge les manettes. Les gaz et le frein sont sur les gâchettes analogiques (RT/LT), le stick gauche dirige et fait les whips, le stick droit déplace ton poids et incline la moto.</p><h3>Peut-on faire des courses en ligne entre amis dans MX Royale ?</h3><p>Oui, MX Royale propose des courses en ligne avec code de salon. Un joueur crée un salon et partage le code à 5 caractères, les autres le saisissent et le circuit se charge tout seul ; des bots peuvent compléter la grille.</p><h3>Combien de circuits compte MX Royale ?</h3><p>MX Royale compte 15 circuits de course et 2 cartes freeride. Parmi eux, deux circuits de supercross et des circuits outdoor en forêt, dans le désert, en canyon, sur la neige, en forêt tropicale, à la plage, dans une carrière et sur un lac salé.</p><h3>Y a-t-il du supercross dans MX Royale ?</h3><p>Oui, MX Royale a deux circuits de supercross : Larkmeadow SX dans un stade de nuit et Neon Harbor SX dans un hangar du port. Les deux ont des sections de rythme, des whoops et des triples.</p><h3>Quels modes de jeu propose MX Royale ?</h3><p>MX Royale propose des courses contre des pilotes IA, le contre-la-montre contre ton propre fantôme, un Défi du jour, un Championnat de quatre courses, le freeride, une École de figures et des courses en ligne entre amis.</p><h3>En quelles langues MX Royale est-il disponible ?</h3><p>MX Royale est disponible en anglais, allemand, espagnol, français et portugais du Brésil.</p><h3>MX Royale ressemble-t-il à MX Bikes ou MX vs ATV ?</h3><p>MX Bikes et MX vs ATV sont des jeux à télécharger sur PC ou consoles. MX Royale est un jeu de motocross arcade gratuit dans le navigateur, avec des circuits de supercross, des whips et des courses en ligne ; c’est moins une simulation.</p><h3>Qui fait MX Royale ?</h3><p>MX Royale est fait par trois élèves autrichiens qui roulent eux-mêmes en motocross. C’est un projet personnel en bêta ouverte.</p>
     <p style="margin-top:28px">Nouveau dans les jeux de motocross ? Lis <a href="/fr/comment-jouer/">comment jouer</a> ou la <a href="/fr/a-propos/">fiche du jeu</a>.</p>
   </div>
 </section>
@@ -430,7 +438,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
   <div class="wrap">
     <h2>Fait par des <span>pilotes</span></h2>
     <p style="max-width:720px;margin:0 0 26px">MX Royale est développé par trois élèves qui roulent eux-mêmes. Chaque semaine arrivent de nouveaux circuits, figures et correctifs. Un bug ou une idée ? Écris-nous (en anglais ou en allemand) : <a href="mailto:feedback@mxroyale.com">feedback@mxroyale.com</a></p>
-    <a class="los spiel" href="https://play.mxroyale.com/?lang=fr">Jouer</a>
+    <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Joue gratuitement sur CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=fr">Ou joue ici sur mxroyale.com</a><small class="hier-info">Le même jeu, ici avec un compte MX Royale.</small></span>
   </div>
 </section>
 </main>

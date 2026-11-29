@@ -25,6 +25,10 @@ from texte import PFAD, FAQ, TX, TRACK_TX, DIFF_INTL, TYP_INTL, BILD_ALT, IN_MX,
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://mxroyale.com'
 PLAY = 'https://play.mxroyale.com/'
+# CRAZYGAMES (29.11.2026): Haupt-Spielweg = CrazyGames (Spieler dort zählen ins Portal-Ranking); eigene Version als zweiter Weg.
+# UTM-Parameter schaden nicht und machen den Weg in fremden Statistiken erkennbar.
+CG = 'https://www.crazygames.com/game/mx-royale'
+CG_UTM = '?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button'  # schon HTML-maskiert (nur in href)
 STAND = '2026-11-27'
 BETA = '2026-11-26'  # Start der offenen Beta (datePublished)
 STAND_TXT = {'en': '27 November 2026', 'de': '27. November 2026', 'es': '27 de noviembre de 2026',
@@ -193,6 +197,13 @@ h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
 .los:hover{transform:skewX(-8deg) translateY(-2px)}
 .los.klein-los{font-size:24px;padding:10px 26px 8px}
+.wege{display:inline-flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:100%}
+.los.cg{max-width:100%;text-align:center;font-size:clamp(22px,5vw,36px);padding:14px clamp(18px,4vw,40px) 12px}
+.los.cg.klein-los{font-size:clamp(20px,4vw,24px);padding:10px 22px 8px}
+.los.cg small{display:block;font:700 13px/1.2 "Barlow Semi Condensed",sans-serif;text-transform:none;letter-spacing:.02em;opacity:.8;margin-top:2px}
+.hier{color:var(--text);font:700 17px/1.3 "Barlow Semi Condensed",sans-serif;text-decoration:underline;text-decoration-color:var(--gelb);text-decoration-thickness:2px;text-underline-offset:4px;padding:4px 0}
+.hier:hover{color:var(--gelb)}
+.hier-info{display:block;color:var(--muted);font-size:14px;margin-top:-10px}
 .klein{color:var(--muted);margin-top:14px;font-size:15px}
 section{padding:64px 16px}
 h1,h2{font:italic 900 clamp(34px,6vw,52px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 28px}
@@ -268,7 +279,10 @@ def tx(lang, key, **mehr):
 
 
 def ride(lang, extra=''):
-    return f'<a class="los spiel{extra}" href="{PLAY}{PLAY_Q[lang]}">{TX[lang]["ride"]}</a>'
+    """Spielwege: groß CrazyGames (Haupt-Weg), darunter kleiner die eigene Version (a.spiel → SCRIPT setzt die Adresse)."""
+    return (f'<span class="wege"><a class="los cg{extra}" href="{CG}{CG_UTM}" rel="noopener">{TX[lang]["ride_cg"]}</a>'
+            f'<a class="hier spiel" href="{PLAY}{PLAY_Q[lang]}">{TX[lang]["ride_hier"]}</a>'
+            f'<small class="hier-info">{TX[lang]["ride_hier_info"]}</small></span>')
 
 
 def sprachlinks(lang, pfad, lang_codes=True):
@@ -398,7 +412,7 @@ def videogame(lang):
         'isAccessibleForFree': True,
         'datePublished': BETA,
         'publisher': {'@id': SITE + '/#org'}, 'author': {'@id': SITE + '/#org'},
-        'sameAs': SOCIAL,
+        'sameAs': SOCIAL + [CG],
     }
 
 
@@ -753,7 +767,7 @@ def robots():
 
 
 def llms(voll):
-    fakten = f"""- Price: free. No ads, no in-game purchases.
+    fakten = f"""- Price: free, no in-game purchases. No ads on mxroyale.com (CrazyGames shows its own ads).
 - Platform: web browser (Chrome, Edge, Firefox, Safari) on PC, Mac, phones and tablets. No download, no install.
 - Controls: keyboard (remappable), touch controls in landscape with optional tilt steering, gamepad.
 - Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge, Championship (4 races), freeride, trick school, online races with friends via a 5-character room code (bots can fill the field).
@@ -764,7 +778,7 @@ def llms(voll):
 - Account: optional.
 - Status: open beta since {BETA}.
 - Developer: three students from Austria (hobby project).
-- Play: {PLAY}
+- Play: on CrazyGames {CG} or directly at {PLAY}
 - Social: TikTok, Instagram and YouTube as @mxroyalegame."""
     weitere = '\n'.join(
         f'- [{TX[l]["lang_name"]} – {TX[l]["home"]}]({SITE}{PFAD[l]["home"]}), [{TX[l]["nav_tracks"]}]({SITE}{PFAD[l]["tracks"]}), '
@@ -783,7 +797,7 @@ def llms(voll):
 
 ## Optional
 
-- [Privacy]({SITE}/privacy/): no tracking, no analytics, no ads
+- [Privacy]({SITE}/privacy/): no tracking, no third-party analytics (only an anonymous daily count of game starts), no ads
 - [Legal notice]({SITE}/legal/)
 - [Full text for language models]({SITE}/llms-full.txt)
 """

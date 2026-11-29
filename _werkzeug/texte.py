@@ -157,7 +157,7 @@ TRACK_TX = {
 FAQ = {
     'en': [
         ('Is MX Royale free?',
-         'Yes, MX Royale is completely free to play. There are no ads and no in-game purchases.'),
+         'Yes, MX Royale is completely free to play, with no in-game purchases. The version here on mxroyale.com has no ads; on CrazyGames, the site shows its own ads.'),
         ('Is there a free motocross game I can play online without downloading?',
          'Yes. MX Royale is a free motocross and dirt bike game that runs in the browser on PC and phones, with no download and no account.'),
         ('Do I need to download or install MX Royale?',
@@ -183,7 +183,7 @@ FAQ = {
     ],
     'de': [
         ('Ist MX Royale kostenlos?',
-         'Ja, MX Royale ist komplett kostenlos. Es gibt keine Werbung und keine In-Game-Käufe.'),
+         'Ja, MX Royale ist komplett kostenlos, ohne In-Game-Käufe. Die Version hier auf mxroyale.com hat keine Werbung; auf CrazyGames zeigt die Seite ihre eigene Werbung.'),
         ('Gibt es ein kostenloses Motocross-Spiel, das man online ohne Download spielen kann?',
          'Ja. MX Royale ist ein kostenloses Motocross- und Dirt-Bike-Spiel, das im Browser am PC und am Handy läuft, ohne Download und ohne Konto.'),
         ('Muss ich MX Royale herunterladen oder installieren?',
@@ -209,7 +209,7 @@ FAQ = {
     ],
     'es': [
         ('¿MX Royale es gratis?',
-         'Sí, MX Royale es completamente gratis. No tiene anuncios ni compras dentro del juego.'),
+         'Sí, MX Royale es completamente gratis, sin compras dentro del juego. La versión de mxroyale.com no tiene anuncios; en CrazyGames, la página muestra sus propios anuncios.'),
         ('¿Hay un juego de motocross gratis para jugar online sin descargar?',
          'Sí. MX Royale es un juego de motocross gratis que funciona en el navegador de PC y celular, sin descargas y sin cuenta.'),
         ('¿Tengo que descargar o instalar MX Royale?',
@@ -235,7 +235,7 @@ FAQ = {
     ],
     'fr': [
         ('MX Royale est-il gratuit ?',
-         'Oui, MX Royale est entièrement gratuit. Il n’y a ni publicité ni achats dans le jeu.'),
+         'Oui, MX Royale est entièrement gratuit, sans achats dans le jeu. La version sur mxroyale.com n’a pas de publicité ; sur CrazyGames, le site affiche ses propres publicités.'),
         ('Existe-t-il un jeu de motocross gratuit en ligne sans téléchargement ?',
          'Oui. MX Royale est un jeu de motocross gratuit qui tourne dans le navigateur sur PC et téléphone, sans téléchargement ni compte.'),
         ('Faut-il télécharger ou installer MX Royale ?',
@@ -261,7 +261,7 @@ FAQ = {
     ],
     'pt': [
         ('MX Royale é grátis?',
-         'Sim, MX Royale é totalmente grátis. Não tem anúncios nem compras dentro do jogo.'),
+         'Sim, MX Royale é totalmente grátis, sem compras dentro do jogo. A versão no mxroyale.com não tem anúncios; no CrazyGames, o site mostra os próprios anúncios.'),
         ('Existe um jogo de motocross grátis para jogar online sem baixar?',
          'Sim. MX Royale é um jogo de motocross grátis que roda no navegador do PC e do celular, sem download e sem conta.'),
         ('Preciso baixar ou instalar MX Royale?',
@@ -291,7 +291,7 @@ FAQ = {
 TX = {}
 
 TX['en'] = dict(
-    lang_name='English', ride='Ride now', nav_tracks='Tracks', nav_how='How to play', nav_about='About', nav_press='Press & creators',
+    lang_name='English', ride='Ride now', ride_cg='Play free on CrazyGames', ride_hier='Or play here on mxroyale.com', ride_hier_info='Same game – here with MX Royale accounts.', nav_tracks='Tracks', nav_how='How to play', nav_about='About', nav_press='Press & creators',
     legal='Legal notice', privacy='Privacy', home='Home', foot_social='Follow us', locale='en_US',
     nav_aria='Main', lang_aria='Language', skip='Skip to content', foot_claim='Free motocross game in your browser.',
     og_alt='MX Royale – motocross game in the browser', track_alt='track in MX Royale',
@@ -333,7 +333,7 @@ TX['en'] = dict(
     how_desc='How to play the free motocross game MX Royale: keyboard, phone and controller controls, how to whip, scrub and pop, plus tips for faster laps.',
     how_crumb='How to play',
     how_html="""
-<p class="lead">MX Royale is easy to start and hard to master. Press <b>Ride now</b>, pick a track and go – the game runs in your browser on PC, Mac, phone or tablet. This page explains the controls for keyboard, phone and controller, and how whips, scrubs and the gate start work.</p>
+<p class="lead">MX Royale is easy to start and hard to master. Press <b>Play free on CrazyGames</b>, pick a track and go – the game runs in your browser on PC, Mac, phone or tablet. This page explains the controls for keyboard, phone and controller, and how whips, scrubs and the gate start work.</p>
 {ride}
 <h2>Keyboard</h2>
 <div class="tabelle"><table>
@@ -413,7 +413,7 @@ TX['en'] = dict(
 )
 
 TX['de'] = dict(
-    lang_name='Deutsch', ride='Jetzt fahren', nav_tracks='Strecken', nav_how='Anleitung', nav_about='Über das Spiel', nav_press='Presse & Creator',
+    lang_name='Deutsch', ride='Jetzt fahren', ride_cg='Gratis auf CrazyGames spielen', ride_hier='Oder direkt hier auf mxroyale.com spielen', ride_hier_info='Gleiches Spiel – hier mit MX-Royale-Konto.', nav_tracks='Strecken', nav_how='Anleitung', nav_about='Über das Spiel', nav_press='Presse & Creator',
     legal='Impressum', privacy='Datenschutz', home='Start', foot_social='Folg uns', locale='de_DE',
     nav_aria='Hauptmenü', lang_aria='Sprache', skip='Zum Inhalt', foot_claim='Gratis Motocross-Spiel im Browser.',
     og_alt='MX Royale – Motocross-Spiel im Browser', track_alt='Strecke in MX Royale',
@@ -452,7 +452,7 @@ TX['de'] = dict(
     how_desc='So spielst du das Motocross Browserspiel MX Royale: Steuerung für Tastatur, Handy und Controller, Whip, Scrub, Pop und Tipps für schnellere Runden.',
     how_crumb='Anleitung',
     how_html="""
-<p class="lead">MX Royale ist schnell gelernt und schwer zu meistern. Auf <b>Jetzt fahren</b> tippen, Strecke wählen, los – das Spiel läuft im Browser am PC, Mac, Handy oder Tablet. Hier steht die Steuerung für Tastatur, Handy und Controller und wie Whips, Scrubs und der Gatterstart gehen.</p>
+<p class="lead">MX Royale ist schnell gelernt und schwer zu meistern. Auf <b>Gratis auf CrazyGames spielen</b> tippen, Strecke wählen, los – das Spiel läuft im Browser am PC, Mac, Handy oder Tablet. Hier steht die Steuerung für Tastatur, Handy und Controller und wie Whips, Scrubs und der Gatterstart gehen.</p>
 {ride}
 <h2>Tastatur</h2>
 <div class="tabelle"><table>
@@ -531,7 +531,7 @@ TX['de'] = dict(
 )
 
 TX['es'] = dict(
-    lang_name='Español', ride='Jugar ahora', nav_tracks='Pistas', nav_how='Cómo jugar', nav_about='Acerca de', nav_press='Prensa y creadores',
+    lang_name='Español', ride='Jugar ahora', ride_cg='Juega gratis en CrazyGames', ride_hier='O juega aquí en mxroyale.com', ride_hier_info='El mismo juego, aquí con cuenta de MX Royale.', nav_tracks='Pistas', nav_how='Cómo jugar', nav_about='Acerca de', nav_press='Prensa y creadores',
     legal='Aviso legal', privacy='Privacidad', home='Inicio', foot_social='Síguenos', locale='es_LA',
     nav_aria='Principal', lang_aria='Idioma', skip='Ir al contenido', foot_claim='Juego de motocross gratis en tu navegador.',
     og_alt='MX Royale – juego de motocross en el navegador', track_alt='pista en MX Royale',
@@ -570,7 +570,7 @@ TX['es'] = dict(
     how_desc='Cómo jugar el juego de motocross gratis MX Royale: controles de teclado, celular y control, cómo hacer whip, scrub y pop, y consejos para ir más rápido.',
     how_crumb='Cómo jugar',
     how_html="""
-<p class="lead">MX Royale es fácil de empezar y difícil de dominar. Toca <b>Jugar ahora</b>, elige una pista y arranca: el juego funciona en el navegador de tu PC, Mac, celular o tablet. Aquí te explicamos los controles de teclado, celular y control, y cómo funcionan los whips, los scrubs y la largada desde la reja.</p>
+<p class="lead">MX Royale es fácil de empezar y difícil de dominar. Toca <b>Juega gratis en CrazyGames</b>, elige una pista y arranca: el juego funciona en el navegador de tu PC, Mac, celular o tablet. Aquí te explicamos los controles de teclado, celular y control, y cómo funcionan los whips, los scrubs y la largada desde la reja.</p>
 {ride}
 <h2>Teclado</h2>
 <div class="tabelle"><table>
@@ -649,7 +649,7 @@ TX['es'] = dict(
 )
 
 TX['fr'] = dict(
-    lang_name='Français', ride='Jouer', nav_tracks='Circuits', nav_how='Comment jouer', nav_about='À propos', nav_press='Presse & créateurs',
+    lang_name='Français', ride='Jouer', ride_cg='Joue gratuitement sur CrazyGames', ride_hier='Ou joue ici sur mxroyale.com', ride_hier_info='Le même jeu, ici avec un compte MX Royale.', nav_tracks='Circuits', nav_how='Comment jouer', nav_about='À propos', nav_press='Presse & créateurs',
     legal='Mentions légales', privacy='Confidentialité', home='Accueil', foot_social='Suis-nous', locale='fr_FR',
     nav_aria='Menu principal', lang_aria='Langue', skip='Aller au contenu', foot_claim='Jeu de motocross gratuit dans ton navigateur.',
     og_alt='MX Royale – jeu de motocross dans le navigateur', track_alt='circuit dans MX Royale',
@@ -688,7 +688,7 @@ TX['fr'] = dict(
     how_desc='Comment jouer au jeu de motocross gratuit MX Royale : commandes clavier, téléphone et manette, whip, scrub et pop, et astuces pour des tours plus rapides.',
     how_crumb='Comment jouer',
     how_html="""
-<p class="lead">MX Royale est facile à prendre en main et difficile à maîtriser. Appuie sur <b>Jouer</b>, choisis un circuit et c’est parti : le jeu tourne dans le navigateur sur PC, Mac, téléphone ou tablette. Cette page explique les commandes au clavier, sur téléphone et à la manette, et comment marchent les whips, les scrubs et le départ derrière la grille.</p>
+<p class="lead">MX Royale est facile à prendre en main et difficile à maîtriser. Appuie sur <b>Joue gratuitement sur CrazyGames</b>, choisis un circuit et c’est parti : le jeu tourne dans le navigateur sur PC, Mac, téléphone ou tablette. Cette page explique les commandes au clavier, sur téléphone et à la manette, et comment marchent les whips, les scrubs et le départ derrière la grille.</p>
 {ride}
 <h2>Clavier</h2>
 <div class="tabelle"><table>
@@ -767,7 +767,7 @@ TX['fr'] = dict(
 )
 
 TX['pt'] = dict(
-    lang_name='Português', ride='Jogar agora', nav_tracks='Pistas', nav_how='Como jogar', nav_about='Sobre', nav_press='Imprensa e criadores',
+    lang_name='Português', ride='Jogar agora', ride_cg='Jogue grátis no CrazyGames', ride_hier='Ou jogue aqui no mxroyale.com', ride_hier_info='O mesmo jogo, aqui com conta MX Royale.', nav_tracks='Pistas', nav_how='Como jogar', nav_about='Sobre', nav_press='Imprensa e criadores',
     legal='Aviso legal', privacy='Privacidade', home='Início', foot_social='Siga a gente', locale='pt_BR',
     nav_aria='Principal', lang_aria='Idioma', skip='Ir para o conteúdo', foot_claim='Jogo de motocross grátis no seu navegador.',
     og_alt='MX Royale – jogo de motocross no navegador', track_alt='pista no MX Royale',
@@ -806,7 +806,7 @@ TX['pt'] = dict(
     how_desc='Como jogar o jogo de motocross grátis MX Royale: controles de teclado, celular e controle, como fazer whip, scrub e pop, e dicas para voltas mais rápidas.',
     how_crumb='Como jogar',
     how_html="""
-<p class="lead">MX Royale é fácil de começar e difícil de dominar. Toque em <b>Jogar agora</b>, escolha uma pista e acelere: o jogo roda no navegador do PC, Mac, celular ou tablet. Esta página explica os controles de teclado, celular e controle, e como funcionam o whip, o scrub e a largada no gate.</p>
+<p class="lead">MX Royale é fácil de começar e difícil de dominar. Toque em <b>Jogue grátis no CrazyGames</b>, escolha uma pista e acelere: o jogo roda no navegador do PC, Mac, celular ou tablet. Esta página explica os controles de teclado, celular e controle, e como funcionam o whip, o scrub e a largada no gate.</p>
 {ride}
 <h2>Teclado</h2>
 <div class="tabelle"><table>
