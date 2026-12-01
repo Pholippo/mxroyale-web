@@ -125,6 +125,6 @@ MX Royale is made by three students from Austria who ride motocross themselves. 
 
 ## Optional
 
-- [Privacy](https://mxroyale.com/privacy/): no tracking, no third-party analytics (only an anonymous daily count of game starts), no ads
+- [Privacy](https://mxroyale.com/privacy/): no cross-site tracking, no third-party analytics (only anonymous game statistics without IDs), no ads on mxroyale.com
 - [Legal notice](https://mxroyale.com/legal/)
 - [Full text for language models](https://mxroyale.com/llms-full.txt)
