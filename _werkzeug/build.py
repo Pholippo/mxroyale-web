@@ -797,7 +797,7 @@ def llms(voll):
 
 ## Optional
 
-- [Privacy]({SITE}/privacy/): no tracking, no third-party analytics (only an anonymous daily count of game starts), no ads
+- [Privacy]({SITE}/privacy/): no cross-site tracking, no third-party analytics (only anonymous game statistics without IDs), no ads on mxroyale.com
 - [Legal notice]({SITE}/legal/)
 - [Full text for language models]({SITE}/llms-full.txt)
 """
