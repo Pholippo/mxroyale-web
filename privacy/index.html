@@ -70,7 +70,9 @@
     <li><b>Leaderboard on CrazyGames:</b> if you are signed in with CrazyGames, your CrazyGames username and your best lap
         (time, track, riding aids and the ride data of the lap for the ghost) are sent to our server. CrazyGames confirms your
         account with a signed token; we store only a one-way hash of your CrazyGames user ID, never the ID itself. Guests are
-        not listed.</li>
+        not listed. For the daily leaderboard of the daily track we store per day only the time, riding aids and the hash (no
+        ride data); daily lists are deleted after 30 days. The lists show only your CrazyGames username – please don’t use your
+        real name there.</li>
     <li><b>Abuse protection:</b> to rate-limit requests the server keeps IP addresses briefly in memory without storing
         them permanently.</li>
   </ul>
