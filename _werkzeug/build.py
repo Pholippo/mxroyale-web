@@ -264,6 +264,108 @@ SCRIPT = """<script>
     .catch(function () {}).then(function () { if (sofort) location.replace(SPIEL + (location.search || Q)); });
 </script>"""
 
+# SOCIAL-LINKS (01.12.2026): Kurz-Links /tt /yt /ig /x /dc → Startseite mit ?von=<code>. Das Skript merkt sich die Quelle
+# für die Sitzung, hängt sie an den CrazyGames-Knopf (utm_source) und den Link zur eigenen Version (?von=) und meldet Klicks
+# anonym an den Zähler von play.mxroyale.com (sendBeacon, text/plain → keine Vorabfrage). Team-Geräte (/team/) zählen als Test.
+# Gesendet werden nur: Ereignis, Gerät (handy|desktop), Quelle (Kurz-Code oder Host der Herkunftsseite). Keine Kennung.
+KURZLINKS = {'tt': 'tiktok', 'yt': 'youtube', 'ig': 'instagram', 'x': 'x', 'dc': 'discord'}
+ZAEHLER_URL = 'https://play.mxroyale.com/api/zaehler'
+ZAEHL_JS = """<script>
+(function () {
+  var Z = '""" + ZAEHLER_URL + """', s = function (f) { try { return f(); } catch (e) { return null; } };
+  var p = new URLSearchParams(location.search), sauber = function (v) { v = (v || '').trim().toLowerCase(); return /^[a-z0-9._-]{1,30}$/.test(v) ? v : ''; };
+  var t = p.get('team');
+  if (t === 'an' || t === 'aus') {
+    s(function () { t === 'an' ? localStorage.setItem('mx.team', '1') : localStorage.removeItem('mx.team'); });
+    document.cookie = 'mx_team=' + (t === 'an' ? '1; Max-Age=63072000' : '; Max-Age=0') + '; Path=/; Domain=mxroyale.com; SameSite=Lax; Secure';
+  }
+  var team = s(function () { return localStorage.getItem('mx.team') === '1'; }) || /(^|;\\s*)mx_team=1(;|$)/.test(document.cookie);
+  if (team && !/(^|;\\s*)mx_team=1(;|$)/.test(document.cookie)) document.cookie = 'mx_team=1; Max-Age=63072000; Path=/; Domain=mxroyale.com; SameSite=Lax; Secure';
+  var von = sauber(p.get('von') || p.get('utm_source'));
+  if (von) s(function () { sessionStorage.setItem('mx.von', von); }); else von = sauber(s(function () { return sessionStorage.getItem('mx.von'); }));
+  var ref = s(function () { return document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; }) || '';
+  if (!/(^|\\.)mxroyale\\.com$/.test(ref)) s(function () { if (sessionStorage.getItem('mx.ref') === null) sessionStorage.setItem('mx.ref', ref); });
+  var herkunft = s(function () { return sessionStorage.getItem('mx.ref'); }); if (herkunft === null) herkunft = ref;
+  var test = team || /[?&]zaehler=test(&|$)/.test(location.search);
+  var handy = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+  window.mxZaehle = function (ereignis) {
+    if (!test && (navigator.webdriver || /bot|crawl|spider|slurp|preview/i.test(navigator.userAgent))) return;
+    var b =JSON.stringify({ ereignis: ereignis, geraet: handy ? 'handy' : 'desktop', quelle: herkunft.slice(0, 100), von: von || undefined, test: test || undefined });
+    s(function () { if (!(navigator.sendBeacon && navigator.sendBeacon(Z, new Blob([b], { type: 'text/plain' })))) fetch(Z, { method: 'POST', body: b, mode: 'no-cors', keepalive: true, credentials: 'include' }); });
+  };
+  function mitVon(a, cg) {
+    if (!von) return;
+    var name = { tt: 'tiktok', yt: 'youtube', ig: 'instagram', dc: 'discord' }[von] || von;
+    if (cg) a.href = a.href.replace(/[?].*$/, '') + '?utm_source=' + encodeURIComponent(name) +'&utm_medium=social&utm_campaign=mxroyale_link';
+    else if (!/[?&]von=/.test(a.href)) a.href += (a.href.indexOf('?') < 0 ? '?' : '&') + 'von=' + encodeURIComponent(von);
+  }
+  function wege() {
+    document.querySelectorAll('a.cg').forEach(function (a) {
+      mitVon(a, true);
+      a.addEventListener('click', function () { mitVon(a, true); window.mxZaehle('cg_klick'); });
+    });
+    document.querySelectorAll('a.spiel').forEach(function (a) {
+      a.addEventListener('click', function () { mitVon(a, false); window.mxZaehle('hier_klick'); });
+    });
+  }
+  window.mxWege = wege;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wege); else wege();
+})();
+</script>"""
+
+
+def kurzlink_seite(code, name):
+    """Kurz-Link mxroyale.com/<code>/: zählt „kurzlink“ (Quelle = code) und leitet auf die Startseite mit ?von=<code>."""
+    ziel = f'/?von={code}'
+    js = ZAEHL_JS.replace("var p = new URLSearchParams(location.search)", "var p = new URLSearchParams('?von=" + code + "' + location.search.replace(/^[?]/, '&'))")
+    assert js != ZAEHL_JS
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MX Royale</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{SITE}/">
+<meta http-equiv="refresh" content="1; url={ziel}">
+{js}
+<script>window.mxZaehle('kurzlink'); location.replace('{ziel}' + location.search.replace(/^[?]/, '&') + location.hash);</script>
+</head>
+<body style="background:#15130f;color:#f4efe4;font:600 18px system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0">
+<a href="{ziel}" style="color:#f2b632">MX Royale – free motocross game ({name})</a>
+</body>
+</html>
+"""
+
+
+def team_seite():
+    """/team/: setzt den Team-Merker (localStorage + Cookie mx_team=1 für *.mxroyale.com) → Zähler/Herkunft zählen das Gerät als Test."""
+    return """<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MX Royale – Team-Gerät</title>
+<meta name="robots" content="noindex, nofollow">
+<script>if (!/[?&]team=/.test(location.search)) history.replaceState(null, '', '?team=' + (/[?&]aus(&|=|$)/.test(location.search) ? 'aus' : 'an'));</script>
+""" + ZAEHL_JS + """
+</head>
+<body style="background:#15130f;color:#f4efe4;font:500 18px/1.5 system-ui,sans-serif;max-width:520px;margin:0 auto;padding:32px 16px">
+<h1 style="color:#f2b632;font-size:26px">MX Royale – Team-Gerät</h1>
+<p id="st">…</p>
+<p>Gilt für mxroyale.com, play.mxroyale.com und tester.mxroyale.com in <b>diesem Browser</b>. Spielstarts, Klicks, Runden und Konten
+von diesem Gerät landen im Zähler als „test“ und verfälschen die echten Zahlen nicht.</p>
+<p><a id="los" style="color:#f2b632" href="https://play.mxroyale.com/?team=an">Weiter ins Spiel</a> ·
+<a style="color:#9a927f" href="/team/?team=aus">Markierung entfernen</a></p>
+<script>
+  var an = /(^|;\\s*)mx_team=1(;|$)/.test(document.cookie);
+  document.getElementById('st').textContent = an ? '✅ Dieses Gerät ist als Team markiert.' : 'Markierung ist AUS – dieses Gerät zählt wieder normal.';
+  if (!an) document.getElementById('los').href = 'https://play.mxroyale.com/?team=aus';
+</script>
+</body>
+</html>
+"""
+
 
 def ctx(lang, **mehr):
     p = PFAD[lang]
@@ -373,6 +475,7 @@ def seite(lang, pfad, titel, desc, body, ld, og_titel=None, preload='', og_bild=
 {body}
 {footer(lang, pfad)}
 {SCRIPT % PLAY_Q[lang]}
+{ZAEHL_JS}
 </body>
 </html>
 """
@@ -896,6 +999,9 @@ def main():
         import xml.dom.minidom
         xml.dom.minidom.parse(os.path.join(ROOT, feed_url(lang).lstrip('/')))
     pruefe_hreflang(seiten)
+    for code, name in KURZLINKS.items():  # SOCIAL-LINKS: nicht in die Sitemap (noindex)
+        gebaut.append(schreibe(f'/{code}/', kurzlink_seite(code, name)))
+    gebaut.append(schreibe('/team/', team_seite()))
     gebaut.append(schreibe('sitemap.xml', sitemap()))
     gebaut.append(schreibe('robots.txt', robots()))
     gebaut.append(schreibe('llms.txt', llms(False)))

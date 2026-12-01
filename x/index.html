@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MX Royale</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mxroyale.com/">
+<meta http-equiv="refresh" content="1; url=/?von=x">
+<script>
+(function () {
+  var Z = 'https://play.mxroyale.com/api/zaehler', s = function (f) { try { return f(); } catch (e) { return null; } };
+  var p = new URLSearchParams('?von=x' + location.search.replace(/^[?]/, '&')), sauber = function (v) { v = (v || '').trim().toLowerCase(); return /^[a-z0-9._-]{1,30}$/.test(v) ? v : ''; };
+  var t = p.get('team');
+  if (t === 'an' || t === 'aus') {
+    s(function () { t === 'an' ? localStorage.setItem('mx.team', '1') : localStorage.removeItem('mx.team'); });
+    document.cookie = 'mx_team=' + (t === 'an' ? '1; Max-Age=63072000' : '; Max-Age=0') + '; Path=/; Domain=mxroyale.com; SameSite=Lax; Secure';
+  }
+  var team = s(function () { return localStorage.getItem('mx.team') === '1'; }) || /(^|;\s*)mx_team=1(;|$)/.test(document.cookie);
+  if (team && !/(^|;\s*)mx_team=1(;|$)/.test(document.cookie)) document.cookie = 'mx_team=1; Max-Age=63072000; Path=/; Domain=mxroyale.com; SameSite=Lax; Secure';
+  var von = sauber(p.get('von') || p.get('utm_source'));
+  if (von) s(function () { sessionStorage.setItem('mx.von', von); }); else von = sauber(s(function () { return sessionStorage.getItem('mx.von'); }));
+  var ref = s(function () { return document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; }) || '';
+  if (!/(^|\.)mxroyale\.com$/.test(ref)) s(function () { if (sessionStorage.getItem('mx.ref') === null) sessionStorage.setItem('mx.ref', ref); });
+  var herkunft = s(function () { return sessionStorage.getItem('mx.ref'); }); if (herkunft === null) herkunft = ref;
+  var test = team || /[?&]zaehler=test(&|$)/.test(location.search);
+  var handy = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+  window.mxZaehle = function (ereignis) {
+    if (!test && (navigator.webdriver || /bot|crawl|spider|slurp|preview/i.test(navigator.userAgent))) return;
+    var b =JSON.stringify({ ereignis: ereignis, geraet: handy ? 'handy' : 'desktop', quelle: herkunft.slice(0, 100), von: von || undefined, test: test || undefined });
+    s(function () { if (!(navigator.sendBeacon && navigator.sendBeacon(Z, new Blob([b], { type: 'text/plain' })))) fetch(Z, { method: 'POST', body: b, mode: 'no-cors', keepalive: true, credentials: 'include' }); });
+  };
+  function mitVon(a, cg) {
+    if (!von) return;
+    var name = { tt: 'tiktok', yt: 'youtube', ig: 'instagram', dc: 'discord' }[von] || von;
+    if (cg) a.href = a.href.replace(/[?].*$/, '') + '?utm_source=' + encodeURIComponent(name) +'&utm_medium=social&utm_campaign=mxroyale_link';
+    else if (!/[?&]von=/.test(a.href)) a.href += (a.href.indexOf('?') < 0 ? '?' : '&') + 'von=' + encodeURIComponent(von);
+  }
+  function wege() {
+    document.querySelectorAll('a.cg').forEach(function (a) {
+      mitVon(a, true);
+      a.addEventListener('click', function () { mitVon(a, true); window.mxZaehle('cg_klick'); });
+    });
+    document.querySelectorAll('a.spiel').forEach(function (a) {
+      a.addEventListener('click', function () { mitVon(a, false); window.mxZaehle('hier_klick'); });
+    });
+  }
+  window.mxWege = wege;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wege); else wege();
+})();
+</script>
+<script>window.mxZaehle('kurzlink'); location.replace('/?von=x' + location.search.replace(/^[?]/, '&') + location.hash);</script>
+</head>
+<body style="background:#15130f;color:#f4efe4;font:600 18px system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0">
+<a href="/?von=x" style="color:#f2b632">MX Royale – free motocross game (x)</a>
+</body>
+</html>
