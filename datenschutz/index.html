@@ -24,11 +24,12 @@
 <main>
   <p><a href="../">← MX Royale</a></p>
   <h1>Datenschutz</h1>
-  <p class="klein">Stand: 1. Dezember 2026</p>
+  <p class="klein">Stand: 2. Dezember 2026</p>
 
   <p>Kurz gesagt: MX Royale hat auf mxroyale.com keine Werbung, kein seitenübergreifendes Tracking und keine fremden
      Analyse-Werkzeuge. Wir speichern nur, was das Spiel zum Funktionieren braucht, dazu anonyme Spielstatistiken ohne Kennung
-     (damit wir sehen, wo Spieler hängen bleiben, und das Spiel verbessern können). Ein Konto ist freiwillig.</p>
+     (damit wir sehen, wo Spieler hängen bleiben, und das Spiel verbessern können). Online fahren geht ohne Konto, nur mit
+     einem Fahrernamen. Ein Konto ist freiwillig; Freunde und Clubs gibt es nur mit Konto.</p>
 
   <h2>Verantwortlich</h2>
   <p>Philipp Grabner, Techelsberg am Wörthersee, Österreich ·
@@ -41,20 +42,62 @@
 
   <h2>Das Spiel</h2>
   <p>Das Spiel läuft auf einem Server bei Hetzner Online GmbH in Deutschland. Die Verbindung läuft über Cloudflare
-     (Cloudflare Inc., USA), das dabei technisch nötige Verbindungsdaten (z. B. IP-Adresse) verarbeitet.</p>
+     (Cloudflare Inc., USA), das dabei technisch nötige Verbindungsdaten (z. B. IP-Adresse) verarbeitet. Website, itch.io und
+     CrazyGames nutzen denselben Server: Online-Räume, Fahrernamen und die Rangliste sind auf allen drei gleich.</p>
   <ul>
     <li><b>Ohne Konto:</b> Einstellungen, Bestzeiten und Geister-Runden bleiben in deinem Browser (lokaler Speicher). Wir
-        bekommen davon nichts, außer du schickst eine Runde für die Rangliste ab.</li>
-    <li><b>Online-Rennen:</b> Dein gewählter Fahrername und deine Position im Rennen gehen in Echtzeit an die anderen
-        Fahrer im Raum. Nach dem Rennen wird davon nichts gespeichert. Chat-Nachrichten werden nur weitergeleitet, nicht
-        gespeichert; nur wenn jemand gemeldet wird, heben wir seine letzten 10 Nachrichten (mit Name, ohne IP) zur Prüfung auf.
-        Der Chat ist gefiltert und hat einen Melde-Knopf.</li>
-    <li><b>Rangliste und Geister:</b> Für eine Zeit in der Rangliste speichern wir Fahrername, Rundenzeit, Strecke, die
-        Fahrdaten der Runde (damit andere gegen deinen Geist fahren können) und die genutzten Fahrhilfen.</li>
+        bekommen davon nichts, außer du fährst online oder trägst eine Zeit in die Rangliste ein (siehe unten).</li>
+    <li><b>Fahrername ohne Konto:</b> Fährst du online oder trägst du dich ohne Konto in die Rangliste ein, legt das Spiel
+        in deinem Browser (lokaler Speicher) eine zufällige Geräte-Kennung und einen geheimen Schlüssel an. Auf dem Server
+        speichern wir deinen Fahrernamen zusammen mit dieser Kennung und einem Prüfwert des Schlüssels. So gibt es jeden
+        Namen nur einmal (auf Website, itch.io und CrazyGames, auch gegenüber Konten) und nur dein Browser kann unter deinem
+        Namen fahren. Die Kennung enthält nichts über dich und dein Gerät. Löschst du die Website-Daten im Browser, verlierst
+        du den Zugriff auf diesen Namen; mit einem Konto passiert das nicht. Den Namen und alles, was daran hängt, löschen
+        wir auf Wunsch (E-Mail mit dem Namen an <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>).</li>
+    <li><b>Vom Gast zum Konto:</b> Legst du ein Konto an oder meldest du dich an, während dein Browser noch einen
+        Gast-Namen hat, übernehmen wir den Namen und deine Gast-Zeiten in dein Konto. Danach ist der Gast-Eintrag
+        nicht mehr getrennt gespeichert.</li>
+    <li><b>Online-Rennen, Public Race und Party:</b> Dein Fahrername (bei Gästen mit kleinem Gast-Zeichen) und deine Position
+        im Rennen gehen in Echtzeit an die anderen Fahrer im Raum. Einer Party tritt man nur mit ihrem Code oder Einladungslink
+        bei. Nach dem Rennen wird davon nichts gespeichert. Der Chat in Rennen, Lobbys und Partys wird nur weitergeleitet,
+        nicht gespeichert; nur wenn jemand gemeldet wird, heben wir seine letzten 10 Nachrichten (mit Name, ohne IP) zur
+        Prüfung auf.</li>
+    <li><b>Freunde (nur mit Konto):</b> Freunde fügst du per Freundescode hinzu; eine Freundschaft gilt erst, wenn beide
+        zustimmen. Wir speichern dafür nur, wer mit wem befreundet ist, offene Anfragen und wen du blockiert hast. Deine
+        Freunde sehen, ob du gerade online bist, im Menü, in einem Rennen oder in einer Party (mit „Beitreten“). Diesen
+        Online-Status hält der Server nur im Arbeitsspeicher, solange du spielst; er wird nicht gespeichert und nur deinen
+        Freunden gezeigt. Entfernst du jemanden, löschen wir die Verbindung.</li>
+    <li><b>Clubs (nur mit Konto):</b> Für einen Club speichern wir Club-Name, Club-Kürzel, die Mitglieder mit ihrer Rolle
+        (z. B. Gründer) und den Beitritts-Code. Club-Name und Kürzel sind öffentlich sichtbar, z. B. vor deinem Namen im
+        Rennen. Verlässt du einen Club, entfernen wir dich aus der Mitgliederliste.</li>
+    <li><b>Freundes- und Club-Chat:</b> Diese Nachrichten speichern wir auf dem Server, damit sie auch ankommen, wenn der
+        andere gerade nicht spielt. Sie sind kurzlebig: je Chat höchstens die letzten 50 Nachrichten, nichts älter als 7 Tage,
+        Älteres löschen wir automatisch. Endet die Freundschaft oder wird der Club aufgelöst, löschen wir den ganzen Chat.
+        Alle Nachrichten gehen durch einen Wortfilter, Links und E-Mail-Adressen werden entfernt.</li>
+    <li><b>Melden und Blockieren:</b> Jeden Spieler und jede Nachricht kannst du melden oder den Spieler blockieren.
+        Blockierte Spieler können dir nicht schreiben, keine Freundschaftsanfrage schicken und nicht in deine Party.
+        Bei einer Meldung speichern wir den gemeldeten Namen, die betroffenen Nachrichten, den Grund und wer gemeldet hat,
+        bis die Meldung erledigt ist, höchstens 6 Monate. Wie wir Meldungen prüfen, steht in den
+        <a href="../impressum/#regeln">Regeln für Namen und Chat</a>.</li>
+    <li><b>Rangliste und Geister (eine Liste für Website, itch.io und CrazyGames):</b> Für eine Zeit in der Rangliste
+        speichern wir Fahrername, Rundenzeit, Strecke, die Fahrdaten der Runde (damit andere gegen deinen Geist fahren
+        können) und die genutzten Fahrhilfen, dazu die Kennung deines Kontos, deines Gast-Namens bzw. bei CrazyGames einen
+        nicht umkehrbaren Hash deiner CrazyGames-Nutzerkennung (nie die Kennung selbst). Gäste kommen mit einer Top-10-Zeit
+        auf Wunsch unter ihrem Fahrernamen in die Liste. Für die Tages-Rangliste der täglichen Strecke speichern wir je Tag
+        nur Name, Zeit, Fahrhilfen und die Kennung bzw. den Hash (ohne Fahrdaten); Tageslisten löschen wir nach 30 Tagen.
+        Zeiten aus Online-Rennen zählen nur, wenn der Server die Runde wie beim Zeitfahren geprüft hat.</li>
     <li><b>Konto (freiwillig):</b> Benutzername, Passwort (nur als sicherer Hash, nie im Klartext), auf Wunsch E-Mail-Adresse
         (für Passwort-Reset und Anmelde-Links) bzw. ein Passkey. Für die Anmeldung setzen wir ein technisch nötiges
         Sitzungs-Cookie. Konten sind für Spieler ab 13 Jahren (siehe „Kinder und Jugendliche“). Du kannst dein Konto im Spiel jederzeit selbst löschen
         (siehe „Konto löschen“).</li>
+    <li><b>Anmelden auf itch.io:</b> Auf itch.io läuft das Spiel in einem fremden Rahmen, in dem Anmelde-Cookies nicht
+        funktionieren. Dort meldest du dich in einem eigenen Fenster auf play.mxroyale.com an; das Spiel bekommt danach einen
+        Anmelde-Schlüssel (Token), den es im lokalen Speicher deines Browsers ablegt und bei jeder Anfrage an unseren Server
+        mitschickt. itch.io bekommt davon nichts. Abmelden oder Konto löschen macht den Schlüssel ungültig.</li>
+    <li><b>CrazyGames:</b> Bist du bei CrazyGames angemeldet, fährst du immer mit deinem CrazyGames-Benutzernamen.
+        CrazyGames bestätigt dein Konto mit einem signierten Token; wir speichern nur einen nicht umkehrbaren Hash deiner
+        CrazyGames-Nutzerkennung und deinen aktuellen Benutzernamen. Schaltet CrazyGames den Chat ab, ist er im Spiel aus.
+        Für dein CrazyGames-Konto gilt zusätzlich die Datenschutzerklärung von CrazyGames.</li>
     <li><b>Clips:</b> Geteilte Replay-Clips sind über ihren Link öffentlich abrufbar und werden nach 14 Tagen automatisch
         gelöscht; du kannst sie vorher selbst löschen.</li>
     <li><b>Fehlerberichte:</b> Schickst du einen Fehlerbericht, speichern wir deinen Text, ein Bildschirmfoto und technische
@@ -74,42 +117,47 @@
         verknüpfen, niemand ist erkennbar. Dafür wird nichts auf deinem Gerät gespeichert. Keine IP-Adresse, kein Cookie, kein
         Name. Der Server bewahrt Tagessummen je Land (von Cloudflare) bis zu 400 Tage und eine kleine Stichprobe gekürzter
         Besuchsverläufe (ohne Land) 30 Tage auf.</li>
-    <li><b>Rangliste auf CrazyGames:</b> Bist du bei CrazyGames angemeldet, gehen dein CrazyGames-Benutzername und deine
-        Bestrunde (Zeit, Strecke, Fahrhilfen und die Fahrdaten der Runde für den Geist) an unseren Server. CrazyGames bestätigt
-        dein Konto mit einem signierten Token; wir speichern nur einen nicht umkehrbaren Hash deiner CrazyGames-Nutzerkennung,
-        nie die Kennung selbst. Gäste stehen nicht in der Liste. Für die Tages-Rangliste der täglichen Strecke speichern wir
-        je Tag nur Zeit, Fahrhilfen und den Hash (ohne Fahrdaten); Tageslisten löschen wir nach 30 Tagen. In den Listen steht nur
-        dein CrazyGames-Benutzername – nimm dort bitte nicht deinen echten Namen.</li>
     <li><b>Schutz vor Missbrauch:</b> Zur Begrenzung von Anfragen hält der Server IP-Adressen kurzzeitig im Arbeitsspeicher,
         ohne sie dauerhaft zu speichern.</li>
   </ul>
+
+  <h2>Speicher in deinem Browser</h2>
+  <p>Das Spiel nutzt den lokalen Speicher deines Browsers für Einstellungen, Bestzeiten, Geister, die Gast-Kennung mit
+     Schlüssel und (auf itch.io) den Anmelde-Schlüssel. Das ist nötig, damit das Spiel so funktioniert, wie du es
+     verwendest (§ 165 Abs. 3 TKG 2021); dafür fragen wir nicht extra. Löschen kannst du alles über „Website-Daten löschen“
+     in deinem Browser.</p>
 
   <h2>E-Mail</h2>
   <p>Schreibst du uns an eine @mxroyale.com-Adresse, verarbeiten wir deine Nachricht, um zu antworten. Unser E-Mail-Dienst ist
      Purelymail (USA).</p>
 
   <h2>Rechtsgrundlagen</h2>
-  <p>Spiel, Konto, Rangliste und Clips: Bereitstellung des Dienstes, den du nutzt (Art. 6 Abs. 1 lit. b DSGVO).
-     Sicherheit, Missbrauchsschutz, Fehlerberichte und anonyme Spielstatistik: berechtigtes Interesse an einem sicheren,
-     funktionierenden und besser werdenden Spiel (Art. 6 Abs. 1 lit. f DSGVO). Bei Anbietern in den USA erfolgt die Übermittlung auf Grundlage des
+  <p>Spiel, Fahrername, Konto, Freunde, Clubs, Chat, Rangliste und Clips: Bereitstellung des Dienstes, den du nutzt
+     (Art. 6 Abs. 1 lit. b DSGVO). Sicherheit, Missbrauchsschutz, Wortfilter, Meldungen und Sperren, Fehlerberichte und
+     anonyme Spielstatistik: berechtigtes Interesse an einem sicheren, funktionierenden und besser werdenden Spiel
+     (Art. 6 Abs. 1 lit. f DSGVO). Bei Anbietern in den USA erfolgt die Übermittlung auf Grundlage des
      EU-US Data Privacy Framework bzw. von Standardvertragsklauseln.</p>
 
   <h2 id="kinder">Kinder und Jugendliche</h2>
-  <p>Spielen geht immer ohne Konto, auch online. Ein Konto darfst du erst ab 13 Jahren anlegen; mit dem Anlegen
-     bestätigst du das. Bist du unter 16, brauchst du dafür die Erlaubnis deiner Eltern. Auf CrazyGames gelten zusätzlich
-     die Alters- und Kinderschutz-Regeln von CrazyGames.</p>
-  <p>Der Chat in Online-Räumen ist gefiltert und hat einen Melde-Knopf. Den Fahrernamen im Online-Raum sehen die anderen
-     Mitspieler; bitte nimm dafür nicht deinen echten Namen und gib im Chat keine Adressen oder Telefonnummern weiter.</p>
-  <p>Die anonyme Spielstatistik erfasst nichts, womit man dich erkennen kann – auch nicht bei Kindern. In der
-     CrazyGames-Rangliste stehen nur dein CrazyGames-Benutzername und deine Zeit.</p>
+  <p>Spielen geht immer ohne Konto, auch online – dann nur mit einem Fahrernamen. Ein Konto darfst du erst ab 13 Jahren
+     anlegen; mit dem Anlegen bestätigst du das. Bist du unter 16, brauchst du dafür die Erlaubnis deiner Eltern. Freunde,
+     Freundes-Chat und Clubs gibt es nur mit Konto. Auf CrazyGames gelten zusätzlich die Alters- und Kinderschutz-Regeln
+     von CrazyGames.</p>
+  <p>Fremde können dich nicht einfach anschreiben: Einer Party tritt man nur mit Code oder Link bei, Freunde nur per
+     Freundescode und nur, wenn du zustimmst. Jeder Chat ist gefiltert, Links und E-Mail-Adressen werden entfernt, und du
+     kannst jeden melden und blockieren. Deinen Fahrernamen und Club sehen die anderen Mitspieler; bitte nimm dafür nicht
+     deinen echten Namen und gib im Chat keine Adressen, Telefonnummern oder Social-Media-Namen weiter.</p>
+  <p>Die anonyme Spielstatistik erfasst nichts, womit man dich erkennen kann – auch nicht bei Kindern. In der Rangliste
+     stehen nur dein Fahrer- bzw. CrazyGames-Benutzername und deine Zeit.</p>
   <p>Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Erfahren wir, dass ein Konto
      einem Kind unter 13 gehört, löschen wir es. Eltern können das jederzeit verlangen: E-Mail an
      <a href="mailto:team@mxroyale.com">team@mxroyale.com</a> mit dem Benutzernamen oder der E-Mail-Adresse des Kontos.</p>
 
   <h2 id="loeschen">Konto löschen</h2>
   <p>Im Spiel: Konto → „Konto löschen“, bestätigt mit deinem Passwort (Konten ohne Passwort: mit dem Benutzernamen). Das
-     entfernt sofort dein Konto, deine Ranglisten-Zeiten, gespeicherten Bestrunden, Freestyle-Werte und deine Clips vom
-     Server. Oder schreib an <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>: Wir löschen innerhalb eines Monats
+     entfernt sofort dein Konto, deine Ranglisten-Zeiten, gespeicherten Bestrunden, Freestyle-Werte, deine Clips,
+     deine Freundesliste, deine Club-Mitgliedschaften und deine Freundes- und Club-Chat-Nachrichten vom Server. Oder
+     schreib an <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>: Wir löschen innerhalb eines Monats
      und bestätigen dir das. Zeiten und Einstellungen auf deinem Gerät bleiben, bis du die Website-Daten im Browser löschst.</p>
 
   <h2>Deine Rechte</h2>
@@ -117,7 +165,8 @@
      Widerspruch. Schreib uns dafür an <a href="mailto:datenschutz@mxroyale.com">datenschutz@mxroyale.com</a>. Du kannst
      dich auch bei der österreichischen Datenschutzbehörde beschweren (<a href="https://www.dsb.gv.at">dsb.gv.at</a>).</p>
 
-  <p class="klein" style="margin-top:48px"><a href="../impressum/">Impressum</a></p>
+  <p class="klein" style="margin-top:48px"><a href="../impressum/">Impressum</a> ·
+     <a href="../impressum/#regeln">Regeln für Namen und Chat</a></p>
 </main>
 </body>
 </html>

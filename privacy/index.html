@@ -24,10 +24,10 @@
 <main>
   <p><a href="../">← MX Royale</a> · <a href="../datenschutz/">Deutsch</a></p>
   <h1>Privacy</h1>
-  <p class="klein">Last updated: 1 December 2026. The German version is the legally binding one.</p>
+  <p class="klein">Last updated: 2 December 2026. The German version is the legally binding one.</p>
 
   <p>In short: MX Royale has no ads on mxroyale.com, no cross-site tracking and no third-party analytics tools. We only store what the game needs to work, plus anonymous game statistics without any ID (so we can see where players get stuck and make the game better).
-     An account is optional.</p>
+     You can race online without an account, with just a rider name. An account is optional; friends and clubs need an account.</p>
 
   <h2>Controller</h2>
   <p>Philipp Grabner, Techelsberg am Wörthersee, Austria ·
@@ -40,19 +40,58 @@
 
   <h2>The game</h2>
   <p>The game runs on a server at Hetzner Online GmbH in Germany. Connections go through Cloudflare (Cloudflare Inc., USA),
-     which processes technically required connection data (e.g. IP address).</p>
+     which processes technically required connection data (e.g. IP address). The website, itch.io and CrazyGames use the same
+     server: online rooms, rider names and the leaderboard are shared across all three.</p>
   <ul>
     <li><b>Without an account:</b> settings, best times and ghost laps stay in your browser (local storage). We receive
-        nothing unless you submit a lap to the leaderboard.</li>
-    <li><b>Online races:</b> your chosen rider name and your position are sent live to the other riders in the room.
-        Nothing is stored after the race. Chat messages are only relayed, not stored; only if someone is reported do we
-        keep their last 10 messages (with name, without IP) for review. The chat is filtered and has a report button.</li>
-    <li><b>Leaderboards and ghosts:</b> for a leaderboard time we store rider name, lap time, track, the ride data of the lap
-        (so others can race your ghost) and the riding aids used.</li>
+        nothing unless you race online or put a time on the leaderboard (see below).</li>
+    <li><b>Rider name without an account:</b> if you race online or enter the leaderboard without an account, the game
+        creates a random device ID and a secret key in your browser (local storage). On the server we store your rider name
+        together with this ID and a check value of the key. That way every name exists only once (on the website, itch.io
+        and CrazyGames, accounts included) and only your browser can race under your name. The ID contains nothing about
+        you or your device. If you clear the site data in your browser, you lose access to this name; with an account that
+        doesn't happen. We delete the name and everything linked to it on request (email the name to
+        <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>).</li>
+    <li><b>From guest to account:</b> if you create an account or sign in while your browser still has a guest name, we move
+        the name and your guest times into your account. After that the guest entry is no longer stored separately.</li>
+    <li><b>Online races, public race and party:</b> your rider name (guests with a small guest badge) and your position are
+        sent live to the other riders in the room. You can only join a party with its code or invite link. Nothing is stored
+        after the race. Chat in races, lobbies and parties is only relayed, not stored; only if someone is reported do we
+        keep their last 10 messages (with name, without IP) for review.</li>
+    <li><b>Friends (account only):</b> you add friends with a friend code; a friendship only exists once both of you agree.
+        We store only who is friends with whom, open requests and whom you have blocked. Your friends can see whether you are
+        online right now: in the menu, in a race or in a party (with “Join”). The server keeps this online status only in
+        memory while you play; it is not stored and is shown only to your friends. If you remove someone, we delete the
+        connection.</li>
+    <li><b>Clubs (account only):</b> for a club we store the club name, club tag, the members with their role (e.g. founder)
+        and the join code. Club name and tag are public, e.g. in front of your name in a race. If you leave a club, we remove
+        you from the member list.</li>
+    <li><b>Friend and club chat:</b> we store these messages on the server so they arrive even if the other person isn't
+        playing right now. They are short-lived: at most the last 50 messages per chat and nothing older than 7 days; older
+        messages are deleted automatically. If the friendship ends or the club is dissolved, we delete the whole chat. All
+        messages go through a word filter; links and email addresses are removed.</li>
+    <li><b>Reporting and blocking:</b> you can report any player or message, or block the player. Blocked players can't
+        message you, send you friend requests or join your party. For a report we store the reported name, the messages
+        concerned, the reason and who reported it until the report is handled, at most 6 months. How we handle reports is
+        described in the <a href="../legal/#rules">rules for names and chat</a>.</li>
+    <li><b>Leaderboards and ghosts (one list for the website, itch.io and CrazyGames):</b> for a leaderboard time we store
+        rider name, lap time, track, the ride data of the lap (so others can race your ghost) and the riding aids used, plus
+        the ID of your account or guest name, or on CrazyGames a one-way hash of your CrazyGames user ID (never the ID itself).
+        Guests with a top-10 time can choose to enter the list under their rider name. For the daily leaderboard of the daily
+        track we store per day only name, time, riding aids and the ID or hash (no ride data); daily lists are deleted after
+        30 days. Times from online races only count if the server has checked the lap the same way as in time trial.</li>
     <li><b>Account (optional):</b> username, password (only as a secure hash, never in plain text), optionally an email
         address (for password reset and sign-in links) or a passkey. Signing in sets a technically required session
         cookie. Accounts are for players 13 and older (see “Children”). You can delete your account yourself in the game at any
         time (see “Deleting your account”).</li>
+    <li><b>Signing in on itch.io:</b> on itch.io the game runs inside a third-party frame where sign-in cookies don't work.
+        There you sign in in a separate window on play.mxroyale.com; the game then receives a sign-in key (token), keeps it in
+        your browser's local storage and sends it with each request to our server. itch.io receives none of this. Signing out
+        or deleting your account invalidates the key.</li>
+    <li><b>CrazyGames:</b> if you are signed in with CrazyGames, you always race with your CrazyGames username. CrazyGames
+        confirms your account with a signed token; we store only a one-way hash of your CrazyGames user ID and your current
+        username. If CrazyGames turns chat off, it is off in the game. CrazyGames' own privacy policy also applies to your
+        CrazyGames account.</li>
     <li><b>Clips:</b> shared replay clips are public via their link and are deleted automatically after 14 days; you can
         delete them earlier yourself.</li>
     <li><b>Bug reports:</b> if you send a bug report, we store your text, a screenshot and technical details (game version,
@@ -70,40 +109,44 @@
         recognised. Nothing is stored on your device for this. No IP address, no cookie, no name. The server keeps daily
         totals per country (from Cloudflare) for up to 400 days and a small sample of shortened visit sequences (without
         country) for 30 days.</li>
-    <li><b>Leaderboard on CrazyGames:</b> if you are signed in with CrazyGames, your CrazyGames username and your best lap
-        (time, track, riding aids and the ride data of the lap for the ghost) are sent to our server. CrazyGames confirms your
-        account with a signed token; we store only a one-way hash of your CrazyGames user ID, never the ID itself. Guests are
-        not listed. For the daily leaderboard of the daily track we store per day only the time, riding aids and the hash (no
-        ride data); daily lists are deleted after 30 days. The lists show only your CrazyGames username – please don’t use your
-        real name there.</li>
     <li><b>Abuse protection:</b> to rate-limit requests the server keeps IP addresses briefly in memory without storing
         them permanently.</li>
   </ul>
+
+  <h2>Storage in your browser</h2>
+  <p>The game uses your browser's local storage for settings, best times, ghosts, the guest ID with its key and (on itch.io)
+     the sign-in key. This is needed for the game to work the way you use it (§ 165(3) Austrian Telecommunications Act
+     2021), so we don't ask separately. You can remove all of it with “clear site data” in your browser.</p>
 
   <h2>Email</h2>
   <p>If you write to an @mxroyale.com address, we process your message to reply. Our email provider is Purelymail (USA).</p>
 
   <h2>Legal bases</h2>
-  <p>Game, account, leaderboards and clips: providing the service you use (Art. 6(1)(b) GDPR). Security, abuse protection,
-     bug reports and anonymous game statistics: legitimate interest in a safe, working and improving game (Art. 6(1)(f) GDPR). Transfers to providers in the USA
+  <p>Game, rider name, account, friends, clubs, chat, leaderboards and clips: providing the service you use
+     (Art. 6(1)(b) GDPR). Security, abuse protection, word filter, reports and bans, bug reports and anonymous game
+     statistics: legitimate interest in a safe, working and improving game (Art. 6(1)(f) GDPR). Transfers to providers in the USA
      are based on the EU-US Data Privacy Framework or standard contractual clauses.</p>
 
   <h2 id="children">Children</h2>
-  <p>You can always play without an account, online too. You may only create an account if you are 13 or older; by
-     creating one you confirm this. If you are under 16, you need your parents' permission. On CrazyGames, CrazyGames'
-     own age and child-safety rules apply as well.</p>
-  <p>The chat in online rooms is filtered and has a report button. Other riders in the room see your rider name, so please
-     don't use your real name and don't share addresses or phone numbers in the chat.</p>
-  <p>The anonymous game statistics collect nothing that could identify you – children included. The CrazyGames
-     leaderboard shows only your CrazyGames username and your time.</p>
+  <p>You can always play without an account, online too – then just with a rider name. You may only create an account if
+     you are 13 or older; by creating one you confirm this. If you are under 16, you need your parents' permission. Friends,
+     friend chat and clubs are only available with an account. On CrazyGames, CrazyGames' own age and child-safety rules
+     apply as well.</p>
+  <p>Strangers can't simply message you: a party can only be joined with its code or link, friends only via friend code and
+     only if you agree. Every chat is filtered, links and email addresses are removed, and you can report and block anyone.
+     Other riders see your rider name and club, so please don't use your real name and don't share addresses, phone numbers
+     or social media handles in the chat.</p>
+  <p>The anonymous game statistics collect nothing that could identify you – children included. The leaderboard shows only
+     your rider name or CrazyGames username and your time.</p>
   <p>We do not knowingly collect personal information from children under 13. If we learn that an account belongs to a
      child under 13, we delete it. Parents can ask for this at any time: email
      <a href="mailto:team@mxroyale.com">team@mxroyale.com</a> with the account's username or email address.</p>
 
   <h2 id="delete">Deleting your account</h2>
   <p>In the game: Account → “Delete account”, confirmed with your password (accounts without a password: with the
-     username). This immediately removes your account, leaderboard times, saved best laps, freestyle scores and your clips
-     from the server. Or email <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>: we delete within one month and
+     username). This immediately removes your account, leaderboard times, saved best laps, freestyle scores, your clips,
+     your friend list, your club memberships and your friend and club chat messages from the server. Or email
+     <a href="mailto:team@mxroyale.com">team@mxroyale.com</a>: we delete within one month and
      confirm it to you. Times and settings on your device stay until you clear the site data in your browser.</p>
 
   <h2>Your rights</h2>
@@ -111,7 +154,8 @@
      Write to <a href="mailto:privacy@mxroyale.com">privacy@mxroyale.com</a>. You can also lodge a complaint with a data
      protection authority, in Austria the Datenschutzbehörde (<a href="https://www.dsb.gv.at">dsb.gv.at</a>).</p>
 
-  <p class="klein" style="margin-top:48px"><a href="../legal/">Legal notice</a></p>
+  <p class="klein" style="margin-top:48px"><a href="../legal/">Legal notice</a> ·
+     <a href="../legal/#rules">Rules for names and chat</a></p>
 </main>
 </body>
 </html>
