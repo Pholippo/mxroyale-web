@@ -63,7 +63,9 @@
         We store only who is friends with whom, open requests and whom you have blocked. Your friends can see whether you are
         online right now: in the menu, in a race or in a party (with “Join”). The server keeps this online status only in
         memory while you play; it is not stored and is shown only to your friends. If you remove someone, we delete the
-        connection.</li>
+        connection. If you are signed in with CrazyGames, the game reads your CrazyGames friend list once per session and
+        sends their user IDs to our server; we store only one-way hashes of them, and you only become friends in the game if
+        both of you play MX Royale with a CrazyGames account.</li>
     <li><b>Clubs (account only):</b> for a club we store the club name, club tag, the members with their role (e.g. founder)
         and the join code. Club name and tag are public, e.g. in front of your name in a race. If you leave a club, we remove
         you from the member list.</li>
