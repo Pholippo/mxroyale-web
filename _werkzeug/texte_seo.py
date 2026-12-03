@@ -7,7 +7,7 @@ build.py/TRACKS. Nichts erfinden, was das Spiel nicht hat.
 """
 
 # Pfade der neuen Seiten
-STRECKE_BASIS = {'en': '/tracks/', 'de': '/de/strecken/'}
+STRECKE_BASIS = {'en': '/tracks/', 'de': '/de/strecken/', 'es': '/es/pistas/', 'fr': '/fr/circuits/', 'pt': '/pt/pistas/'}  # ES/FR/PT seit 03.12.
 THEMEN_PFAD = {'dirt': '/dirt-bike-game/', 'sx': '/supercross-game/', 'motorrad': '/de/motorrad-spiel/', 'mxde': '/de/motocross-spiel/'}
 THEMEN_LANG = {'dirt': 'en', 'sx': 'en', 'motorrad': 'de', 'mxde': 'de'}
 
@@ -175,7 +175,7 @@ STRECKE_TX = {
     'en': dict(h_info='Track facts', h_tipps='Tips for this track', h_weitere='More tracks', zurueck='← All tracks',
                play='Play this track', play_info='Opens MX Royale with {name} selected – free, in your browser.',
                typ='Type', diff='Difficulty', laenge='Lap length', feld='Race field', modi='Modes',
-               feld_n='{n} riders (you + AI)', modi_rennen='Race vs. AI, time trial with ghost and medals, online races with friends',
+               feld_n='{n} riders (you + AI)', modi_rennen='Race vs. AI, time trial with ghost and medals, public online races and races with friends',
                modi_free='Free riding and tricks – no laps, no timer, no opponents', km='{km} km',
                intro_sx='Like this one? Read more about the <a href="/supercross-game/">supercross game</a> in MX Royale.',
                intro_free='More about riding without a timer: the <a href="/dirt-bike-game/">dirt bike game</a> page.',
@@ -183,7 +183,7 @@ STRECKE_TX = {
     'de': dict(h_info='Fakten zur Strecke', h_tipps='Tipps für diese Strecke', h_weitere='Weitere Strecken', zurueck='← Alle Strecken',
                play='Diese Strecke spielen', play_info='Öffnet MX Royale mit {name} – kostenlos im Browser.',
                typ='Typ', diff='Schwierigkeit', laenge='Rundenlänge', feld='Starterfeld', modi='Modi',
-               feld_n='{n} Fahrer (du + KI)', modi_rennen='Rennen gegen KI, Zeitfahren mit Geist und Medaillen, Online-Rennen mit Freunden',
+               feld_n='{n} Fahrer (du + KI)', modi_rennen='Rennen gegen KI, Zeitfahren mit Geist und Medaillen, Public-Rennen online und Rennen mit Freunden',
                modi_free='Freies Fahren und Tricks – ohne Runden, Uhr und Gegner', km='{km} km',
                intro_sx='Mehr über Motocross und Supercross im Browser: das <a href="/de/motocross-spiel/">Motocross-Spiel</a> MX Royale.',
                intro_free='Ohne Download am Handy oder PC fahren: mehr zum <a href="/de/motorrad-spiel/">Motorrad-Spiel</a>.',
@@ -300,4 +300,6 @@ THEMEN = {
              ('Wie viele Motocross-Strecken gibt es?', 'MX Royale hat {nr} Rennstrecken, davon zwei Supercross-Strecken, und {nf} Freeride-Maps.')],
     ),
 }
-THEMEN_NAV = {'en': [('dirt', 'Dirt bike game'), ('sx', 'Supercross game')], 'de': [('motorrad', 'Motorrad-Spiel online'), ('mxde', 'Motocross-Spiel')]}
+THEMEN_NAV = {'en': [('mxen', 'Motocross game online'), ('dirt', 'Dirt bike game'), ('sx', 'Supercross game')],
+              'de': [('motorrad', 'Motorrad-Spiel online'), ('mxde', 'Motocross-Spiel')],
+              'es': [('mxes', 'Juego de motocross online')], 'fr': [('mxfr', 'Jeu de motocross en ligne')], 'pt': [('mxpt', 'Jogo de motocross online')]}

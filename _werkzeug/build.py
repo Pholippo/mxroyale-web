@@ -22,6 +22,23 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from texte import PFAD, FAQ, TX, TRACK_TX, DIFF_INTL, TYP_INTL, BILD_ALT, IN_MX, PRESSE, PRESSE_SHOTS, NEWS, NEWS_TX  # noqa: E402
 from texte_seo import STRECKE_BASIS, THEMEN_PFAD, THEMEN_LANG, STRECKE_KW, TIPPS, STRECKE_TX, THEMEN, THEMEN_NAV  # noqa: E402
+from texte_seo_intl import STRECKE_KW_INTL, TIPPS_INTL, STRECKE_TX_INTL  # noqa: E402
+from texte_landing import LANDING, LANDING_PFAD, LANDING_LANG  # noqa: E402
+
+# SEO 03.12.2026: Streckenseiten auch ES/FR/PT, Landing „Motocross-Spiel online“ EN/ES/FR/PT (hreflang mit /de/motocross-spiel/)
+for _id, _v in TIPPS_INTL.items():
+    TIPPS[_id] = dict(TIPPS[_id], **_v)
+STRECKE_TX = dict(STRECKE_TX, **STRECKE_TX_INTL)
+THEMEN = dict(THEMEN, **LANDING)
+THEMEN_PFAD = dict(THEMEN_PFAD, **LANDING_PFAD)
+THEMEN_LANG = dict(THEMEN_LANG, **LANDING_LANG)
+MX_GRUPPE = ('mxen', 'mxde', 'mxes', 'mxfr', 'mxpt')  # dieselbe Seite in fünf Sprachen
+
+
+def strecke_kw(t, lang):
+    if lang in ('en', 'de'):
+        return STRECKE_KW[t['id']][0 if lang == 'en' else 1]
+    return STRECKE_KW_INTL[t['id']][lang]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://mxroyale.com'
@@ -30,10 +47,10 @@ PLAY = 'https://play.mxroyale.com/'
 # UTM-Parameter schaden nicht und machen den Weg in fremden Statistiken erkennbar.
 CG = 'https://www.crazygames.com/game/mx-royale'
 CG_UTM = '?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button'  # schon HTML-maskiert (nur in href)
-STAND = '2026-11-27'
+STAND = '2026-12-03'
 BETA = '2026-11-26'  # Start der offenen Beta (datePublished)
-STAND_TXT = {'en': '27 November 2026', 'de': '27. November 2026', 'es': '27 de noviembre de 2026',
-             'fr': '27 novembre 2026', 'pt': '27 de novembro de 2026'}
+STAND_TXT = {'en': '3 December 2026', 'de': '3. Dezember 2026', 'es': '3 de diciembre de 2026',
+             'fr': '3 décembre 2026', 'pt': '3 de dezembro de 2026'}
 SOCIAL = [
     'https://www.tiktok.com/@mxroyalegame',
     'https://www.instagram.com/mxroyalegame/',
@@ -50,7 +67,8 @@ GRUPPEN = [{l: PFAD[l][k] for l in SPRACHEN} for k in ('home', 'tracks', 'how', 
           [{'en': PFAD['en'][k], 'de': PFAD['de'][k]} for k in ('press', 'legal', 'privacy')] + \
           [{'en': '/news/', 'de': '/de/neuigkeiten/'}]
 NEWS_PFAD = {'en': '/news/', 'de': '/de/neuigkeiten/'}
-PRIO = {'/dirt-bike-game/': '0.7', '/supercross-game/': '0.7', '/de/motorrad-spiel/': '0.7', '/de/motocross-spiel/': '0.7',
+PRIO = {'/motocross-game-online/': '0.8', '/es/juego-de-motocross/': '0.8', '/fr/jeu-de-motocross/': '0.8', '/pt/jogo-de-motocross/': '0.8',
+        '/dirt-bike-game/': '0.7', '/supercross-game/': '0.7', '/de/motorrad-spiel/': '0.7', '/de/motocross-spiel/': '0.8',
         '/': '1.0', '/de/': '0.9', '/es/': '0.9', '/fr/': '0.9', '/pt/': '0.9',
         '/tracks/': '0.8', '/how-to-play/': '0.8', '/about/': '0.7', '/press/': '0.4', '/presse/': '0.3',
         '/legal/': '0.1', '/impressum/': '0.1', '/privacy/': '0.1', '/datenschutz/': '0.1'}
@@ -183,7 +201,8 @@ def strecke_link(t, lang):
 
 
 GRUPPEN += [{l: strecke_pfad(t, l) for l in STRECKE_BASIS} for t in TRACKS]
-GRUPPEN += [{THEMEN_LANG[k]: p} for k, p in THEMEN_PFAD.items()]  # Themenseiten: keine Übersetzung → nur eigene Sprache
+GRUPPEN += [{THEMEN_LANG[k]: p} for k, p in THEMEN_PFAD.items() if k not in MX_GRUPPE]  # Themenseiten ohne Übersetzung
+GRUPPEN += [{THEMEN_LANG[k]: THEMEN_PFAD[k] for k in MX_GRUPPE}]  # Motocross-Spiel online: EN/DE/ES/FR/PT
 
 e = html.escape
 LAZY = ' loading="lazy"'
@@ -529,7 +548,7 @@ def videogame(lang):
         'description': tx(lang, 'vg_desc'), 'inLanguage': LANGS,
         'image': SITE + '/img/og.jpg',
         'screenshot': [{'@type': 'ImageObject', 'url': SITE + bild_url(t), 'caption': bild_alt(t, 'en')} for t in TRACKS[:6]],
-        'keywords': 'motocross game, dirt bike game, supercross game, browser game, free racing game',
+        'keywords': 'motocross game, motocross game online, dirt bike game, supercross game, browser game, free racing game',
         'genre': ['Racing', 'Sports', 'Motocross'],
         'gamePlatform': ['Web browser', 'PC', 'Mobile'],
         'applicationCategory': 'GameApplication', 'applicationSubCategory': 'Racing game',
@@ -672,7 +691,9 @@ def startseite(lang):
 def detail(t, lang):
     if lang not in STRECKE_BASIS:
         return ''
-    txt = {'en': f'{t["name"]}: details &amp; tips →', 'de': f'{t["name"]}: Details &amp; Tipps →'}[lang]
+    txt = {'en': f'{t["name"]}: details &amp; tips →', 'de': f'{t["name"]}: Details &amp; Tipps →',
+           'es': f'{t["name"]}: detalles y consejos →', 'fr': f'{t["name"]} : détails et conseils →',
+           'pt': f'{t["name"]}: detalhes e dicas →'}[lang]
     return f'<a class="mehr" style="margin-top:10px" href="{strecke_pfad(t, lang)}">{txt}</a>'
 
 
@@ -776,13 +797,13 @@ def titel_kurz(*varianten):
 def streckenseite_einzeln(t, lang):
     pfad = strecke_pfad(t, lang)
     s, i = STRECKE_TX[lang], TRACKS.index(t)
-    kw = STRECKE_KW[t['id']][0 if lang == 'en' else 1]
+    kw = strecke_kw(t, lang)
     titel = titel_kurz(f'{t["name"]} – {kw} | MX Royale', f'{t["name"]} – {kw}')
     kurz = t_kurz(t, lang)
     desc = kurz + s['suffix'] if len(kurz + s['suffix']) <= 155 else kurz
     zeilen = [(s['typ'], t_typ(t, lang)), (s['diff'], t_diff(t, lang))]
     if t['field']:
-        km = f'{LAENGE_M[t["id"]] / 1000:.1f}'.replace('.', ',' if lang == 'de' else '.')
+        km = f'{LAENGE_M[t["id"]] / 1000:.1f}'.replace('.', '.' if lang == 'en' else ',')
         zeilen += [(s['laenge'], s['km'].format(km=km)), (s['feld'], s['feld_n'].format(n=t['field'])), (s['modi'], s['modi_rennen'])]
     else:
         zeilen += [(s['modi'], s['modi_free'])]
@@ -855,6 +876,7 @@ def themenseite(k):
   {ride(lang)}
 </div></section>
 <section style="padding-top:8px"><div class="wrap">
+  <h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 18px">{tx(lang, 'h_tracks')}</h2>
   <ul class="strecken">{bilder}</ul>
 </div></section>
 <section style="padding-top:0"><div class="wrap text">
@@ -990,7 +1012,7 @@ def bilder_fuer(p):
     if p in [PFAD[l]['tracks'] for l in SPRACHEN]:
         return [bild_url(t) for t in TRACKS]
     for t in TRACKS:
-        if p in (strecke_pfad(t, 'en'), strecke_pfad(t, 'de')):
+        if p in [strecke_pfad(t, l) for l in STRECKE_BASIS]:
             return [bild_url(t)]
     for k, q in THEMEN_PFAD.items():
         if p == q:
@@ -1032,12 +1054,13 @@ def llms(voll):
     fakten = f"""- Price: free, no in-game purchases. No ads on mxroyale.com (CrazyGames shows its own ads).
 - Platform: web browser (Chrome, Edge, Firefox, Safari) on PC, Mac, phones and tablets. No download, no install.
 - Controls: keyboard (remappable), touch controls in landscape with optional tilt steering, gamepad.
-- Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge, Championship (4 races), freeride, trick school, online races with friends via a 5-character room code (bots can fill the field).
+- Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge with day streak, Championship (4 races), freeride, trick school, public online races (real players from mxroyale.com, CrazyGames and itch together; bots marked BOT fill empty spots), races with friends via a 5-character room code.
+- Social (free account): friend list with friend code and chat, clubs with a [TAG] and club chat; chat is filtered, players can be reported and blocked. One shared leaderboard per track for website, CrazyGames and itch.
 - Tracks: {N_RACE} race tracks + {N_FREE} freeride maps, including 2 supercross tracks.
 - Tricks: whips, scrubs, backflips, Superman, Nac-Nac, Can-Can, heel clicker, seat grab, cliffhanger.
 - Bikes: 450 four-stroke, 250 two-stroke, electric.
 - Languages: English, German, Spanish, French, Brazilian Portuguese.
-- Account: optional.
+- Account: optional; guests can ride every mode, including public races. Friends and clubs need an account.
 - Status: open beta since {BETA}.
 - Developer: three students from Austria (hobby project).
 - Play: on CrazyGames {CG} or directly at {PLAY}
@@ -1050,6 +1073,7 @@ def llms(voll):
     seiten = f"""## Pages
 
 - [Home (English)]({SITE}/): overview, track list and FAQ
+- [Motocross game online]({SITE}/motocross-game-online/): free, no download, public races, friends and clubs
 - [Tracks]({SITE}/tracks/): all tracks with descriptions
 - [How to play]({SITE}/how-to-play/): controls for keyboard, phone and controller; whips, scrubs, pop, gate start
 - [Fact sheet]({SITE}/about/): answer-first summary and feature table
@@ -1065,7 +1089,7 @@ def llms(voll):
 """
     kopf = f"""# MX Royale
 
-> MX Royale is a free motocross racing game that runs in the web browser. No download and no account are needed; it works on PC, Mac, phones and tablets with keyboard, touch controls or a gamepad. It has {N_RACE} race tracks (including supercross), {N_FREE} freeride maps, whips, scrubs and flips, races against AI, time trial with ghosts and online races with friends.
+> MX Royale is a free motocross racing game that runs in the web browser. No download and no account are needed; it works on PC, Mac, phones and tablets with keyboard, touch controls or a gamepad. It has {N_RACE} race tracks (including supercross), {N_FREE} freeride maps, whips, scrubs and flips, races against AI, time trial with ghosts, public online races with real players and races with friends.
 
 Also known as: MXRoyale
 

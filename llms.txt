@@ -1,22 +1,23 @@
 # MX Royale
 
-> MX Royale is a free motocross racing game that runs in the web browser. No download and no account are needed; it works on PC, Mac, phones and tablets with keyboard, touch controls or a gamepad. It has 15 race tracks (including supercross), 2 freeride maps, whips, scrubs and flips, races against AI, time trial with ghosts and online races with friends.
+> MX Royale is a free motocross racing game that runs in the web browser. No download and no account are needed; it works on PC, Mac, phones and tablets with keyboard, touch controls or a gamepad. It has 15 race tracks (including supercross), 2 freeride maps, whips, scrubs and flips, races against AI, time trial with ghosts, public online races with real players and races with friends.
 
 Also known as: MXRoyale
 
-Last updated: 2026-11-27
+Last updated: 2026-12-03
 
 ## Facts
 
 - Price: free, no in-game purchases. No ads on mxroyale.com (CrazyGames shows its own ads).
 - Platform: web browser (Chrome, Edge, Firefox, Safari) on PC, Mac, phones and tablets. No download, no install.
 - Controls: keyboard (remappable), touch controls in landscape with optional tilt steering, gamepad.
-- Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge, Championship (4 races), freeride, trick school, online races with friends via a 5-character room code (bots can fill the field).
+- Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge with day streak, Championship (4 races), freeride, trick school, public online races (real players from mxroyale.com, CrazyGames and itch together; bots marked BOT fill empty spots), races with friends via a 5-character room code.
+- Social (free account): friend list with friend code and chat, clubs with a [TAG] and club chat; chat is filtered, players can be reported and blocked. One shared leaderboard per track for website, CrazyGames and itch.
 - Tracks: 15 race tracks + 2 freeride maps, including 2 supercross tracks.
 - Tricks: whips, scrubs, backflips, Superman, Nac-Nac, Can-Can, heel clicker, seat grab, cliffhanger.
 - Bikes: 450 four-stroke, 250 two-stroke, electric.
 - Languages: English, German, Spanish, French, Brazilian Portuguese.
-- Account: optional.
+- Account: optional; guests can ride every mode, including public races. Friends and clubs need an account.
 - Status: open beta since 2026-11-26.
 - Developer: three students from Austria (hobby project).
 - Play: on CrazyGames https://www.crazygames.com/game/mx-royale or directly at https://play.mxroyale.com/
@@ -25,6 +26,7 @@ Last updated: 2026-11-27
 ## Pages
 
 - [Home (English)](https://mxroyale.com/): overview, track list and FAQ
+- [Motocross game online](https://mxroyale.com/motocross-game-online/): free, no download, public races, friends and clubs
 - [Tracks](https://mxroyale.com/tracks/): all tracks with descriptions
 - [How to play](https://mxroyale.com/how-to-play/): controls for keyboard, phone and controller; whips, scrubs, pop, gate start
 - [Fact sheet](https://mxroyale.com/about/): answer-first summary and feature table

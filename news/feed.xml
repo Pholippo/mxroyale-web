@@ -4,8 +4,15 @@
   <id>https://mxroyale.com/news/</id>
   <link href="https://mxroyale.com/news/"/>
   <link rel="self" href="https://mxroyale.com/news/feed.xml"/>
-  <updated>2026-11-27T12:00:00Z</updated>
+  <updated>2026-12-03T12:00:00Z</updated>
   <author><name>MX Royale</name><email>info@mxroyale.com</email></author>
+  <entry>
+    <title>Friends, clubs and public races</title>
+    <id>https://mxroyale.com/news/#friends-clubs-public-races</id>
+    <link href="https://mxroyale.com/news/#friends-clubs-public-races"/>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <summary>The biggest update of the beta so far. In a public race you now ride with real players from mxroyale.com, CrazyGames and itch at the same time; when the gate is not full, bots marked BOT take the empty spots. With a free account you can add friends with a friend code, chat with them and start or join a club – the club tag shows in front of your name. All three platforms now share one leaderboard, the start screen shows your Daily Challenge streak, and on your first laps soft fences and a brake hint help new riders through the first corners. Chat is filtered, and players can be reported and blocked.</summary>
+  </entry>
   <entry>
     <title>Website in five languages, new screenshots and a press kit</title>
     <id>https://mxroyale.com/news/#website-five-languages</id>

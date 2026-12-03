@@ -4,8 +4,15 @@
   <id>https://mxroyale.com/de/neuigkeiten/</id>
   <link href="https://mxroyale.com/de/neuigkeiten/"/>
   <link rel="self" href="https://mxroyale.com/de/neuigkeiten/feed.xml"/>
-  <updated>2026-11-27T12:00:00Z</updated>
+  <updated>2026-12-03T12:00:00Z</updated>
   <author><name>MX Royale</name><email>info@mxroyale.com</email></author>
+  <entry>
+    <title>Freunde, Clubs und Public-Rennen</title>
+    <id>https://mxroyale.com/de/neuigkeiten/#friends-clubs-public-races</id>
+    <link href="https://mxroyale.com/de/neuigkeiten/#friends-clubs-public-races"/>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <summary>Das bisher größte Update der Beta. Im Public-Rennen fährst du jetzt gleichzeitig mit echten Spielern von mxroyale.com, CrazyGames und itch; ist das Startgatter nicht voll, übernehmen Bots mit dem Zeichen BOT die freien Plätze. Mit einem kostenlosen Konto fügst du Freunde per Freundes-Code hinzu, chattest mit ihnen und gründest einen Club oder trittst einem bei – das Club-Kürzel steht dann vor deinem Namen. Alle drei Plattformen haben jetzt eine gemeinsame Rangliste, der Startbildschirm zeigt deine Serie in der Tages-Challenge, und in den ersten Runden helfen weiche Zäune und ein Bremshinweis Neulingen durch die ersten Kurven. Der Chat ist gefiltert, Spieler lassen sich melden und blockieren.</summary>
+  </entry>
   <entry>
     <title>Website in fünf Sprachen, neue Screenshots und Pressepaket</title>
     <id>https://mxroyale.com/de/neuigkeiten/#website-five-languages</id>
