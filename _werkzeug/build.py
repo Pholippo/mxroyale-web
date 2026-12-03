@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from texte import PFAD, FAQ, TX, TRACK_TX, DIFF_INTL, TYP_INTL, BILD_ALT, IN_MX, PRESSE, PRESSE_SHOTS, NEWS, NEWS_TX  # noqa: E402
+from texte_seo import STRECKE_BASIS, THEMEN_PFAD, THEMEN_LANG, STRECKE_KW, TIPPS, STRECKE_TX, THEMEN, THEMEN_NAV  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://mxroyale.com'
@@ -49,7 +50,8 @@ GRUPPEN = [{l: PFAD[l][k] for l in SPRACHEN} for k in ('home', 'tracks', 'how', 
           [{'en': PFAD['en'][k], 'de': PFAD['de'][k]} for k in ('press', 'legal', 'privacy')] + \
           [{'en': '/news/', 'de': '/de/neuigkeiten/'}]
 NEWS_PFAD = {'en': '/news/', 'de': '/de/neuigkeiten/'}
-PRIO = {'/': '1.0', '/de/': '0.9', '/es/': '0.9', '/fr/': '0.9', '/pt/': '0.9',
+PRIO = {'/dirt-bike-game/': '0.7', '/supercross-game/': '0.7', '/de/motorrad-spiel/': '0.7', '/de/motocross-spiel/': '0.7',
+        '/': '1.0', '/de/': '0.9', '/es/': '0.9', '/fr/': '0.9', '/pt/': '0.9',
         '/tracks/': '0.8', '/how-to-play/': '0.8', '/about/': '0.7', '/press/': '0.4', '/presse/': '0.3',
         '/legal/': '0.1', '/impressum/': '0.1', '/privacy/': '0.1', '/datenschutz/': '0.1'}
 
@@ -63,6 +65,11 @@ def gruppe(pfad):
         if pfad in g.values():
             return g
     raise KeyError(pfad)
+
+
+def bild_slug(t):
+    """Dateiname des Streckenbilds = Streckenname, z. B. 'sunvale-mx-park'."""
+    return re.sub(r'[^a-z0-9]+', '-', t['name'].lower()).strip('-')
 
 
 # ── Strecken (Reihenfolge: leicht → schwer, dann Freeride) ─────────────────────────────────────────
@@ -159,6 +166,24 @@ TRACKS = [
 ]
 N_RACE = sum(1 for t in TRACKS if t['diff'] != 'Freeride')
 N_FREE = len(TRACKS) - N_RACE
+# Rundenlänge in Metern (Spiel-Repo src/world/streckenLaengen.ts = planTrack(def).length; im Menü als km angezeigt)
+LAENGE_M = {'pine-ridge': 1838, 'sunvale': 1332, 'sandglass': 1693, 'herbst': 2372, 'larkmeadow': 937, 'highcrest': 1882,
+            'mirage-flats': 1669, 'rustleaf': 1905, 'frostline': 1720, 'canopy': 2243, 'neonharbor': 1090, 'monsoon': 1618,
+            'tidewater': 2161, 'ironcut': 1197, 'saltpan': 2476}
+
+
+def strecke_pfad(t, lang):
+    """SEO 02.12.: eigene Seite je Strecke (nur EN/DE), Slug = Streckenname wie beim Bild."""
+    return STRECKE_BASIS[lang] + bild_slug(t) + '/'
+
+
+def strecke_link(t, lang):
+    """Link auf eine Strecke: eigene Seite (EN/DE), sonst Anker auf der Strecken-Seite."""
+    return strecke_pfad(t, lang) if lang in STRECKE_BASIS else PFAD[lang]['tracks'] + '#' + t['id']
+
+
+GRUPPEN += [{l: strecke_pfad(t, l) for l in STRECKE_BASIS} for t in TRACKS]
+GRUPPEN += [{THEMEN_LANG[k]: p} for k, p in THEMEN_PFAD.items()]  # Themenseiten: keine Übersetzung → nur eigene Sprache
 
 e = html.escape
 LAZY = ' loading="lazy"'
@@ -416,10 +441,11 @@ def footer(lang, pfad):
     soc = ''.join(f'<li><a href="{u}" rel="me noopener">{n} @mxroyalegame</a></li>'
                   for u, n in zip(SOCIAL, ['TikTok', 'Instagram', 'YouTube']))
     spr = ''.join(f'<li>{a}</li>' for a in sprachlinks(lang, pfad, lang_codes=False))
+    themen = ''.join(f'<li><a href="{THEMEN_PFAD[k]}">{e(n)}</a></li>' for k, n in THEMEN_NAV.get(lang, []))
     return f"""<footer>
   <div class="wrap">
     <div><b>MX Royale</b><br>{e(t['foot_claim'])}<br>© 2026 MX Royale</div>
-    <ul><li><a href="{p['home']}">{e(t['home'])}</a></li><li><a href="{p['tracks']}">{e(t['nav_tracks'])}</a></li><li><a href="{p['how']}">{e(t['nav_how'])}</a></li><li><a href="{p['about']}">{e(t['nav_about'])}</a></li><li><a href="{p['press']}">{e(t['nav_press'])}</a></li><li><a href="{NEWS_PFAD.get(lang, '/news/')}">{e(NEWS_TX.get(lang, NEWS_TX['en'])['nav'])}</a></li></ul>
+    <ul><li><a href="{p['home']}">{e(t['home'])}</a></li><li><a href="{p['tracks']}">{e(t['nav_tracks'])}</a></li><li><a href="{p['how']}">{e(t['nav_how'])}</a></li><li><a href="{p['about']}">{e(t['nav_about'])}</a></li><li><a href="{p['press']}">{e(t['nav_press'])}</a></li><li><a href="{NEWS_PFAD.get(lang, '/news/')}">{e(NEWS_TX.get(lang, NEWS_TX['en'])['nav'])}</a></li>{themen}</ul>
     <ul>{soc}</ul>
     <ul><li><a href="mailto:info@mxroyale.com">info@mxroyale.com</a></li><li><a href="{p['legal']}">{e(t['legal'])}</a></li><li><a href="{p['privacy']}">{e(t['privacy'])}</a></li></ul>
     <ul aria-label="{e(t['lang_aria'])}">{spr}</ul>
@@ -433,7 +459,8 @@ def seite(lang, pfad, titel, desc, body, ld, og_titel=None, preload='', og_bild=
     t = TX[lang]
     g = gruppe(pfad)
     alts = ''.join(f'<link rel="alternate" hreflang="{HL[l]}" href="{SITE}{p}">\n' for l, p in g.items())
-    alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}">\n'
+    if 'en' in g:
+        alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}">\n'
     og_alt_loc = ''.join(f'<meta property="og:locale:alternate" content="{TX[l]["locale"]}">\n' for l in g if l != lang)
     ldjson = json.dumps(ld, ensure_ascii=False, indent=1).replace('</', '<\\/')
     og_t = og_titel or titel
@@ -487,7 +514,7 @@ ORG = {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'MX Royale', 'url
        'description': 'Indie game team of three students from Austria',
        'email': 'info@mxroyale.com',
        'contactPoint': {'@type': 'ContactPoint', 'contactType': 'press', 'email': 'press@mxroyale.com'},
-       'sameAs': SOCIAL}
+       'sameAs': SOCIAL + [CG]}
 
 
 def website(lang):
@@ -556,11 +583,6 @@ def t_typ(t, lang):
     return {'en': t['typ'][0], 'de': t['typ'][1]}.get(lang) or TYP_INTL[t['typ'][0]][lang]
 
 
-def bild_slug(t):
-    """Dateiname des Streckenbilds = Streckenname, z. B. 'sunvale-mx-park'."""
-    return re.sub(r'[^a-z0-9]+', '-', t['name'].lower()).strip('-')
-
-
 def bild_url(t, klein=False):
     return f'/img/tracks/{bild_slug(t)}{"-480" if klein else ""}.webp'
 
@@ -589,7 +611,7 @@ def startseite(lang):
     c = ctx(lang)
     karten_html = ''.join(f'<div class="karte"><b>{e(k.format(**c))}</b><p>{e(v.format(**c))}</p></div>' for k, v in TX[lang]['karten'])
     strecken = ''.join(
-        f'<li><a href="{PFAD[lang]["tracks"]}#{t["id"]}">{img(t, lang=lang)}<div><h3>{e(t["name"])}</h3>{diff_tag(t, lang)}'
+        f'<li><a href="{strecke_link(t, lang)}">{img(t, lang=lang)}<div><h3>{e(t["name"])}</h3>{diff_tag(t, lang)}'
         f'<p>{e(t_kurz(t, lang))}</p></div></a></li>' for t in TRACKS)
     faq = ''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in faq_liste(lang))
     body = f"""<header class="hero">
@@ -647,6 +669,13 @@ def startseite(lang):
     return seite(lang, pfad, tx(lang, 'home_titel'), tx(lang, 'home_desc'), body, ld, og_titel=tx(lang, 'home_og'), preload=pre)
 
 
+def detail(t, lang):
+    if lang not in STRECKE_BASIS:
+        return ''
+    txt = {'en': f'{t["name"]}: details &amp; tips →', 'de': f'{t["name"]}: Details &amp; Tipps →'}[lang]
+    return f'<a class="mehr" style="margin-top:10px" href="{strecke_pfad(t, lang)}">{txt}</a>'
+
+
 # ── Strecken-Seite ─────────────────────────────────────────────────────────────────────────────────
 def streckenseite(lang):
     pfad = PFAD[lang]['tracks']
@@ -656,7 +685,7 @@ def streckenseite(lang):
         arts.append(f"""<article class="strecke" id="{t['id']}">
   {img(t, breit=True, lazy=i > 1, lang=lang)}
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">{e(t['name'])}</h2>{diff_tag(t, lang)}
-  <p>{e(t_lang(t, lang))}</p><p class="fakten">{e(' · '.join(fakten))}</p></div>
+  <p>{e(t_lang(t, lang))}</p><p class="fakten">{e(' · '.join(fakten))}</p>{detail(t, lang)}</div>
 </article>""")
     sprung = ' · '.join(f'<a href="#{t["id"]}">{e(t["name"])}</a>' for t in TRACKS)
     body = f"""{nav(lang, pfad)}
@@ -674,7 +703,7 @@ def streckenseite(lang):
 </div></section>
 </main>"""
     item_list = {'@type': 'ItemList', 'name': tx(lang, 'tracks_list'),
-                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': t['name'], 'url': SITE + pfad + '#' + t['id'],
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': t['name'], 'url': SITE + strecke_link(t, lang),
                                       'image': SITE + bild_url(t)}
                                      for i, t in enumerate(TRACKS)]}
     ld = graph(breadcrumb(lang, pfad, tx(lang, 'tracks_crumb')), item_list)
@@ -721,6 +750,129 @@ def ueber(lang):
              'dateModified': STAND, 'about': {'@id': SITE + '/#game'}, 'publisher': {'@id': SITE + '/#org'}}
     ld = graph(about, breadcrumb(lang, pfad, tx(lang, 'about_crumb')))
     return seite(lang, pfad, titel, tx(lang, 'about_desc'), body, ld)
+
+
+# ── Streckenseiten (SEO 02.12.2026, nur EN/DE) ─────────────────────────────────────────────────────
+def breadcrumb3(lang, mitte_name, mitte_pfad, name, pfad):
+    return {'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'MX Royale', 'item': SITE + PFAD[lang]['home']},
+        {'@type': 'ListItem', 'position': 2, 'name': mitte_name, 'item': SITE + mitte_pfad},
+        {'@type': 'ListItem', 'position': 3, 'name': name, 'item': SITE + pfad}]}
+
+
+def play_link(t, lang):
+    """Deep-Link ins Spiel mit vorgewählter Strecke (?strecke=<id>, Spiel: ui/ersterStart.ts startStrecke)."""
+    q = f'?strecke={t["id"]}' + ('&amp;lang=' + lang if lang != 'en' else '')
+    return PLAY + q
+
+
+def titel_kurz(*varianten):
+    for v in varianten:
+        if len(v) <= 60:
+            return v
+    raise AssertionError(varianten)
+
+
+def streckenseite_einzeln(t, lang):
+    pfad = strecke_pfad(t, lang)
+    s, i = STRECKE_TX[lang], TRACKS.index(t)
+    kw = STRECKE_KW[t['id']][0 if lang == 'en' else 1]
+    titel = titel_kurz(f'{t["name"]} – {kw} | MX Royale', f'{t["name"]} – {kw}')
+    kurz = t_kurz(t, lang)
+    desc = kurz + s['suffix'] if len(kurz + s['suffix']) <= 155 else kurz
+    zeilen = [(s['typ'], t_typ(t, lang)), (s['diff'], t_diff(t, lang))]
+    if t['field']:
+        km = f'{LAENGE_M[t["id"]] / 1000:.1f}'.replace('.', ',' if lang == 'de' else '.')
+        zeilen += [(s['laenge'], s['km'].format(km=km)), (s['feld'], s['feld_n'].format(n=t['field'])), (s['modi'], s['modi_rennen'])]
+    else:
+        zeilen += [(s['modi'], s['modi_free'])]
+    tab = ''.join(f'<tr><th scope="row">{e(k)}</th><td>{e(v)}</td></tr>' for k, v in zeilen)
+    tipps = ''.join(f'<li>{e(x)}</li>' for x in TIPPS[t['id']][lang])
+    if t['typ'][0] in ('Supercross', 'Freestyle'):
+        extra = s['intro_sx']
+    elif t['diff'] == 'Freeride':
+        extra = s['intro_free']
+    else:
+        extra = ''
+    # Weitere Strecken: vorige/nächste + gleiche Kategorie
+    nachbarn = [TRACKS[(i - 1) % len(TRACKS)], TRACKS[(i + 1) % len(TRACKS)]]
+    gleich = [x for x in TRACKS if x is not t and x not in nachbarn and (x['typ'][0] == t['typ'][0] or x['diff'] == t['diff'])][:2]
+    weitere = ''.join(
+        f'<li><a href="{strecke_pfad(x, lang)}">{img(x, lang=lang)}<div><h3>{e(x["name"])}</h3>{diff_tag(x, lang)}'
+        f'<p>{e(t_kurz(x, lang))}</p></div></a></li>' for x in nachbarn + gleich)
+    play = (f'<span class="wege"><a class="los klein-los" href="{play_link(t, lang)}" rel="noopener">{e(s["play"])}</a>'
+            f'<small class="hier-info" style="margin-top:0">{e(s["play_info"].format(name=t["name"]))}</small></span>')
+    body = f"""{nav(lang, pfad)}
+<main id="inhalt">
+<section class="seitenkopf"><div class="wrap">
+  <p class="klein" style="margin:0 0 10px"><a href="{PFAD[lang]['tracks']}">{e(s['zurueck'])}</a></p>
+  <h1 style="margin-bottom:12px">{e(t['name'])}</h1>
+  <p style="margin:0 0 18px">{diff_tag(t, lang)}</p>
+  <div class="strecke" style="border-top:0;padding-top:0">
+    {img(t, breit=True, lazy=False, lang=lang)}
+    <div><p class="lead" style="margin:0 0 18px">{e(t_lang(t, lang))}</p>{play}</div>
+  </div>
+</div></section>
+<section style="padding-top:8px"><div class="wrap text">
+  <h2>{e(s['h_info'])}</h2>
+  <div class="tabelle"><table>{tab}</table></div>
+  <h2>{e(s['h_tipps'])}</h2>
+  <ul>{tipps}</ul>
+  <p>{tx(lang, 'tracks_more')}{(' ' + extra) if extra else ''}</p>
+</div></section>
+<section class="dunkel"><div class="wrap">
+  <h2>{e(s['h_weitere'])}</h2>
+  <ul class="strecken">{weitere}</ul>
+  <a class="mehr" href="{PFAD[lang]['tracks']}">{e(tx(lang, 'more_tracks'))}</a>
+</div></section>
+<section><div class="wrap">{ride(lang)}</div></section>
+</main>"""
+    seite_ld = {'@type': 'WebPage', '@id': SITE + pfad, 'url': SITE + pfad, 'name': titel, 'inLanguage': HL[lang],
+                'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#game'},
+                'primaryImageOfPage': {'@type': 'ImageObject', 'url': SITE + bild_url(t), 'width': 960, 'height': 540,
+                                       'caption': bild_alt(t, lang)}}
+    ld = graph(seite_ld, breadcrumb3(lang, s['crumb'], PFAD[lang]['tracks'], t['name'], pfad))
+    return seite(lang, pfad, titel, desc, body, ld, og_bild=(bild_url(t), 960, 540, bild_alt(t, lang)))
+
+
+# ── Themenseiten (SEO 02.12.2026): Dirt Bike Game, Supercross Game, Motorrad-Spiel, Motocross-Spiel ───
+def themenseite(k):
+    pfad, lang, th = THEMEN_PFAD[k], THEMEN_LANG[k], THEMEN[k]
+    by_id = {t['id']: t for t in TRACKS}
+    links = {f't_{t["id"]}': strecke_pfad(t, lang) for t in TRACKS}
+    c = dict(ctx(lang), **links)
+    bilder = ''.join(
+        f'<li><a href="{strecke_pfad(by_id[i], lang)}">{img(by_id[i], lang=lang)}<div><h3>{e(by_id[i]["name"])}</h3>'
+        f'{diff_tag(by_id[i], lang)}</div></a></li>' for i in th['bilder'])
+    faq = [(q, a.format(**c)) for q, a in th['faq']]
+    faq_html = ''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in faq)
+    h_faq = TX[lang]['h_faq']
+    body = f"""{nav(lang, pfad)}
+<main id="inhalt">
+<section class="seitenkopf"><div class="wrap text">
+  <h1>{th['h1']}</h1>
+  <p class="lead">{e(th['lead'].format(**c))}</p>
+  {ride(lang)}
+</div></section>
+<section style="padding-top:8px"><div class="wrap">
+  <ul class="strecken">{bilder}</ul>
+</div></section>
+<section style="padding-top:0"><div class="wrap text">
+{th['html'].format(**c)}
+</div></section>
+<section class="dunkel" id="faq"><div class="wrap faq">
+  <h2>{h_faq}</h2>
+  {faq_html}
+  <p style="margin-top:28px">{ride(lang)}</p>
+</div></section>
+</main>"""
+    faq_ld = {'@type': 'FAQPage', '@id': SITE + pfad + '#faq', 'inLanguage': HL[lang],
+              'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
+    seite_ld = {'@type': 'WebPage', '@id': SITE + pfad, 'url': SITE + pfad, 'name': th['titel'], 'inLanguage': HL[lang],
+                'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#game'}}
+    ld = graph(seite_ld, faq_ld, breadcrumb(lang, pfad, th['crumb']))
+    erstes = by_id[th['bilder'][0]]
+    return seite(lang, pfad, th['titel'], th['desc'].format(**c), body, ld, og_bild=(bild_url(erstes), 960, 540, bild_alt(erstes, lang)))
 
 
 # ── Presse (nur EN/DE) ─────────────────────────────────────────────────────────────────────────────
@@ -837,19 +989,26 @@ def bilder_fuer(p):
         return ['/presse/mxroyale_key_art_1920.jpg'] + ['/presse/' + n for _, n, _, _ in PRESSE_SHOTS]
     if p in [PFAD[l]['tracks'] for l in SPRACHEN]:
         return [bild_url(t) for t in TRACKS]
+    for t in TRACKS:
+        if p in (strecke_pfad(t, 'en'), strecke_pfad(t, 'de')):
+            return [bild_url(t)]
+    for k, q in THEMEN_PFAD.items():
+        if p == q:
+            return [bild_url(t) for t in TRACKS if t['id'] in THEMEN[k]['bilder']]
     return []
 
 
-def sitemap():
+def sitemap(lastmod):
     z = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" '
          'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for g in GRUPPEN:
         for p in g.values():
-            z.append(f'  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{STAND}</lastmod>\n    <priority>{prio(p)}</priority>')
+            z.append(f'  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{lastmod[p]}</lastmod>\n    <priority>{prio(p)}</priority>')
             for l, q in g.items():
                 z.append(f'    <xhtml:link rel="alternate" hreflang="{HL[l]}" href="{SITE}{q}"/>')
-            z.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}"/>')
+            if 'en' in g:
+                z.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{g["en"]}"/>')
             for b in bilder_fuer(p):
                 z.append(f'    <image:image><image:loc>{SITE}{b}</image:loc></image:image>')
             z.append('  </url>')
@@ -939,6 +1098,65 @@ Whip: steer in just before the lip, hold in the air, let go about half a second 
     return (kopf + f"## Tracks\n\n{strecken}\n\n## Controls\n\n{steuerung}\n\n## FAQ\n\n{faq}\n\n" + seiten)
 
 
+# ── Echtes lastmod je Seite (SEO 02.12.2026) ───────────────────────────────────────────────────────
+# Datum = letzte Änderung am INHALT (Titel, Description, <main>), nicht am Rahmen (Footer, Skripte). Merker: _werkzeug/lastmod.json
+# {pfad: {"h": hash, "d": "YYYY-MM-DD"}}. Ohne Eintrag: alte Datei vergleichen → gleicher Inhalt = Git-Datum der Datei, sonst heute.
+LASTMOD_JSON = os.path.join(ROOT, '_werkzeug', 'lastmod.json')
+
+
+def kern_hash(text):
+    import hashlib
+    teile = re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<main.*?</main>', text.replace('\r\n', '\n'), re.S)
+    return hashlib.sha1('\n'.join(teile).encode('utf-8')).hexdigest()[:16]
+
+
+def git_datum(rel):
+    import subprocess
+    try:
+        out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', rel], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError) as err:
+        print('git-Datum fehlt für', rel, err)
+        out = ''
+    return out or None
+
+
+def datei_von(pfad):
+    return os.path.join(ROOT, pfad.lstrip('/'), 'index.html')
+
+
+def lastmod_berechnen(seiten, alt):
+    import datetime
+    heute = datetime.date.today().isoformat()
+    try:
+        merker = json.load(open(LASTMOD_JSON, encoding='utf-8'))
+    except FileNotFoundError:
+        merker = {}
+    neu, lastmod = {}, {}
+    for g in GRUPPEN:
+        for p in g.values():
+            if p not in seiten:  # von Hand gepflegt (Impressum, Datenschutz …): Git-Datum der Datei
+                lastmod[p] = git_datum(os.path.relpath(datei_von(p), ROOT).replace(os.sep, '/')) or STAND
+                continue
+            h = kern_hash(seiten[p])
+            m = merker.get(p)
+            if m and m['h'] == h:
+                d = m['d']
+            elif m:
+                d = heute
+            elif alt.get(p) and kern_hash(alt[p]) == h:
+                d = git_datum(os.path.relpath(datei_von(p), ROOT).replace(os.sep, '/')) or heute
+            else:
+                d = heute
+            neu[p] = {'h': h, 'd': d}
+            lastmod[p] = d
+    tmp = LASTMOD_JSON + '.tmp'
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(neu, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write('\n')
+    os.replace(tmp, LASTMOD_JSON)
+    return lastmod
+
+
 # ── Schreiben (atomar) + Selbstprüfung ─────────────────────────────────────────────────────────────
 def schreibe(rel, inhalt):
     ziel = os.path.join(ROOT, rel.lstrip('/'))
@@ -968,7 +1186,7 @@ def pruefe_hreflang(seiten):
         assert canon == SITE + pfad, (pfad, canon)
         alle[pfad] = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="https://mxroyale\.com([^"]+)">', text))
     for pfad, alts in alle.items():
-        assert alts.get('x-default') == gruppe(pfad)['en'], pfad
+        assert alts.get('x-default') == gruppe(pfad).get('en'), pfad
         for hl, ziel in alts.items():
             if hl != 'x-default' and ziel in alle:
                 assert alle[ziel] == alts, (pfad, ziel)
@@ -977,6 +1195,25 @@ def pruefe_hreflang(seiten):
 
 def main():
     gebaut, seiten = [], {}
+    alt = {}
+    for g in GRUPPEN:
+        for p in g.values():
+            try:
+                alt[p] = open(datei_von(p), encoding='utf-8').read()
+            except FileNotFoundError:
+                pass
+    for lang in STRECKE_BASIS:  # SEO 02.12.: Streckenseiten
+        for t in TRACKS:
+            pfad = strecke_pfad(t, lang)
+            txt = streckenseite_einzeln(t, lang)
+            pruefe_ld(txt, pfad)
+            seiten[pfad] = txt
+            gebaut.append(schreibe(pfad, txt))
+    for k, pfad in THEMEN_PFAD.items():  # SEO 02.12.: Themenseiten
+        txt = themenseite(k)
+        pruefe_ld(txt, pfad)
+        seiten[pfad] = txt
+        gebaut.append(schreibe(pfad, txt))
     for lang in SPRACHEN:
         p = PFAD[lang]
         for pfad, fn in ((p['home'], startseite), (p['tracks'], streckenseite), (p['how'], anleitung), (p['about'], ueber)):
@@ -1002,7 +1239,7 @@ def main():
     for code, name in KURZLINKS.items():  # SOCIAL-LINKS: nicht in die Sitemap (noindex)
         gebaut.append(schreibe(f'/{code}/', kurzlink_seite(code, name)))
     gebaut.append(schreibe('/team/', team_seite()))
-    gebaut.append(schreibe('sitemap.xml', sitemap()))
+    gebaut.append(schreibe('sitemap.xml', sitemap(lastmod_berechnen(seiten, alt))))
     gebaut.append(schreibe('robots.txt', robots()))
     gebaut.append(schreibe('llms.txt', llms(False)))
     gebaut.append(schreibe('llms-full.txt', llms(True)))

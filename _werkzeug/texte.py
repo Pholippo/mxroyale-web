@@ -186,6 +186,8 @@ FAQ = {
          'Ja, MX Royale ist komplett kostenlos, ohne In-Game-Käufe. Die Version hier auf mxroyale.com hat keine Werbung; auf CrazyGames zeigt die Seite ihre eigene Werbung.'),
         ('Gibt es ein kostenloses Motocross-Spiel, das man online ohne Download spielen kann?',
          'Ja. MX Royale ist ein kostenloses Motocross- und Dirt-Bike-Spiel, das im Browser am PC und am Handy läuft, ohne Download und ohne Konto.'),
+        ('Gibt es ein Motorrad Spiel, das ich online ohne Download spielen kann?',
+         'Ja. MX Royale ist ein kostenloses Motorrad-Spiel mit Motocross-Bikes, das online im Browser läuft – am PC, am Handy und am Tablet, ohne Download und ohne Konto.'),
         ('Muss ich MX Royale herunterladen oder installieren?',
          'Nein, MX Royale läuft direkt im Browser, ohne Download und ohne Installation. Es funktioniert in Chrome, Edge, Firefox und Safari, und zum Losfahren braucht es kein Konto.'),
         ('Kann ich MX Royale am Handy spielen?',
@@ -322,7 +324,7 @@ TX['en'] = dict(
     # Strecken
     fakt_feld='Race field: {n} riders', fakt_tt='Time trial with ghost and medals', fakt_free='No laps, no timer, no opponents',
     tracks_h1='Motocross <span>tracks</span>',
-    tracks_lead='MX Royale has {nr} race tracks and {nf} freeride maps, all free to ride in your browser. They range from a beginner MX park to two supercross tracks and long outdoor Grand Prix tracks in forest, desert, snow and on the coast.',
+    tracks_lead='MX Royale has {nr} race tracks and {nf} freeride maps – dirt bike tracks you can ride for free in your browser. They range from a beginner MX park to two supercross tracks and long outdoor Grand Prix tracks in forest, desert, snow and on the coast.',
     tracks_more='Want to know how whips and scrubs work? Read <a href="{how}">how to play</a>.',
     tracks_titel='Motocross Tracks – Supercross, Desert, Snow | MX Royale',
     tracks_desc='All {nr} race tracks and {nf} freeride maps in MX Royale, the free browser motocross game: supercross, forest GP, desert, snow and beach.',
@@ -333,7 +335,7 @@ TX['en'] = dict(
     how_desc='How to play the free motocross game MX Royale: keyboard, phone and controller controls, how to whip, scrub and pop, plus tips for faster laps.',
     how_crumb='How to play',
     how_html="""
-<p class="lead">MX Royale is easy to start and hard to master. Press <b>Play free on CrazyGames</b>, pick a track and go – the game runs in your browser on PC, Mac, phone or tablet. This page explains the controls for keyboard, phone and controller, and how whips, scrubs and the gate start work.</p>
+<p class="lead">MX Royale is easy to start and hard to master. Press <b>Play free on CrazyGames</b>, pick a track and go – the game runs in your browser on PC, Mac, phone or tablet. This page explains the controls of this dirt bike game for keyboard, phone and controller, and how whips, scrubs and the gate start work.</p>
 {ride}
 <h2>Keyboard</h2>
 <div class="tabelle"><table>
@@ -409,7 +411,7 @@ TX['en'] = dict(
     about_desc='Fact sheet: MX Royale is a free motocross racing game in the web browser. Platforms, controls, modes, tracks, languages and status at a glance.',
     about_crumb='About',
     claim_sub='No download, on PC, phone and controller.',
-    get_lead='Race dirt bikes on {nr} motocross and supercross tracks, against the AI or online with friends – free, in any modern browser.',
+    get_lead='A dirt bike game online, free in any modern browser: race on {nr} motocross and supercross tracks, against the AI or with friends.',
 )
 
 TX['de'] = dict(
@@ -435,7 +437,7 @@ TX['de'] = dict(
     h_team='Von Ridern <span>gebaut</span>',
     team='MX Royale bauen drei Schüler, die selbst fahren. Jede Woche kommen neue Strecken, Tricks und Fixes dazu. Fehler gefunden oder eine Idee? Schreib uns: <a href="mailto:feedback@mxroyale.com">feedback@mxroyale.com</a>',
     home_titel='MX Royale – Motocross-Spiel kostenlos online im Browser',
-    home_desc='Motocross Browserspiel, kostenlos und ohne Download: am Handy, PC oder mit Controller. {nr} Strecken, Supercross, Whips und Online-Rennen.',
+    home_desc='Motocross & Motorrad Spiel kostenlos im Browser – ohne Download, am Handy, PC oder Controller. {nr} Strecken, Supercross, Online-Rennen.',
     home_og='MX Royale – Motocross im Browser',
     vg_desc=('MX Royale ist ein kostenloses Motocross-Rennspiel, das im Browser läuft. Ohne Download, am PC und am Handy, '
              'mit Tastatur, Touch oder Gamepad. {nr} Rennstrecken, {nf} Freeride-Maps, Whips, Scrubs und Flips, '
@@ -527,7 +529,7 @@ TX['de'] = dict(
     about_desc='Faktenblatt: MX Royale ist ein kostenloses Motocross-Rennspiel im Browser. Geräte, Steuerung, Modi, Strecken, Sprachen und Status im Überblick.',
     about_crumb='Über das Spiel',
     claim_sub='Ohne Download, am PC, am Handy und mit Controller.',
-    get_lead='Fahr Motocross-Bikes auf {nr} Motocross- und Supercross-Strecken, gegen die KI oder online mit Freunden – kostenlos, in jedem aktuellen Browser.',
+    get_lead='Fahr Motocross-Motorräder auf {nr} Motocross- und Supercross-Strecken, gegen die KI oder online mit Freunden – ein kostenloses Motorrad-Spiel für jeden aktuellen Browser.',
 )
 
 TX['es'] = dict(

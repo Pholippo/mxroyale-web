@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mxroyale.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/"/>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/de/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/es/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/"/>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/fr/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/pt/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/"/>
@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/tracks/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/"/>
@@ -180,7 +180,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/de/strecken/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/"/>
@@ -208,7 +208,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/es/pistas/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/"/>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/fr/circuits/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/"/>
@@ -264,7 +264,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/pt/pistas/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/"/>
@@ -292,7 +292,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/how-to-play/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/how-to-play/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/anleitung/"/>
@@ -303,7 +303,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/de/anleitung/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/how-to-play/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/anleitung/"/>
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/es/como-jugar/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/how-to-play/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/anleitung/"/>
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/fr/comment-jouer/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/how-to-play/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/anleitung/"/>
@@ -336,7 +336,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/pt/como-jogar/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/how-to-play/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/anleitung/"/>
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/about/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/ueber/"/>
@@ -358,7 +358,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/de/ueber/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/ueber/"/>
@@ -369,7 +369,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/es/acerca-de/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/ueber/"/>
@@ -380,7 +380,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/fr/a-propos/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/ueber/"/>
@@ -391,7 +391,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/pt/sobre/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/ueber/"/>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/press/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/press/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/presse/"/>
@@ -419,7 +419,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/presse/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/press/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/presse/"/>
@@ -436,7 +436,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/legal/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.1</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/legal/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/impressum/"/>
@@ -444,7 +444,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/impressum/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.1</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/legal/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/impressum/"/>
@@ -452,7 +452,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/privacy/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.1</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/datenschutz/"/>
@@ -460,7 +460,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/datenschutz/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.1</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/datenschutz/"/>
@@ -468,7 +468,7 @@
   </url>
   <url>
     <loc>https://mxroyale.com/news/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/news/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/neuigkeiten/"/>
@@ -476,10 +476,354 @@
   </url>
   <url>
     <loc>https://mxroyale.com/de/neuigkeiten/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/news/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/news/"/>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/sunvale-mx-park/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/sunvale-mx-park/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/sunvale-mx-park/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/sunvale-mx-park/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sunvale-mx-park.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/sunvale-mx-park/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/sunvale-mx-park/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/sunvale-mx-park/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/sunvale-mx-park/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sunvale-mx-park.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/larkmeadow-sx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/larkmeadow-sx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/larkmeadow-sx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/larkmeadow-sx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/larkmeadow-sx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/larkmeadow-sx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/larkmeadow-sx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/larkmeadow-sx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/larkmeadow-sx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/larkmeadow-sx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/frostline-mx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/frostline-mx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/frostline-mx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/frostline-mx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/frostline-mx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/frostline-mx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/frostline-mx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/frostline-mx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/frostline-mx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/frostline-mx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/monsoon-terraces/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/monsoon-terraces/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/monsoon-terraces/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/monsoon-terraces/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/monsoon-terraces.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/monsoon-terraces/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/monsoon-terraces/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/monsoon-terraces/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/monsoon-terraces/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/monsoon-terraces.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/mirage-flats/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/mirage-flats/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/mirage-flats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/mirage-flats/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/mirage-flats.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/mirage-flats/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/mirage-flats/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/mirage-flats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/mirage-flats/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/mirage-flats.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/glutwald-mx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/glutwald-mx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/glutwald-mx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/glutwald-mx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/glutwald-mx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/glutwald-mx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/glutwald-mx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/glutwald-mx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/glutwald-mx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/glutwald-mx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/rustleaf-hollow/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/rustleaf-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/rustleaf-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/rustleaf-hollow/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/rustleaf-hollow.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/rustleaf-hollow/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/rustleaf-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/rustleaf-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/rustleaf-hollow/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/rustleaf-hollow.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/neon-harbor-sx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/neon-harbor-sx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/neon-harbor-sx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/neon-harbor-sx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/neon-harbor-sx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/neon-harbor-sx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/neon-harbor-sx/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/neon-harbor-sx/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/neon-harbor-sx/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/neon-harbor-sx.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/pine-ridge-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/pine-ridge-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/pine-ridge-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/pine-ridge-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/pine-ridge-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/pine-ridge-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/pine-ridge-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/pine-ridge-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/pine-ridge-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/pine-ridge-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/sandglass-canyon-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/sandglass-canyon-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/sandglass-canyon-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/sandglass-canyon-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sandglass-canyon-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/sandglass-canyon-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/sandglass-canyon-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/sandglass-canyon-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/sandglass-canyon-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sandglass-canyon-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/highcrest-valley-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/highcrest-valley-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/highcrest-valley-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/highcrest-valley-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/highcrest-valley-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/highcrest-valley-gp/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/highcrest-valley-gp/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/highcrest-valley-gp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/highcrest-valley-gp/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/highcrest-valley-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/canopy-hollow/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/canopy-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/canopy-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/canopy-hollow/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/canopy-hollow.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/canopy-hollow/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/canopy-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/canopy-hollow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/canopy-hollow/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/canopy-hollow.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/tidewater-flats/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/tidewater-flats/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/tidewater-flats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/tidewater-flats/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/tidewater-flats.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/tidewater-flats/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/tidewater-flats/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/tidewater-flats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/tidewater-flats/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/tidewater-flats.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/ironcut-quarry/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/ironcut-quarry/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/ironcut-quarry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/ironcut-quarry/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/ironcut-quarry.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/ironcut-quarry/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/ironcut-quarry/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/ironcut-quarry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/ironcut-quarry/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/ironcut-quarry.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/saltpan-speedway/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/saltpan-speedway/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/saltpan-speedway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/saltpan-speedway/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/saltpan-speedway.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/saltpan-speedway/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/saltpan-speedway/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/saltpan-speedway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/saltpan-speedway/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/saltpan-speedway.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/dust-devil-freeride/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/dust-devil-freeride/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/dust-devil-freeride/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/dust-devil-freeride/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/dust-devil-freeride.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/dust-devil-freeride/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/dust-devil-freeride/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/dust-devil-freeride/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/dust-devil-freeride/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/dust-devil-freeride.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/tracks/midnight-arena/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/midnight-arena/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/midnight-arena/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/midnight-arena/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/midnight-arena.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/strecken/midnight-arena/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/tracks/midnight-arena/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/strecken/midnight-arena/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/tracks/midnight-arena/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/midnight-arena.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/dirt-bike-game/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/dirt-bike-game/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/dirt-bike-game/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/mirage-flats.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/tidewater-flats.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/dust-devil-freeride.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/supercross-game/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mxroyale.com/supercross-game/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mxroyale.com/supercross-game/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/larkmeadow-sx.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/neon-harbor-sx.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/midnight-arena.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/motorrad-spiel/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/motorrad-spiel/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sunvale-mx-park.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/glutwald-mx.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/highcrest-valley-gp.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mxroyale.com/de/motocross-spiel/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mxroyale.com/de/motocross-spiel/"/>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/larkmeadow-sx.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/pine-ridge-gp.webp</image:loc></image:image>
+    <image:image><image:loc>https://mxroyale.com/img/tracks/sandglass-canyon-gp.webp</image:loc></image:image>
   </url>
 </urlset>

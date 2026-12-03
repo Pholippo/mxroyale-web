@@ -1,0 +1,250 @@
+{
+ "/": {
+  "d": "2026-12-02",
+  "h": "328ad60460f060d8"
+ },
+ "/about/": {
+  "d": "2026-12-01",
+  "h": "e50c9a8c0809eb0a"
+ },
+ "/de/": {
+  "d": "2026-12-02",
+  "h": "3a604457989266a3"
+ },
+ "/de/anleitung/": {
+  "d": "2026-12-01",
+  "h": "bcb21a4b0ef42cf3"
+ },
+ "/de/motocross-spiel/": {
+  "d": "2026-12-02",
+  "h": "7e4d25ec772bb253"
+ },
+ "/de/motorrad-spiel/": {
+  "d": "2026-12-02",
+  "h": "d7e2e6b113b25149"
+ },
+ "/de/neuigkeiten/": {
+  "d": "2026-12-01",
+  "h": "c5b058f1762bb13f"
+ },
+ "/de/strecken/": {
+  "d": "2026-12-02",
+  "h": "3eefa940f14a7661"
+ },
+ "/de/strecken/canopy-hollow/": {
+  "d": "2026-12-02",
+  "h": "d0672c6a76450912"
+ },
+ "/de/strecken/dust-devil-freeride/": {
+  "d": "2026-12-02",
+  "h": "d62f4b1169509759"
+ },
+ "/de/strecken/frostline-mx/": {
+  "d": "2026-12-02",
+  "h": "ee8ffd3e4e429da6"
+ },
+ "/de/strecken/glutwald-mx/": {
+  "d": "2026-12-02",
+  "h": "4f119866aa4ac15c"
+ },
+ "/de/strecken/highcrest-valley-gp/": {
+  "d": "2026-12-02",
+  "h": "d3a28b744bc012d8"
+ },
+ "/de/strecken/ironcut-quarry/": {
+  "d": "2026-12-02",
+  "h": "73db46dbb01e68bd"
+ },
+ "/de/strecken/larkmeadow-sx/": {
+  "d": "2026-12-02",
+  "h": "8558791772b6659e"
+ },
+ "/de/strecken/midnight-arena/": {
+  "d": "2026-12-02",
+  "h": "ed95670ed2fec72f"
+ },
+ "/de/strecken/mirage-flats/": {
+  "d": "2026-12-02",
+  "h": "406233b42abf3221"
+ },
+ "/de/strecken/monsoon-terraces/": {
+  "d": "2026-12-02",
+  "h": "2bb0ef31e7376dd2"
+ },
+ "/de/strecken/neon-harbor-sx/": {
+  "d": "2026-12-02",
+  "h": "839fbed0ba41a359"
+ },
+ "/de/strecken/pine-ridge-gp/": {
+  "d": "2026-12-02",
+  "h": "776e25774d62d944"
+ },
+ "/de/strecken/rustleaf-hollow/": {
+  "d": "2026-12-02",
+  "h": "0b51a278c495d8cc"
+ },
+ "/de/strecken/saltpan-speedway/": {
+  "d": "2026-12-02",
+  "h": "164376d6215b3471"
+ },
+ "/de/strecken/sandglass-canyon-gp/": {
+  "d": "2026-12-02",
+  "h": "d4af9c6d3079cbc0"
+ },
+ "/de/strecken/sunvale-mx-park/": {
+  "d": "2026-12-02",
+  "h": "6c07545c92bc138f"
+ },
+ "/de/strecken/tidewater-flats/": {
+  "d": "2026-12-02",
+  "h": "8c95a74dba613e7d"
+ },
+ "/de/ueber/": {
+  "d": "2026-12-01",
+  "h": "4e007c780d6298d4"
+ },
+ "/dirt-bike-game/": {
+  "d": "2026-12-02",
+  "h": "dc3b17653104e015"
+ },
+ "/es/": {
+  "d": "2026-12-01",
+  "h": "bfdaf8f6dd6b04bc"
+ },
+ "/es/acerca-de/": {
+  "d": "2026-12-01",
+  "h": "4938a28e021cefd8"
+ },
+ "/es/como-jugar/": {
+  "d": "2026-12-01",
+  "h": "933e342c760f08d0"
+ },
+ "/es/pistas/": {
+  "d": "2026-12-01",
+  "h": "b5e37b3e0a789307"
+ },
+ "/fr/": {
+  "d": "2026-12-01",
+  "h": "425dcc8a4761dbdc"
+ },
+ "/fr/a-propos/": {
+  "d": "2026-12-01",
+  "h": "8028f0906f182a10"
+ },
+ "/fr/circuits/": {
+  "d": "2026-12-01",
+  "h": "9c5edfd7b1bff2cc"
+ },
+ "/fr/comment-jouer/": {
+  "d": "2026-12-01",
+  "h": "415e8cc6714eaa69"
+ },
+ "/how-to-play/": {
+  "d": "2026-12-02",
+  "h": "92f646ce87e7644a"
+ },
+ "/news/": {
+  "d": "2026-12-01",
+  "h": "5df0544bf726312d"
+ },
+ "/press/": {
+  "d": "2026-12-01",
+  "h": "952c04ddf37c3ef0"
+ },
+ "/presse/": {
+  "d": "2026-12-01",
+  "h": "fe543f217aa18f2c"
+ },
+ "/pt/": {
+  "d": "2026-12-01",
+  "h": "cc0c19788afa4e08"
+ },
+ "/pt/como-jogar/": {
+  "d": "2026-12-01",
+  "h": "194b04c825332ddd"
+ },
+ "/pt/pistas/": {
+  "d": "2026-12-01",
+  "h": "0a7c4547edc71633"
+ },
+ "/pt/sobre/": {
+  "d": "2026-12-01",
+  "h": "8cf00e5e68556f64"
+ },
+ "/supercross-game/": {
+  "d": "2026-12-02",
+  "h": "b5f4e0894f583572"
+ },
+ "/tracks/": {
+  "d": "2026-12-02",
+  "h": "e0bc360af8d30767"
+ },
+ "/tracks/canopy-hollow/": {
+  "d": "2026-12-02",
+  "h": "536cf07bfb72f297"
+ },
+ "/tracks/dust-devil-freeride/": {
+  "d": "2026-12-02",
+  "h": "45bb1c1feed6e937"
+ },
+ "/tracks/frostline-mx/": {
+  "d": "2026-12-02",
+  "h": "c685aab34cea18c3"
+ },
+ "/tracks/glutwald-mx/": {
+  "d": "2026-12-02",
+  "h": "716b4dee43181d26"
+ },
+ "/tracks/highcrest-valley-gp/": {
+  "d": "2026-12-02",
+  "h": "f07c81d1edb81fec"
+ },
+ "/tracks/ironcut-quarry/": {
+  "d": "2026-12-02",
+  "h": "e03e4da4df85c98a"
+ },
+ "/tracks/larkmeadow-sx/": {
+  "d": "2026-12-02",
+  "h": "e9f346706ebb6bbc"
+ },
+ "/tracks/midnight-arena/": {
+  "d": "2026-12-02",
+  "h": "8f9a02a49d1f6abd"
+ },
+ "/tracks/mirage-flats/": {
+  "d": "2026-12-02",
+  "h": "786052a03fd54fa0"
+ },
+ "/tracks/monsoon-terraces/": {
+  "d": "2026-12-02",
+  "h": "61b1a4b66f8f1cae"
+ },
+ "/tracks/neon-harbor-sx/": {
+  "d": "2026-12-02",
+  "h": "aa4d3e47df0d9bee"
+ },
+ "/tracks/pine-ridge-gp/": {
+  "d": "2026-12-02",
+  "h": "2cf1b5f06d75fe4f"
+ },
+ "/tracks/rustleaf-hollow/": {
+  "d": "2026-12-02",
+  "h": "59b63c3db19b9861"
+ },
+ "/tracks/saltpan-speedway/": {
+  "d": "2026-12-02",
+  "h": "d07c39837bb25cc8"
+ },
+ "/tracks/sandglass-canyon-gp/": {
+  "d": "2026-12-02",
+  "h": "8176755835d3524c"
+ },
+ "/tracks/sunvale-mx-park/": {
+  "d": "2026-12-02",
+  "h": "a802048671e6f63d"
+ },
+ "/tracks/tidewater-flats/": {
+  "d": "2026-12-02",
+  "h": "3edd7fc96d663b4d"
+ }
+}
