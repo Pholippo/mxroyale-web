@@ -76,6 +76,12 @@ h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif
 .hier:hover{color:var(--gelb)}
 .hier-info{display:block;color:var(--muted);font-size:14px;margin-top:-10px}
 .klein{color:var(--muted);margin-top:14px;font-size:15px}
+ul.eckdaten,ul.fakten,.sprung ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+ul.eckdaten{margin-top:14px;color:var(--muted);font-size:15px}
+ul.eckdaten li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;background:var(--gelb)}
+ul.fakten{margin-top:6px}
+.sprung{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:24px;color:var(--muted);font-size:15px}
+.sprung ul{gap:4px 18px}
 section{padding:64px 16px}
 h1,h2{font:italic 900 clamp(34px,6vw,52px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 28px}
 h1 span,h2 span{color:var(--gelb)}
@@ -403,7 +409,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
       <h1 class="claim">MX Royale: o jogo de motocross grátis para jogar online, direto no navegador</h1>
       <p class="claim-sub">Sem download, no PC, no celular e com controle.</p>
       <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Jogue grátis no CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=pt">Ou jogue aqui no mxroyale.com</a><small class="hier-info">O mesmo jogo, aqui com conta MX Royale.</small></span>
-      <p class="klein">Beta aberto · sem conta · funciona no Chrome, Edge, Firefox e Safari</p>
+      <ul class="eckdaten"><li>Beta aberto</li><li>sem conta</li><li>funciona no Chrome, Edge, Firefox e Safari</li></ul>
     </div>
   </div>
 </header>

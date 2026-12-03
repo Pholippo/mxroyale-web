@@ -11,13 +11,14 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#15130f}
 .mx{font-weight:900;font-style:italic;font-size:150px;letter-spacing:-.02em;text-shadow:0 4px 18px rgba(0,0,0,.45)}
 .pl{align-self:flex-start;margin-top:.05em;background:#f5b82e;color:#15130f;font-weight:900;font-style:italic;font-size:64px;padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid #15130f;box-shadow:4px 4px 0 #15130f}
 .zeile{margin-top:26px;font:italic 800 34px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em}
-.zeile b{color:#f5b82e}
+.zeile{display:flex;gap:0 28px}
+.zeile span+span::before{content:"";display:inline-block;width:10px;height:10px;margin:0 28px 4px 0;background:#f5b82e}
 </style></head>
 <body>
 <img class="bild" src="QUELLE" alt="">
 <div class="verlauf"></div>
 <div class="inhalt">
   <div class="logo"><span class="mx">MX</span><span class="pl">ROYALE</span></div>
-  <div class="zeile">Free motocross in your browser <b>·</b> no download <b>·</b> race friends online</div>
+  <div class="zeile"><span>Free motocross in your browser</span><span>no download</span><span>race friends online</span></div>
 </div>
 </body></html>

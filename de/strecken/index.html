@@ -101,6 +101,12 @@ h3{font:italic 800 26px/1.1 "Barlow Condensed",sans-serif;text-transform:upperca
 .strecke{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:28px 0;border-top:1px solid var(--bg3);scroll-margin-top:16px}
 .strecke p{margin:8px 0 0}
 .fakten{color:var(--muted);font-size:15px;margin-top:6px}
+ul.eckdaten,ul.fakten,.sprung ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+ul.eckdaten{margin-top:14px;color:var(--muted);font-size:15px}
+ul.eckdaten li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;background:var(--gelb)}
+ul.fakten{margin-top:6px}
+.sprung{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:24px;color:var(--muted);font-size:15px}
+.sprung ul{gap:4px 18px}
 @media (max-width:720px){.strecke{grid-template-columns:1fr;gap:12px}}
 .text{max-width:820px}
 .text h2{font-size:clamp(28px,5vw,40px);margin:44px 0 14px}
@@ -279,83 +285,83 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
   <h1>Motocross-<span>Strecken</span></h1>
   <p class="lead">MX Royale hat 15 Rennstrecken und 2 Freeride-Maps, alle kostenlos im Browser fahrbar. Vom Einsteiger-MX-Park über zwei Supercross-Strecken bis zu langen Outdoor-Grand-Prix in Wald, Wüste, Schnee und an der Küste.</p>
   <span class="wege"><a class="los cg klein-los" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Gratis auf CrazyGames spielen</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=de">Oder direkt hier auf mxroyale.com spielen</a><small class="hier-info">Gleiches Spiel – hier mit MX-Royale-Konto.</small></span>
-  <p class="klein" style="margin-top:24px"><a href="#sunvale">Sunvale MX Park</a> · <a href="#larkmeadow">Larkmeadow SX</a> · <a href="#frostline">Frostline MX</a> · <a href="#monsoon">Monsoon Terraces</a> · <a href="#mirage-flats">Mirage Flats</a> · <a href="#herbst">Glutwald MX</a> · <a href="#rustleaf">Rustleaf Hollow</a> · <a href="#neonharbor">Neon Harbor SX</a> · <a href="#pine-ridge">Pine Ridge GP</a> · <a href="#sandglass">Sandglass Canyon GP</a> · <a href="#highcrest">Highcrest Valley GP</a> · <a href="#canopy">Canopy Hollow</a> · <a href="#tidewater">Tidewater Flats</a> · <a href="#ironcut">Ironcut Quarry</a> · <a href="#saltpan">Saltpan Speedway</a> · <a href="#freeride">Dust Devil Freeride</a> · <a href="#arena">Midnight Arena</a></p>
+  <nav class="sprung" aria-label="Strecken"><ul><li><a href="#sunvale">Sunvale MX Park</a></li><li><a href="#larkmeadow">Larkmeadow SX</a></li><li><a href="#frostline">Frostline MX</a></li><li><a href="#monsoon">Monsoon Terraces</a></li><li><a href="#mirage-flats">Mirage Flats</a></li><li><a href="#herbst">Glutwald MX</a></li><li><a href="#rustleaf">Rustleaf Hollow</a></li><li><a href="#neonharbor">Neon Harbor SX</a></li><li><a href="#pine-ridge">Pine Ridge GP</a></li><li><a href="#sandglass">Sandglass Canyon GP</a></li><li><a href="#highcrest">Highcrest Valley GP</a></li><li><a href="#canopy">Canopy Hollow</a></li><li><a href="#tidewater">Tidewater Flats</a></li><li><a href="#ironcut">Ironcut Quarry</a></li><li><a href="#saltpan">Saltpan Speedway</a></li><li><a href="#freeride">Dust Devil Freeride</a></li><li><a href="#arena">Midnight Arena</a></li></ul></nav>
 </div></section>
 <section style="padding-top:8px"><div class="wrap">
 <article class="strecke" id="sunvale">
   <img src="/img/tracks/sunvale-mx-park.webp" srcset="/img/tracks/sunvale-mx-park-480.webp 480w, /img/tracks/sunvale-mx-park.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Motocross-Fahrer im Pulk in einer Wiesenkurve, Erde fliegt – Sunvale MX Park in MX Royale" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Sunvale MX Park</h2><span class="tag">Einsteiger</span><span class="tag grau">Motocross</span>
-  <p>Hier fangen die meisten an. Breite Wiesenkurven, Roller und kleine Tables führen über Kuhweiden und an Heuballen vorbei, ein Abschnitt geht mitten durch den Bach. Ideal, um den Pop und die ersten Whips zu lernen.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Hier fangen die meisten an. Breite Wiesenkurven, Roller und kleine Tables führen über Kuhweiden und an Heuballen vorbei, ein Abschnitt geht mitten durch den Bach. Ideal, um den Pop und die ersten Whips zu lernen.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="larkmeadow">
   <img src="/img/tracks/larkmeadow-sx.webp" srcset="/img/tracks/larkmeadow-sx-480.webp 480w, /img/tracks/larkmeadow-sx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer in der Luft unter Stadion-Flutlicht bei Nacht – Larkmeadow SX in MX Royale" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Larkmeadow SX</h2><span class="tag">Mittel</span><span class="tag grau">Supercross</span>
-  <p>Eine kurze, enge Supercross-Strecke unter Flutlicht. Rhythmus-Reihen, Whoops und eine Sand-Sektion folgen dicht aufeinander, am Ende der Runde warten ein SX-Double und ein Triple über die Ziellinie.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Eine kurze, enge Supercross-Strecke unter Flutlicht. Rhythmus-Reihen, Whoops und eine Sand-Sektion folgen dicht aufeinander, am Ende der Runde warten ein SX-Double und ein Triple über die Ziellinie.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="frostline">
   <img src="/img/tracks/frostline-mx.webp" srcset="/img/tracks/frostline-mx-480.webp 480w, /img/tracks/frostline-mx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer springt vor Bergspitzen im Abendrot – Frostline MX in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Frostline MX</h2><span class="tag">Mittel</span><span class="tag grau">Schnee</span>
-  <p>Frostline führt im Winter eine Skipiste hinunter: entlang der Lifttrasse, an Schneekanonen vorbei und über den Frozen Creek Gap. Schneewellen und ein großer Sprung auf die Zielgerade schließen die Runde.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Frostline führt im Winter eine Skipiste hinunter: entlang der Lifttrasse, an Schneekanonen vorbei und über den Frozen Creek Gap. Schneewellen und ein großer Sprung auf die Zielgerade schließen die Runde.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="monsoon">
   <img src="/img/tracks/monsoon-terraces.webp" srcset="/img/tracks/monsoon-terraces-480.webp 480w, /img/tracks/monsoon-terraces.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Erdpiste zwischen Reisterrassen und Palmen – Monsoon Terraces in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Monsoon Terraces</h2><span class="tag">Mittel</span><span class="tag grau">Motocross</span>
-  <p>Ein flüssiger Kurs am Terrassenhang. Eine Sprung-Kette geht von Terrasse zu Terrasse, die Strecke führt an Bambus vorbei und entlang eines Holz-Aquädukts. Hier zählt eine saubere Linie mehr als rohes Tempo.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Ein flüssiger Kurs am Terrassenhang. Eine Sprung-Kette geht von Terrasse zu Terrasse, die Strecke führt an Bambus vorbei und entlang eines Holz-Aquädukts. Hier zählt eine saubere Linie mehr als rohes Tempo.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="mirage-flats">
   <img src="/img/tracks/mirage-flats.webp" srcset="/img/tracks/mirage-flats-480.webp 480w, /img/tracks/mirage-flats.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer springt mit dem Motocross-Bike über Güterwaggons in der Wüste – Mirage Flats in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Mirage Flats</h2><span class="tag">Mittel bis schwer</span><span class="tag grau">Wüste</span>
-  <p>Ein Sprungpark in der Wüste. Mit dem Rail Gap geht es über die Bahngleise, auf dem Salzsee-Boden durch ein Waschbrett, zum Schluss über den Fata-Morgana-Table. Viel Airtime, wenig Platz für Fehler bei der Landung.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Ein Sprungpark in der Wüste. Mit dem Rail Gap geht es über die Bahngleise, auf dem Salzsee-Boden durch ein Waschbrett, zum Schluss über den Fata-Morgana-Table. Viel Airtime, wenig Platz für Fehler bei der Landung.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="herbst">
   <img src="/img/tracks/glutwald-mx.webp" srcset="/img/tracks/glutwald-mx-480.webp 480w, /img/tracks/glutwald-mx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer auf einer Herbstwald-Strecke zwischen Feuersäulen – Glutwald MX in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Glutwald MX</h2><span class="tag">Mittel bis schwer</span><span class="tag grau">Wald</span>
-  <p>Eine Herbstwald-Strecke im Abendlicht. Neben drei Sprüngen brennt Feuer, bergauf wartet ein großer Step-up, bergab ein großer Step-down ins Tal. Dazwischen Laub, Wurzeln und Rhythmus-Passagen.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Eine Herbstwald-Strecke im Abendlicht. Neben drei Sprüngen brennt Feuer, bergauf wartet ein großer Step-up, bergab ein großer Step-down ins Tal. Dazwischen Laub, Wurzeln und Rhythmus-Passagen.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="rustleaf">
   <img src="/img/tracks/rustleaf-hollow.webp" srcset="/img/tracks/rustleaf-hollow-480.webp 480w, /img/tracks/rustleaf-hollow.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Strecke unter einer Startbrücke im Herbstwald – Rustleaf Hollow in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Rustleaf Hollow</h2><span class="tag">Mittel bis schwer</span><span class="tag grau">Wald</span>
-  <p>Eng und kurvig: Rustleaf schlängelt sich durch den Herbstwald, über Wurzelteppiche, durch eine Matsch-Senke, die Holzrücke-Gasse entlang und an einem Bagger vorbei. Eine Strecke für genaues Lenken statt Vollgas.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Eng und kurvig: Rustleaf schlängelt sich durch den Herbstwald, über Wurzelteppiche, durch eine Matsch-Senke, die Holzrücke-Gasse entlang und an einem Bagger vorbei. Eine Strecke für genaues Lenken statt Vollgas.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="neonharbor">
   <img src="/img/tracks/neon-harbor-sx.webp" srcset="/img/tracks/neon-harbor-sx-480.webp 480w, /img/tracks/neon-harbor-sx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Sprung bei Nacht an einem leuchtenden Neon-Schild auf einer Hafen-Supercross-Strecke – Neon Harbor SX in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Neon Harbor SX</h2><span class="tag">Mittel bis schwer</span><span class="tag grau">Supercross</span>
-  <p>Die zweite Supercross-Strecke liegt nachts in einer Hafenhalle. Gesprungen wird über einen Table aus Containern, gewendet unter dem Kran, dazu Dock-Whoops und das Harbor Triple.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Die zweite Supercross-Strecke liegt nachts in einer Hafenhalle. Gesprungen wird über einen Table aus Containern, gewendet unter dem Kran, dazu Dock-Whoops und das Harbor Triple.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="pine-ridge">
   <img src="/img/tracks/pine-ridge-gp.webp" srcset="/img/tracks/pine-ridge-gp-480.webp 480w, /img/tracks/pine-ridge-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Anlieger-Kurve auf einer Grand-Prix-Strecke im Kiefernwald – Pine Ridge GP in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Pine Ridge GP</h2><span class="tag">Schwer</span><span class="tag grau">Grand Prix</span>
-  <p>Ein klassischer Outdoor-Grand-Prix durch den Kiefernwald. Die Strecke klettert den Horsepower Hill hinauf, führt über Wurzeln und Doubles den Kamm entlang und durch den Wald zurück. Lange Runden, volles Starterfeld mit 12 Fahrern.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Ein klassischer Outdoor-Grand-Prix durch den Kiefernwald. Die Strecke klettert den Horsepower Hill hinauf, führt über Wurzeln und Doubles den Kamm entlang und durch den Wald zurück. Lange Runden, volles Starterfeld mit 12 Fahrern.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="sandglass">
   <img src="/img/tracks/sandglass-canyon-gp.webp" srcset="/img/tracks/sandglass-canyon-gp-480.webp 480w, /img/tracks/sandglass-canyon-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Wüstenstrecke unter roten Canyon-Wänden – Sandglass Canyon GP in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Sandglass Canyon GP</h2><span class="tag">Schwer</span><span class="tag grau">Canyon</span>
-  <p>Sandglass führt durch rote Wüsten-Canyons: Felsstufen und Felsplatten, ein Table oben auf der Mesa, ein enger Slot-Canyon, ein Drop von der Klippe und ein Road Gap über den Highway, dann durch die Whoops im Trockental zurück.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Sandglass führt durch rote Wüsten-Canyons: Felsstufen und Felsplatten, ein Table oben auf der Mesa, ein enger Slot-Canyon, ein Drop von der Klippe und ein Road Gap über den Highway, dann durch die Whoops im Trockental zurück.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="highcrest">
   <img src="/img/tracks/highcrest-valley-gp.webp" srcset="/img/tracks/highcrest-valley-gp-480.webp 480w, /img/tracks/highcrest-valley-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer in der Luft neben einem Steinbogen über einem Bergtal – Highcrest Valley GP in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Highcrest Valley GP</h2><span class="tag">Schwer</span><span class="tag grau">Berg</span>
-  <p>Die schnellste Outdoor-Strecke: Highcrest steigt 38 Meter durch Wald und Fels an, über Kalkplatten und Serpentinen zum Gipfel, und fällt dann durch ein Felstor und an einem Wasserfall vorbei ab.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Die schnellste Outdoor-Strecke: Highcrest steigt 38 Meter durch Wald und Fels an, über Kalkplatten und Serpentinen zum Gipfel, und fällt dann durch ein Felstor und an einem Wasserfall vorbei ab.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="canopy">
   <img src="/img/tracks/canopy-hollow.webp" srcset="/img/tracks/canopy-hollow-480.webp 480w, /img/tracks/canopy-hollow.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer auf roter Erde im Regenwald, Zuschauer am Rand – Canopy Hollow in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Canopy Hollow</h2><span class="tag">Schwer</span><span class="tag grau">Regenwald</span>
-  <p>Eine kurvige Regenwald-Strecke in einer Senke. Es geht über einen Schlucht-Gap und eine Hängebrücke, durch einen Baumtunnel, am Wasserfall vorbei und über den Dragon’s Back.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Eine kurvige Regenwald-Strecke in einer Senke. Es geht über einen Schlucht-Gap und eine Hängebrücke, durch einen Baumtunnel, am Wasserfall vorbei und über den Dragon’s Back.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="tidewater">
   <img src="/img/tracks/tidewater-flats.webp" srcset="/img/tracks/tidewater-flats-480.webp 480w, /img/tracks/tidewater-flats.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Fahrer scrubbt einen Sprung auf einer Strandstrecke mit Palmen – Tidewater Flats in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Tidewater Flats</h2><span class="tag">Schwer</span><span class="tag grau">Strand</span>
-  <p>Sandfahren an der Küste bei Ebbe. Überall Rippeln und weicher Sand, ein Gap über den Priel, eine Kehre am Leuchtfeuer, eine Gasse zwischen den Buhnen und eine Linie mitten durch ein altes Schiffswrack.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Sandfahren an der Küste bei Ebbe. Überall Rippeln und weicher Sand, ein Gap über den Priel, eine Kehre am Leuchtfeuer, eine Gasse zwischen den Buhnen und eine Linie mitten durch ein altes Schiffswrack.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="ironcut">
   <img src="/img/tracks/ironcut-quarry.webp" srcset="/img/tracks/ironcut-quarry-480.webp 480w, /img/tracks/ironcut-quarry.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Anlieger-Kurve in einem grauen Steinbruch – Ironcut Quarry in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Ironcut Quarry</h2><span class="tag">Schwer</span><span class="tag grau">Steinbruch</span>
-  <p>Ironcut klettert in Serpentinen von Terrasse zu Terrasse durch einen stillgelegten Steinbruch. Oben an der Kante wartet ein Drachenrücken, dann geht es steil zurück in die Grube.</p><p class="fakten">Starterfeld: 10 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Ironcut klettert in Serpentinen von Terrasse zu Terrasse durch einen stillgelegten Steinbruch. Oben an der Kante wartet ein Drachenrücken, dann geht es steil zurück in die Grube.</p><ul class="fakten"><li>Starterfeld: 10 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="saltpan">
   <img src="/img/tracks/saltpan-speedway.webp" srcset="/img/tracks/saltpan-speedway-480.webp 480w, /img/tracks/saltpan-speedway.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Strecke über einen weißen Salzsee mit Salzhaufen – Saltpan Speedway in MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Saltpan Speedway</h2><span class="tag">Schwer</span><span class="tag grau">Salzsee</span>
-  <p>Weit und schnell: Saltpan führt über einen Salzsee mit langen Geraden und Rollern. Höhepunkte sind das Salt Crust Triple und ein Table am Förderband der Saline.</p><p class="fakten">Starterfeld: 12 Fahrer · Zeitfahren mit Geist und Medaillen</p></div>
+  <p>Weit und schnell: Saltpan führt über einen Salzsee mit langen Geraden und Rollern. Höhepunkte sind das Salt Crust Triple und ein Table am Förderband der Saline.</p><ul class="fakten"><li>Starterfeld: 12 Fahrer</li><li>Zeitfahren mit Geist und Medaillen</li></ul></div>
 </article>
 <article class="strecke" id="freeride">
   <img src="/img/tracks/dust-devil-freeride.webp" srcset="/img/tracks/dust-devil-freeride-480.webp 480w, /img/tracks/dust-devil-freeride.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Wüsten-Freeride-Map mit Sprung-Linien von oben – Dust Devil Freeride in MX Royale" loading="lazy" decoding="async">

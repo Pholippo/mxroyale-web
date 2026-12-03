@@ -101,6 +101,12 @@ h3{font:italic 800 26px/1.1 "Barlow Condensed",sans-serif;text-transform:upperca
 .strecke{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:28px 0;border-top:1px solid var(--bg3);scroll-margin-top:16px}
 .strecke p{margin:8px 0 0}
 .fakten{color:var(--muted);font-size:15px;margin-top:6px}
+ul.eckdaten,ul.fakten,.sprung ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+ul.eckdaten{margin-top:14px;color:var(--muted);font-size:15px}
+ul.eckdaten li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;background:var(--gelb)}
+ul.fakten{margin-top:6px}
+.sprung{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:24px;color:var(--muted);font-size:15px}
+.sprung ul{gap:4px 18px}
 @media (max-width:720px){.strecke{grid-template-columns:1fr;gap:12px}}
 .text{max-width:820px}
 .text h2{font-size:clamp(28px,5vw,40px);margin:44px 0 14px}
@@ -279,83 +285,83 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
   <h1>Circuits de <span>motocross</span></h1>
   <p class="lead">MX Royale compte 15 circuits de course et 2 cartes freeride, tous gratuits dans ton navigateur. Ils vont d’un parc MX pour débutants à deux circuits de supercross et de longs Grands Prix outdoor en forêt, dans le désert, sur la neige et sur la côte.</p>
   <span class="wege"><a class="los cg klein-los" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Joue gratuitement sur CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=fr">Ou joue ici sur mxroyale.com</a><small class="hier-info">Le même jeu, ici avec un compte MX Royale.</small></span>
-  <p class="klein" style="margin-top:24px"><a href="#sunvale">Sunvale MX Park</a> · <a href="#larkmeadow">Larkmeadow SX</a> · <a href="#frostline">Frostline MX</a> · <a href="#monsoon">Monsoon Terraces</a> · <a href="#mirage-flats">Mirage Flats</a> · <a href="#herbst">Glutwald MX</a> · <a href="#rustleaf">Rustleaf Hollow</a> · <a href="#neonharbor">Neon Harbor SX</a> · <a href="#pine-ridge">Pine Ridge GP</a> · <a href="#sandglass">Sandglass Canyon GP</a> · <a href="#highcrest">Highcrest Valley GP</a> · <a href="#canopy">Canopy Hollow</a> · <a href="#tidewater">Tidewater Flats</a> · <a href="#ironcut">Ironcut Quarry</a> · <a href="#saltpan">Saltpan Speedway</a> · <a href="#freeride">Dust Devil Freeride</a> · <a href="#arena">Midnight Arena</a></p>
+  <nav class="sprung" aria-label="Circuits"><ul><li><a href="#sunvale">Sunvale MX Park</a></li><li><a href="#larkmeadow">Larkmeadow SX</a></li><li><a href="#frostline">Frostline MX</a></li><li><a href="#monsoon">Monsoon Terraces</a></li><li><a href="#mirage-flats">Mirage Flats</a></li><li><a href="#herbst">Glutwald MX</a></li><li><a href="#rustleaf">Rustleaf Hollow</a></li><li><a href="#neonharbor">Neon Harbor SX</a></li><li><a href="#pine-ridge">Pine Ridge GP</a></li><li><a href="#sandglass">Sandglass Canyon GP</a></li><li><a href="#highcrest">Highcrest Valley GP</a></li><li><a href="#canopy">Canopy Hollow</a></li><li><a href="#tidewater">Tidewater Flats</a></li><li><a href="#ironcut">Ironcut Quarry</a></li><li><a href="#saltpan">Saltpan Speedway</a></li><li><a href="#freeride">Dust Devil Freeride</a></li><li><a href="#arena">Midnight Arena</a></li></ul></nav>
 </div></section>
 <section style="padding-top:8px"><div class="wrap">
 <article class="strecke" id="sunvale">
   <img src="/img/tracks/sunvale-mx-park.webp" srcset="/img/tracks/sunvale-mx-park-480.webp 480w, /img/tracks/sunvale-mx-park.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilotes de motocross dans un virage herbeux, la terre vole – Sunvale MX Park dans MX Royale" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Sunvale MX Park</h2><span class="tag">Débutant</span><span class="tag grau">Motocross</span>
-  <p>La plupart des pilotes commencent ici. De larges virages dans l’herbe, des rollers et de petites tables passent entre les prés à vaches et les bottes de foin, et une section traverse carrément le ruisseau. Parfait pour apprendre le pop et tes premiers whips.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>La plupart des pilotes commencent ici. De larges virages dans l’herbe, des rollers et de petites tables passent entre les prés à vaches et les bottes de foin, et une section traverse carrément le ruisseau. Parfait pour apprendre le pop et tes premiers whips.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="larkmeadow">
   <img src="/img/tracks/larkmeadow-sx.webp" srcset="/img/tracks/larkmeadow-sx-480.webp 480w, /img/tracks/larkmeadow-sx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote en l’air sous les projecteurs du stade la nuit – Larkmeadow SX dans MX Royale" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Larkmeadow SX</h2><span class="tag">Moyen</span><span class="tag grau">Supercross</span>
-  <p>Un circuit de supercross court et serré sous les projecteurs du stade. Sections de rythme, whoops et sable s’enchaînent, et le tour se termine par un double SX et un triple au-dessus de la ligne d’arrivée.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un circuit de supercross court et serré sous les projecteurs du stade. Sections de rythme, whoops et sable s’enchaînent, et le tour se termine par un double SX et un triple au-dessus de la ligne d’arrivée.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="frostline">
   <img src="/img/tracks/frostline-mx.webp" srcset="/img/tracks/frostline-mx-480.webp 480w, /img/tracks/frostline-mx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote sautant devant des sommets éclairés par le soleil du soir – Frostline MX dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Frostline MX</h2><span class="tag">Moyen</span><span class="tag grau">Neige</span>
-  <p>Frostline descend une piste de ski en hiver : le long du télésiège, devant les canons à neige et au-dessus du Frozen Creek Gap. Des bosses de neige et un grand saut vers la ligne droite d’arrivée bouclent le tour.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Frostline descend une piste de ski en hiver : le long du télésiège, devant les canons à neige et au-dessus du Frozen Creek Gap. Des bosses de neige et un grand saut vers la ligne droite d’arrivée bouclent le tour.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="monsoon">
   <img src="/img/tracks/monsoon-terraces.webp" srcset="/img/tracks/monsoon-terraces-480.webp 480w, /img/tracks/monsoon-terraces.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Piste en terre entre rizières en terrasses et palmiers – Monsoon Terraces dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Monsoon Terraces</h2><span class="tag">Moyen</span><span class="tag grau">Motocross</span>
-  <p>Un tracé fluide sur une colline en terrasses. Une série de sauts descend de terrasse en terrasse, le circuit longe les bambous et un aqueduc en bois. Ici, une trajectoire propre compte plus que la vitesse pure.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un tracé fluide sur une colline en terrasses. Une série de sauts descend de terrasse en terrasse, le circuit longe les bambous et un aqueduc en bois. Ici, une trajectoire propre compte plus que la vitesse pure.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="mirage-flats">
   <img src="/img/tracks/mirage-flats.webp" srcset="/img/tracks/mirage-flats-480.webp 480w, /img/tracks/mirage-flats.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote sautant au-dessus de wagons de marchandises dans le désert – Mirage Flats dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Mirage Flats</h2><span class="tag">Moyen–difficile</span><span class="tag grau">Désert</span>
-  <p>Un parc à sauts dans le désert. Le Rail Gap te fait passer au-dessus de la voie ferrée, tu traverses une tôle ondulée sur le lac asséché et tu finis par la table Mirage. Beaucoup de temps en l’air, peu de marge d’erreur à la réception.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un parc à sauts dans le désert. Le Rail Gap te fait passer au-dessus de la voie ferrée, tu traverses une tôle ondulée sur le lac asséché et tu finis par la table Mirage. Beaucoup de temps en l’air, peu de marge d’erreur à la réception.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="herbst">
   <img src="/img/tracks/glutwald-mx.webp" srcset="/img/tracks/glutwald-mx-480.webp 480w, /img/tracks/glutwald-mx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote sur un circuit en forêt d’automne entre des jets de feu – Glutwald MX dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Glutwald MX</h2><span class="tag">Moyen–difficile</span><span class="tag grau">Forêt</span>
-  <p>Un circuit en forêt d’automne dans la lumière rasante du soir. Trois sauts sont bordés de feu, la montée a un grand step-up et la descente un grand step-down vers la vallée. Entre les deux : feuilles, racines et sections de rythme.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un circuit en forêt d’automne dans la lumière rasante du soir. Trois sauts sont bordés de feu, la montée a un grand step-up et la descente un grand step-down vers la vallée. Entre les deux : feuilles, racines et sections de rythme.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="rustleaf">
   <img src="/img/tracks/rustleaf-hollow.webp" srcset="/img/tracks/rustleaf-hollow-480.webp 480w, /img/tracks/rustleaf-hollow.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Piste sous une passerelle de départ en forêt d’automne – Rustleaf Hollow dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Rustleaf Hollow</h2><span class="tag">Moyen–difficile</span><span class="tag grau">Forêt</span>
-  <p>Étroit et sinueux : Rustleaf serpente dans la forêt d’automne sur des tapis de racines, à travers un creux boueux, le long d’un layon de débardage et devant une pelleteuse. Un circuit qui demande de la précision plutôt que de rouler à fond.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Étroit et sinueux : Rustleaf serpente dans la forêt d’automne sur des tapis de racines, à travers un creux boueux, le long d’un layon de débardage et devant une pelleteuse. Un circuit qui demande de la précision plutôt que de rouler à fond.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="neonharbor">
   <img src="/img/tracks/neon-harbor-sx.webp" srcset="/img/tracks/neon-harbor-sx-480.webp 480w, /img/tracks/neon-harbor-sx.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Saut de nuit devant une enseigne néon sur un circuit de supercross portuaire – Neon Harbor SX dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Neon Harbor SX</h2><span class="tag">Moyen–difficile</span><span class="tag grau">Supercross</span>
-  <p>Le deuxième circuit de supercross se trouve de nuit dans un hangar du port. Tu sautes une table faite de conteneurs, tu tournes sous une grue, tu te bats dans les whoops du quai et tu tentes le Harbor Triple.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Le deuxième circuit de supercross se trouve de nuit dans un hangar du port. Tu sautes une table faite de conteneurs, tu tournes sous une grue, tu te bats dans les whoops du quai et tu tentes le Harbor Triple.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="pine-ridge">
   <img src="/img/tracks/pine-ridge-gp.webp" srcset="/img/tracks/pine-ridge-gp-480.webp 480w, /img/tracks/pine-ridge-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Virage relevé sur un Grand Prix en forêt de pins – Pine Ridge GP dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Pine Ridge GP</h2><span class="tag">Difficile</span><span class="tag grau">Grand Prix</span>
-  <p>Un Grand Prix outdoor classique dans une forêt de pins. Le circuit grimpe Horsepower Hill, longe la crête sur des racines et des doubles, puis redescend à travers la forêt. Des tours longs et une grille complète de 12 pilotes.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un Grand Prix outdoor classique dans une forêt de pins. Le circuit grimpe Horsepower Hill, longe la crête sur des racines et des doubles, puis redescend à travers la forêt. Des tours longs et une grille complète de 12 pilotes.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="sandglass">
   <img src="/img/tracks/sandglass-canyon-gp.webp" srcset="/img/tracks/sandglass-canyon-gp-480.webp 480w, /img/tracks/sandglass-canyon-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Piste dans le désert sous des parois de canyon rouges – Sandglass Canyon GP dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Sandglass Canyon GP</h2><span class="tag">Difficile</span><span class="tag grau">Canyon</span>
-  <p>Sandglass t’emmène à travers des canyons rouges du désert. Marches et dalles rocheuses, une table au sommet d’une mesa, un canyon étroit, un drop depuis une falaise et un Road Gap au-dessus de la route, puis retour par le lit asséché à travers les whoops.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Sandglass t’emmène à travers des canyons rouges du désert. Marches et dalles rocheuses, une table au sommet d’une mesa, un canyon étroit, un drop depuis une falaise et un Road Gap au-dessus de la route, puis retour par le lit asséché à travers les whoops.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="highcrest">
   <img src="/img/tracks/highcrest-valley-gp.webp" srcset="/img/tracks/highcrest-valley-gp-480.webp 480w, /img/tracks/highcrest-valley-gp.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote en l’air à côté d’une arche de pierre au-dessus d’une vallée de montagne – Highcrest Valley GP dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Highcrest Valley GP</h2><span class="tag">Difficile</span><span class="tag grau">Montagne</span>
-  <p>Le circuit outdoor le plus rapide : Highcrest grimpe de 38 mètres à travers forêt et rochers, sur des dalles calcaires et par des lacets jusqu’au sommet, puis redescend par une porte rocheuse et devant une cascade.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Le circuit outdoor le plus rapide : Highcrest grimpe de 38 mètres à travers forêt et rochers, sur des dalles calcaires et par des lacets jusqu’au sommet, puis redescend par une porte rocheuse et devant une cascade.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="canopy">
   <img src="/img/tracks/canopy-hollow.webp" srcset="/img/tracks/canopy-hollow-480.webp 480w, /img/tracks/canopy-hollow.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote sur une piste de terre rouge en forêt tropicale, avec des spectateurs – Canopy Hollow dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Canopy Hollow</h2><span class="tag">Difficile</span><span class="tag grau">Forêt tropicale</span>
-  <p>Un circuit sinueux en forêt tropicale, au fond d’une cuvette. Saute un gap au-dessus d’une gorge, traverse un pont suspendu, passe dans un tunnel d’arbres et devant une cascade, et garde l’équilibre sur le dragon’s back.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Un circuit sinueux en forêt tropicale, au fond d’une cuvette. Saute un gap au-dessus d’une gorge, traverse un pont suspendu, passe dans un tunnel d’arbres et devant une cascade, et garde l’équilibre sur le dragon’s back.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="tidewater">
   <img src="/img/tracks/tidewater-flats.webp" srcset="/img/tracks/tidewater-flats-480.webp 480w, /img/tracks/tidewater-flats.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Pilote en scrub sur un saut d’une piste de plage bordée de palmiers – Tidewater Flats dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Tidewater Flats</h2><span class="tag">Difficile</span><span class="tag grau">Plage</span>
-  <p>Du sable sur la côte à marée basse. Des rides et du sable mou partout, un gap au-dessus d’un chenal de marée, un virage près du phare, un couloir entre les épis et une trajectoire en plein milieu d’une vieille épave.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Du sable sur la côte à marée basse. Des rides et du sable mou partout, un gap au-dessus d’un chenal de marée, un virage près du phare, un couloir entre les épis et une trajectoire en plein milieu d’une vieille épave.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="ironcut">
   <img src="/img/tracks/ironcut-quarry.webp" srcset="/img/tracks/ironcut-quarry-480.webp 480w, /img/tracks/ironcut-quarry.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Virage relevé dans une carrière de pierre grise – Ironcut Quarry dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Ironcut Quarry</h2><span class="tag">Difficile</span><span class="tag grau">Carrière</span>
-  <p>Ironcut grimpe en lacets de terrasse en terrasse dans une carrière désaffectée. En haut, tu roules sur un dragon’s back le long du bord avant une descente raide qui te ramène au fond de la fosse.</p><p class="fakten">Grille : 10 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Ironcut grimpe en lacets de terrasse en terrasse dans une carrière désaffectée. En haut, tu roules sur un dragon’s back le long du bord avant une descente raide qui te ramène au fond de la fosse.</p><ul class="fakten"><li>Grille : 10 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="saltpan">
   <img src="/img/tracks/saltpan-speedway.webp" srcset="/img/tracks/saltpan-speedway-480.webp 480w, /img/tracks/saltpan-speedway.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Piste sur un lac salé blanc avec des tas de sel – Saltpan Speedway dans MX Royale" loading="lazy" decoding="async">
   <div><h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 8px">Saltpan Speedway</h2><span class="tag">Difficile</span><span class="tag grau">Lac salé</span>
-  <p>Large et rapide : Saltpan traverse un lac salé avec de longues lignes droites et des rollers. Les temps forts sont le Salt Crust Triple et une table à côté du convoyeur des salines.</p><p class="fakten">Grille : 12 pilotes · Contre-la-montre avec fantôme et médailles</p></div>
+  <p>Large et rapide : Saltpan traverse un lac salé avec de longues lignes droites et des rollers. Les temps forts sont le Salt Crust Triple et une table à côté du convoyeur des salines.</p><ul class="fakten"><li>Grille : 12 pilotes</li><li>Contre-la-montre avec fantôme et médailles</li></ul></div>
 </article>
 <article class="strecke" id="freeride">
   <img src="/img/tracks/dust-devil-freeride.webp" srcset="/img/tracks/dust-devil-freeride-480.webp 480w, /img/tracks/dust-devil-freeride.webp 960w" sizes="(max-width:720px) 100vw, 560px" width="960" height="540" alt="Carte freeride dans le désert avec des lignes de sauts, vue d’en haut – Dust Devil Freeride dans MX Royale" loading="lazy" decoding="async">
