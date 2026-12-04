@@ -40,8 +40,8 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--gelb);color:var(--bg);padding:8px 12px}
 .nav{position:relative;z-index:2;padding:14px 16px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}
-.marke{font:italic 900 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:-.01em}
-.marke span{background:var(--gelb);color:var(--bg);padding:1px 6px 0;display:inline-block;transform:skewX(-10deg)}
+.marke{display:inline-block;line-height:0;text-decoration:none}
+.marke img{display:block;height:32px;width:auto}
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-weight:700;font-size:16px}
 .nav ul a{text-decoration:none;display:inline-block;padding:6px 0}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gelb)}
@@ -49,9 +49,7 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .hero-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 16%),linear-gradient(0deg,var(--bg) 2%,rgba(21,19,15,.55) 40%,rgba(21,19,15,.1) 75%)}
 .hero-inhalt{position:relative;z-index:2;align-self:end;padding:0 16px 9vh}
-.logo{display:inline-flex;flex-direction:column;line-height:.82;font-family:"Barlow Condensed",sans-serif}
-.logo .mx{font-weight:900;font-style:italic;font-size:clamp(84px,19vw,170px);letter-spacing:-.02em}
-.logo .pl{align-self:flex-start;margin-top:.05em;background:var(--gelb);color:var(--bg);font-weight:900;font-style:italic;font-size:clamp(36px,8vw,72px);padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid var(--bg);box-shadow:4px 4px 0 var(--bg)}
+.logo img{display:block;height:clamp(130px,26vw,210px);width:auto}
 h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif;text-transform:none;margin:26px 0 6px;max-width:680px}
 .claim-sub{font:600 clamp(17px,2.4vw,21px)/1.3 "Barlow Semi Condensed",sans-serif;margin:0 0 26px;color:var(--muted)}
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
@@ -183,12 +181,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
-<nav class="nav" aria-label="Hauptmenü"><div class="wrap"><a class="marke" href="/de/">MX <span>ROYALE</span></a><ul><li><a href="/de/strecken/">Strecken</a></li><li><a href="/de/anleitung/">Anleitung</a></li><li><a href="/de/ueber/">Über das Spiel</a></li><li class="sprachen"><a href="/de/motorrad-spiel/" aria-current="true" title="Deutsch">DE</a></li></ul></div></nav>
+<nav class="nav" aria-label="Hauptmenü"><div class="wrap"><a class="marke" href="/de/"><img src="/img/logo/mxroyale-zeile-farbe-dunkel.svg" alt="MX Royale" width="201" height="32"></a><ul><li><a href="/de/strecken/">Strecken</a></li><li><a href="/de/anleitung/">Anleitung</a></li><li><a href="/de/ueber/">Über das Spiel</a></li><li class="sprachen"><a href="/de/motorrad-spiel/" aria-current="true" title="Deutsch">DE</a></li></ul></div></nav>
 <main id="inhalt">
 <section class="seitenkopf"><div class="wrap text">
   <h1>Motorrad-Spiel <span>online</span></h1>
   <p class="lead">Du suchst ein Motorrad-Spiel, das du sofort online spielen kannst? MX Royale ist ein kostenloses Motocross-Spiel im Browser. Es läuft am PC, am Mac, am Handy und am Tablet – ohne Download, ohne Installation und ohne Konto.</p>
-  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Gratis auf CrazyGames spielen</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=de">Oder direkt hier auf mxroyale.com spielen</a><small class="hier-info">Gleiches Spiel – hier mit MX-Royale-Konto.</small></span>
+  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Gratis auf CrazyGames spielen</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=de">Oder direkt hier auf mxroyale.com spielen</a></span>
 </div></section>
 <section style="padding-top:8px"><div class="wrap">
   <h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 18px">Die <span>Strecken</span></h2>
@@ -213,7 +211,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 <section class="dunkel" id="faq"><div class="wrap faq">
   <h2>Fragen & <span>Antworten</span></h2>
   <h3>Brauche ich für das Motorrad-Spiel einen Download?</h3><p>Nein. MX Royale ist ein kostenloses Motocross-Spiel, das im Browser am PC und am Handy läuft, ohne Download, ohne Installation und ohne Konto.</p><h3>Kostet das Motorrad-Spiel etwas?</h3><p>Nein, MX Royale ist komplett kostenlos und hat keine In-Game-Käufe. Auf mxroyale.com gibt es keine Werbung, auf CrazyGames zeigt die Seite ihre eigene Werbung.</p><h3>Kann ich am Handy Motorrad fahren?</h3><p>Ja, MX Royale läuft am Handy und Tablet im Querformat mit Touch-Steuerung und auf Wunsch Neige-Steuerung.</p>
-  <p style="margin-top:28px"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Gratis auf CrazyGames spielen</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=de">Oder direkt hier auf mxroyale.com spielen</a><small class="hier-info">Gleiches Spiel – hier mit MX-Royale-Konto.</small></span></p>
+  <p style="margin-top:28px"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Gratis auf CrazyGames spielen</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=de">Oder direkt hier auf mxroyale.com spielen</a></span></p>
 </div></section>
 </main>
 <footer>

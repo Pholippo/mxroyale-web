@@ -41,8 +41,8 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--gelb);color:var(--bg);padding:8px 12px}
 .nav{position:relative;z-index:2;padding:14px 16px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}
-.marke{font:italic 900 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:-.01em}
-.marke span{background:var(--gelb);color:var(--bg);padding:1px 6px 0;display:inline-block;transform:skewX(-10deg)}
+.marke{display:inline-block;line-height:0;text-decoration:none}
+.marke img{display:block;height:32px;width:auto}
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-weight:700;font-size:16px}
 .nav ul a{text-decoration:none;display:inline-block;padding:6px 0}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gelb)}
@@ -50,9 +50,7 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .hero-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 16%),linear-gradient(0deg,var(--bg) 2%,rgba(21,19,15,.55) 40%,rgba(21,19,15,.1) 75%)}
 .hero-inhalt{position:relative;z-index:2;align-self:end;padding:0 16px 9vh}
-.logo{display:inline-flex;flex-direction:column;line-height:.82;font-family:"Barlow Condensed",sans-serif}
-.logo .mx{font-weight:900;font-style:italic;font-size:clamp(84px,19vw,170px);letter-spacing:-.02em}
-.logo .pl{align-self:flex-start;margin-top:.05em;background:var(--gelb);color:var(--bg);font-weight:900;font-style:italic;font-size:clamp(36px,8vw,72px);padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid var(--bg);box-shadow:4px 4px 0 var(--bg)}
+.logo img{display:block;height:clamp(130px,26vw,210px);width:auto}
 h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif;text-transform:none;margin:26px 0 6px;max-width:680px}
 .claim-sub{font:600 clamp(17px,2.4vw,21px)/1.3 "Barlow Semi Condensed",sans-serif;margin:0 0 26px;color:var(--muted)}
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
@@ -184,12 +182,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 </head>
 <body>
 <a class="skip" href="#inhalt">Skip to content</a>
-<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/">MX <span>ROYALE</span></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/dirt-bike-game/" aria-current="true" title="English">EN</a></li></ul></div></nav>
+<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/"><img src="/img/logo/mxroyale-zeile-farbe-dunkel.svg" alt="MX Royale" width="201" height="32"></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/dirt-bike-game/" aria-current="true" title="English">EN</a></li></ul></div></nav>
 <main id="inhalt">
 <section class="seitenkopf"><div class="wrap text">
   <h1>Dirt bike <span>game</span> online</h1>
   <p class="lead">MX Royale is a free dirt bike game that runs online in your browser. Pick a bike, pick a track or an open freeride map and ride – on a PC, a Mac, a phone or a tablet, with keyboard, touch or a controller. There is nothing to download and no account to create.</p>
-  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a><small class="hier-info">Same game – here with MX Royale accounts.</small></span>
+  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a></span>
 </div></section>
 <section style="padding-top:8px"><div class="wrap">
   <h2 style="font-size:clamp(28px,5vw,40px);margin:0 0 18px">The <span>tracks</span></h2>
@@ -214,7 +212,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 <section class="dunkel" id="faq"><div class="wrap faq">
   <h2>Questions & <span>answers</span></h2>
   <h3>Is there a free dirt bike game I can play online?</h3><p>Yes. MX Royale is a free dirt bike and motocross game that runs in the browser on PC, Mac, phones and tablets, with no download and no account.</p><h3>Which bikes can I ride in MX Royale?</h3><p>MX Royale has a 450 four-stroke, a 250 two-stroke and an electric bike.</p><h3>Can I do tricks without racing?</h3><p>Yes. The freeride map Dust Devil and the freestyle stadium Midnight Arena have no laps and no timer, and the trick school teaches backflips, whips and other tricks step by step.</p>
-  <p style="margin-top:28px"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a><small class="hier-info">Same game – here with MX Royale accounts.</small></span></p>
+  <p style="margin-top:28px"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a></span></p>
 </div></section>
 </main>
 <footer>

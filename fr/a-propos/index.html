@@ -49,8 +49,8 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--gelb);color:var(--bg);padding:8px 12px}
 .nav{position:relative;z-index:2;padding:14px 16px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}
-.marke{font:italic 900 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:-.01em}
-.marke span{background:var(--gelb);color:var(--bg);padding:1px 6px 0;display:inline-block;transform:skewX(-10deg)}
+.marke{display:inline-block;line-height:0;text-decoration:none}
+.marke img{display:block;height:32px;width:auto}
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-weight:700;font-size:16px}
 .nav ul a{text-decoration:none;display:inline-block;padding:6px 0}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gelb)}
@@ -58,9 +58,7 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .hero-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 16%),linear-gradient(0deg,var(--bg) 2%,rgba(21,19,15,.55) 40%,rgba(21,19,15,.1) 75%)}
 .hero-inhalt{position:relative;z-index:2;align-self:end;padding:0 16px 9vh}
-.logo{display:inline-flex;flex-direction:column;line-height:.82;font-family:"Barlow Condensed",sans-serif}
-.logo .mx{font-weight:900;font-style:italic;font-size:clamp(84px,19vw,170px);letter-spacing:-.02em}
-.logo .pl{align-self:flex-start;margin-top:.05em;background:var(--gelb);color:var(--bg);font-weight:900;font-style:italic;font-size:clamp(36px,8vw,72px);padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid var(--bg);box-shadow:4px 4px 0 var(--bg)}
+.logo img{display:block;height:clamp(130px,26vw,210px);width:auto}
 h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif;text-transform:none;margin:26px 0 6px;max-width:680px}
 .claim-sub{font:600 clamp(17px,2.4vw,21px)/1.3 "Barlow Semi Condensed",sans-serif;margin:0 0 26px;color:var(--muted)}
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
@@ -162,7 +160,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 </head>
 <body>
 <a class="skip" href="#inhalt">Aller au contenu</a>
-<nav class="nav" aria-label="Menu principal"><div class="wrap"><a class="marke" href="/fr/">MX <span>ROYALE</span></a><ul><li><a href="/fr/circuits/">Circuits</a></li><li><a href="/fr/comment-jouer/">Comment jouer</a></li><li><a href="/fr/a-propos/" aria-current="page">À propos</a></li><li class="sprachen"><a href="/about/" hreflang="en" lang="en" title="English">EN</a><a href="/de/ueber/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/es/acerca-de/" hreflang="es" lang="es" title="Español">ES</a><a href="/fr/a-propos/" aria-current="true" title="Français">FR</a><a href="/pt/sobre/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a></li></ul></div></nav>
+<nav class="nav" aria-label="Menu principal"><div class="wrap"><a class="marke" href="/fr/"><img src="/img/logo/mxroyale-zeile-farbe-dunkel.svg" alt="MX Royale" width="201" height="32"></a><ul><li><a href="/fr/circuits/">Circuits</a></li><li><a href="/fr/comment-jouer/">Comment jouer</a></li><li><a href="/fr/a-propos/" aria-current="page">À propos</a></li><li class="sprachen"><a href="/about/" hreflang="en" lang="en" title="English">EN</a><a href="/de/ueber/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/es/acerca-de/" hreflang="es" lang="es" title="Español">ES</a><a href="/fr/a-propos/" aria-current="true" title="Français">FR</a><a href="/pt/sobre/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a></li></ul></div></nav>
 <main id="inhalt">
 <section class="seitenkopf"><div class="wrap text">
   <h1>Fiche <span>MX Royale</span></h1>
@@ -171,7 +169,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
   <h2>Fonctions en bref</h2>
   <div class="tabelle"><table><tr><th scope="row">Prix</th><td>Gratuit – sans publicité ni achats dans le jeu</td></tr><tr><th scope="row">Téléchargement / installation</th><td>Aucun – fonctionne dans le navigateur</td></tr><tr><th scope="row">Navigateurs</th><td>Chrome, Edge, Firefox, Safari</td></tr><tr><th scope="row">Appareils</th><td>PC, Mac, téléphones et tablettes (paysage)</td></tr><tr><th scope="row">Commandes</th><td>Clavier (touches modifiables), tactile avec inclinaison en option, manette</td></tr><tr><th scope="row">Solo</th><td>Course contre l’IA, contre-la-montre avec fantôme, Défi du jour, Championnat, freeride, École de figures</td></tr><tr><th scope="row">Multijoueur</th><td>Courses publiques en ligne (site, CrazyGames et itch ensemble ; des bots complètent les places libres), salons avec code à 5 caractères, amis et clubs avec chat (compte)</td></tr><tr><th scope="row">Circuits</th><td>15 circuits de course + 2 cartes freeride, dont 2 circuits de supercross</td></tr><tr><th scope="row">Grille</th><td>Jusqu’à 12 pilotes (toi + IA)</td></tr><tr><th scope="row">Figures</th><td>Whips, scrubs, backflips, Superman, Nac-Nac, Can-Can, heel clicker, seat grab, cliffhanger</td></tr><tr><th scope="row">Motos</th><td>450 quatre-temps, 250 deux-temps et électrique</td></tr><tr><th scope="row">Aides</th><td>Cinq niveaux : Débutant, Normal, Sport, Pro, Sim</td></tr><tr><th scope="row">Langues</th><td>Anglais, allemand, espagnol, français, portugais du Brésil</td></tr><tr><th scope="row">Compte</th><td>Facultatif</td></tr><tr><th scope="row">Statut</th><td>Bêta ouverte depuis le 26 novembre 2026</td></tr><tr><th scope="row">Développement</th><td>Trois élèves autrichiens</td></tr><tr><th scope="row">Site web</th><td>mxroyale.com</td></tr><tr><th scope="row">Jouer</th><td>play.mxroyale.com</td></tr></table></div>
   <p style="margin-top:32px">Plus : <a href="/fr/circuits/">tous les circuits</a> · <a href="/fr/comment-jouer/">comment jouer</a> · <a href="/press/">kit presse (en anglais)</a></p>
-  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Joue gratuitement sur CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=fr">Ou joue ici sur mxroyale.com</a><small class="hier-info">Le même jeu, ici avec un compte MX Royale.</small></span>
+  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Joue gratuitement sur CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/?lang=fr">Ou joue ici sur mxroyale.com</a></span>
 </div></section>
 </main>
 <footer>

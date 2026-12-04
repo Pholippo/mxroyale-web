@@ -49,8 +49,8 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--gelb);color:var(--bg);padding:8px 12px}
 .nav{position:relative;z-index:2;padding:14px 16px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}
-.marke{font:italic 900 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:-.01em}
-.marke span{background:var(--gelb);color:var(--bg);padding:1px 6px 0;display:inline-block;transform:skewX(-10deg)}
+.marke{display:inline-block;line-height:0;text-decoration:none}
+.marke img{display:block;height:32px;width:auto}
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-weight:700;font-size:16px}
 .nav ul a{text-decoration:none;display:inline-block;padding:6px 0}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gelb)}
@@ -58,9 +58,7 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .hero-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 16%),linear-gradient(0deg,var(--bg) 2%,rgba(21,19,15,.55) 40%,rgba(21,19,15,.1) 75%)}
 .hero-inhalt{position:relative;z-index:2;align-self:end;padding:0 16px 9vh}
-.logo{display:inline-flex;flex-direction:column;line-height:.82;font-family:"Barlow Condensed",sans-serif}
-.logo .mx{font-weight:900;font-style:italic;font-size:clamp(84px,19vw,170px);letter-spacing:-.02em}
-.logo .pl{align-self:flex-start;margin-top:.05em;background:var(--gelb);color:var(--bg);font-weight:900;font-style:italic;font-size:clamp(36px,8vw,72px);padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid var(--bg);box-shadow:4px 4px 0 var(--bg)}
+.logo img{display:block;height:clamp(130px,26vw,210px);width:auto}
 h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif;text-transform:none;margin:26px 0 6px;max-width:680px}
 .claim-sub{font:600 clamp(17px,2.4vw,21px)/1.3 "Barlow Semi Condensed",sans-serif;margin:0 0 26px;color:var(--muted)}
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
@@ -174,7 +172,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 </head>
 <body>
 <a class="skip" href="#inhalt">Skip to content</a>
-<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/">MX <span>ROYALE</span></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/tracks/sandglass-canyon-gp/" aria-current="true" title="English">EN</a><a href="/de/strecken/sandglass-canyon-gp/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/es/pistas/sandglass-canyon-gp/" hreflang="es" lang="es" title="Español">ES</a><a href="/fr/circuits/sandglass-canyon-gp/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/pt/pistas/sandglass-canyon-gp/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a></li></ul></div></nav>
+<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/"><img src="/img/logo/mxroyale-zeile-farbe-dunkel.svg" alt="MX Royale" width="201" height="32"></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/tracks/sandglass-canyon-gp/" aria-current="true" title="English">EN</a><a href="/de/strecken/sandglass-canyon-gp/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/es/pistas/sandglass-canyon-gp/" hreflang="es" lang="es" title="Español">ES</a><a href="/fr/circuits/sandglass-canyon-gp/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/pt/pistas/sandglass-canyon-gp/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a></li></ul></div></nav>
 <main id="inhalt">
 <section class="seitenkopf"><div class="wrap">
   <p class="klein" style="margin:0 0 10px"><a href="/tracks/">← All tracks</a></p>
@@ -197,7 +195,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
   <ul class="strecken"><li><a href="/tracks/pine-ridge-gp/"><img src="/img/tracks/pine-ridge-gp-480.webp" srcset="/img/tracks/pine-ridge-gp-320.webp 320w, /img/tracks/pine-ridge-gp-480.webp 480w" sizes="(max-width:560px) 46vw, 340px" width="480" height="270" alt="Bermed turn on a pine forest Grand Prix track – Pine Ridge GP in MX Royale" loading="lazy" decoding="async"><div><h3>Pine Ridge GP</h3><span class="tag">Hard</span><span class="tag grau">Grand Prix</span><p>A long forest Grand Prix up a ridge, with Horsepower Hill, the Stump Double and the Ridge Double.</p></div></a></li><li><a href="/tracks/highcrest-valley-gp/"><img src="/img/tracks/highcrest-valley-gp-480.webp" srcset="/img/tracks/highcrest-valley-gp-320.webp 320w, /img/tracks/highcrest-valley-gp-480.webp 480w" sizes="(max-width:560px) 46vw, 340px" width="480" height="270" alt="Rider in the air next to a stone arch above a mountain valley – Highcrest Valley GP in MX Royale" loading="lazy" decoding="async"><div><h3>Highcrest Valley GP</h3><span class="tag">Hard</span><span class="tag grau">Mountain</span><p>A long, fast mountain GP with 38 m of elevation, limestone slabs, switchbacks and a waterfall.</p></div></a></li><li><a href="/tracks/canopy-hollow/"><img src="/img/tracks/canopy-hollow-480.webp" srcset="/img/tracks/canopy-hollow-320.webp 320w, /img/tracks/canopy-hollow-480.webp 480w" sizes="(max-width:560px) 46vw, 340px" width="480" height="270" alt="Rider on a red dirt rainforest track with spectators – Canopy Hollow in MX Royale" loading="lazy" decoding="async"><div><h3>Canopy Hollow</h3><span class="tag">Hard</span><span class="tag grau">Rainforest</span><p>Rainforest in a hollow: canyon gap, suspension bridge, tree tunnel, waterfall and a dragon’s back.</p></div></a></li><li><a href="/tracks/tidewater-flats/"><img src="/img/tracks/tidewater-flats-480.webp" srcset="/img/tracks/tidewater-flats-320.webp 320w, /img/tracks/tidewater-flats-480.webp 480w" sizes="(max-width:560px) 46vw, 340px" width="480" height="270" alt="Rider scrubbing a jump on a beach track with palm trees – Tidewater Flats in MX Royale" loading="lazy" decoding="async"><div><h3>Tidewater Flats</h3><span class="tag">Hard</span><span class="tag grau">Beach</span><p>A technical sand GP on the coast at low tide, with a creek gap and a ride through a shipwreck.</p></div></a></li></ul>
   <a class="mehr" href="/tracks/">All tracks in detail →</a>
 </div></section>
-<section><div class="wrap"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a><small class="hier-info">Same game – here with MX Royale accounts.</small></span></div></section>
+<section><div class="wrap"><span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a></span></div></section>
 </main>
 <footer>
   <div class="wrap">

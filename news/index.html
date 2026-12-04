@@ -44,8 +44,8 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--gelb);color:var(--bg);padding:8px 12px}
 .nav{position:relative;z-index:2;padding:14px 16px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px}
-.marke{font:italic 900 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:-.01em}
-.marke span{background:var(--gelb);color:var(--bg);padding:1px 6px 0;display:inline-block;transform:skewX(-10deg)}
+.marke{display:inline-block;line-height:0;text-decoration:none}
+.marke img{display:block;height:32px;width:auto}
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0;font-weight:700;font-size:16px}
 .nav ul a{text-decoration:none;display:inline-block;padding:6px 0}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gelb)}
@@ -53,9 +53,7 @@ p a,li a,td a,dd a{color:var(--gelb)}
 .hero-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:0}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 16%),linear-gradient(0deg,var(--bg) 2%,rgba(21,19,15,.55) 40%,rgba(21,19,15,.1) 75%)}
 .hero-inhalt{position:relative;z-index:2;align-self:end;padding:0 16px 9vh}
-.logo{display:inline-flex;flex-direction:column;line-height:.82;font-family:"Barlow Condensed",sans-serif}
-.logo .mx{font-weight:900;font-style:italic;font-size:clamp(84px,19vw,170px);letter-spacing:-.02em}
-.logo .pl{align-self:flex-start;margin-top:.05em;background:var(--gelb);color:var(--bg);font-weight:900;font-style:italic;font-size:clamp(36px,8vw,72px);padding:.06em .3em 0;transform:skewX(-10deg);border:3px solid var(--bg);box-shadow:4px 4px 0 var(--bg)}
+.logo img{display:block;height:clamp(130px,26vw,210px);width:auto}
 h1.claim{font:700 clamp(22px,3.6vw,30px)/1.25 "Barlow Semi Condensed",sans-serif;text-transform:none;margin:26px 0 6px;max-width:680px}
 .claim-sub{font:600 clamp(17px,2.4vw,21px)/1.3 "Barlow Semi Condensed",sans-serif;margin:0 0 26px;color:var(--muted)}
 .los{display:inline-block;background:var(--gelb);color:var(--bg);text-decoration:none;font:italic 900 clamp(26px,5vw,36px) "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 40px 12px;transform:skewX(-8deg);box-shadow:5px 5px 0 #000;transition:transform .12s}
@@ -185,13 +183,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--gelb);text-decoration:u
 </head>
 <body>
 <a class="skip" href="#inhalt">Skip to content</a>
-<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/">MX <span>ROYALE</span></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/news/" aria-current="true" title="English">EN</a><a href="/de/neuigkeiten/" hreflang="de" lang="de" title="Deutsch">DE</a></li></ul></div></nav>
+<nav class="nav" aria-label="Main"><div class="wrap"><a class="marke" href="/"><img src="/img/logo/mxroyale-zeile-farbe-dunkel.svg" alt="MX Royale" width="201" height="32"></a><ul><li><a href="/tracks/">Tracks</a></li><li><a href="/how-to-play/">How to play</a></li><li><a href="/about/">About</a></li><li class="sprachen"><a href="/news/" aria-current="true" title="English">EN</a><a href="/de/neuigkeiten/" hreflang="de" lang="de" title="Deutsch">DE</a></li></ul></div></nav>
 <main id="inhalt">
 <section class="seitenkopf"><div class="wrap text">
   <h1>News &amp; <span>updates</span></h1>
   <p class="klein"><a href="/news/feed.xml">Atom feed</a></p>
   <article id="friends-clubs-public-races" style="margin:0 0 36px"><p class="klein" style="margin:0"><time datetime="2026-12-03">2026-12-03</time></p><h2 style="font-size:clamp(26px,4.5vw,36px);margin:6px 0 10px">Friends, clubs and public races</h2><p>The biggest update of the beta so far. In a public race you now ride with real players from mxroyale.com, CrazyGames and itch at the same time; when the gate is not full, bots marked BOT take the empty spots. With a free account you can add friends with a friend code, chat with them and start or join a club – the club tag shows in front of your name. All three platforms now share one leaderboard, the start screen shows your Daily Challenge streak, and on your first laps soft fences and a brake hint help new riders through the first corners. Chat is filtered, and players can be reported and blocked.</p></article><article id="website-five-languages" style="margin:0 0 36px"><p class="klein" style="margin:0"><time datetime="2026-11-27">2026-11-27</time></p><h2 style="font-size:clamp(26px,4.5vw,36px);margin:6px 0 10px">Website in five languages, new screenshots and a press kit</h2><p>mxroyale.com now has pages in English, German, Spanish, French and Brazilian Portuguese – the same five languages as the game. Every track has a new in-game screenshot, and the press page has a downloadable press kit with logo, key art, eight screenshots and a fact sheet. In the game, the track menu now shows real shots of each track and the time-trial leaderboard got a new look.</p></article><article id="open-beta" style="margin:0 0 36px"><p class="klein" style="margin:0"><time datetime="2026-11-26">2026-11-26</time></p><h2 style="font-size:clamp(26px,4.5vw,36px);margin:6px 0 10px">Open beta: MX Royale is live</h2><p>MX Royale is now open to everyone at play.mxroyale.com – free, in the browser, with no download and no account needed. The open beta starts with 15 race tracks and 2 freeride maps, races against AI riders, time trial with ghosts, the Daily Challenge, a Championship, the trick school and online races with friends via room code. Found a bug? Write to feedback@mxroyale.com.</p></article>
-  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a><small class="hier-info">Same game – here with MX Royale accounts.</small></span>
+  <span class="wege"><a class="los cg" href="https://www.crazygames.com/game/mx-royale?utm_source=mxroyale.com&amp;utm_medium=website&amp;utm_campaign=play_button" rel="noopener">Play free on CrazyGames</a><a class="hier spiel" href="https://play.mxroyale.com/">Or play here on mxroyale.com</a></span>
 </div></section>
 </main>
 <footer>
