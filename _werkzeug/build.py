@@ -425,8 +425,7 @@ def tx(lang, key, **mehr):
 def ride(lang, extra=''):
     """Spielwege: groß CrazyGames (Haupt-Weg), darunter kleiner die eigene Version (a.spiel → SCRIPT setzt die Adresse)."""
     return (f'<span class="wege"><a class="los cg{extra}" href="{CG}{CG_UTM}" rel="noopener">{TX[lang]["ride_cg"]}</a>'
-            f'<a class="hier spiel" href="{PLAY}{PLAY_Q[lang]}">{TX[lang]["ride_hier"]}</a>'
-            f'<small class="hier-info">{TX[lang]["ride_hier_info"]}</small></span>')
+            f'<a class="hier spiel" href="{PLAY}{PLAY_Q[lang]}">{TX[lang]["ride_hier"]}</a></span>')
 
 
 def sprachlinks(lang, pfad, lang_codes=True):
@@ -625,8 +624,6 @@ def diff_tag(t, lang):
 # ── Startseite ─────────────────────────────────────────────────────────────────────────────────────
 def startseite(lang):
     pfad = PFAD[lang]['home']
-    c = ctx(lang)
-    karten_html = ''.join(f'<div class="karte"><b>{e(k.format(**c))}</b><p>{e(v.format(**c))}</p></div>' for k, v in TX[lang]['karten'])
     strecken = ''.join(
         f'<li><a href="{strecke_link(t, lang)}">{img(t, lang=lang)}<div><h3>{e(t["name"])}</h3>{diff_tag(t, lang)}'
         f'<p>{e(t_kurz(t, lang))}</p></div></a></li>' for t in TRACKS)
@@ -640,20 +637,11 @@ def startseite(lang):
       <h1 class="claim">{e(tx(lang, 'claim'))}</h1>
       <p class="claim-sub">{e(tx(lang, 'claim_sub'))}</p>
       {ride(lang)}
-      <p class="klein">{e(tx(lang, 'klein'))}</p>
     </div>
   </div>
 </header>
 
 <main>
-<section>
-  <div class="wrap">
-    <h2>{tx(lang, 'h_get')}</h2>
-    <p class="lead">{e(tx(lang, 'get_lead'))}</p>
-    <div class="karten">{karten_html}</div>
-  </div>
-</section>
-
 <section class="dunkel" id="tracks">
   <div class="wrap">
     <h2>{tx(lang, 'h_tracks')}</h2>
