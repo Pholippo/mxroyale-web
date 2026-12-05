@@ -8,7 +8,7 @@ Last updated: 2026-12-03
 
 ## Facts
 
-- Price: free, no in-game purchases. No ads on mxroyale.com (CrazyGames shows its own ads).
+- Price: free, no in-game purchases. No ads on mxroyale.com (the CrazyGames version shows ads between races; the team receives a share).
 - Platform: web browser (Chrome, Edge, Firefox, Safari) on PC, Mac, phones and tablets. No download, no install.
 - Controls: keyboard (remappable), touch controls in landscape with optional tilt steering, gamepad.
 - Modes: race vs. up to 11 AI riders, time trial with ghost and medal times, Daily Challenge with day streak, Championship (4 races), freeride, trick school, public online races (real players from mxroyale.com, CrazyGames and itch together; bots marked BOT fill empty spots), races with friends via a 5-character room code.
@@ -19,7 +19,7 @@ Last updated: 2026-12-03
 - Languages: English, German, Spanish, French, Brazilian Portuguese.
 - Account: optional; guests can ride every mode, including public races. Friends and clubs need an account.
 - Status: open beta since 2026-11-26.
-- Developer: three students from Austria (hobby project).
+- Developer: three students from Austria (independent project).
 - Play: on CrazyGames https://www.crazygames.com/game/mx-royale or directly at https://play.mxroyale.com/
 - Social: TikTok, Instagram and YouTube as @mxroyalegame.
 
@@ -65,7 +65,7 @@ Whip: steer in just before the lip, hold in the air, let go about half a second 
 
 ### Is MX Royale free?
 
-Yes, MX Royale is completely free to play, with no in-game purchases. The version here on mxroyale.com has no ads; on CrazyGames, the site shows its own ads.
+Yes, MX Royale is completely free to play, with no in-game purchases. The version here on mxroyale.com has no ads. The CrazyGames version shows ads between races, never while you ride; we receive a share of that ad revenue.
 
 ### Is there a free motocross game I can play online without downloading?
 
@@ -109,7 +109,7 @@ MX Bikes and MX vs ATV are games you download for PC or consoles. MX Royale is a
 
 ### Who makes MX Royale?
 
-MX Royale is made by three students from Austria who ride motocross themselves. It is a hobby project in open beta.
+MX Royale is made by three students from Austria who ride motocross themselves. It is an independent project in open beta.
 
 ## Pages
 

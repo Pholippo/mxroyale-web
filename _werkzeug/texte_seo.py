@@ -263,7 +263,7 @@ THEMEN = {
 <p>Fahr Rennen gegen bis zu 11 KI-Fahrer, eine Meisterschaft über vier Rennen oder Zeitfahren gegen deinen eigenen Geist. Für Online-Rennen erstellt einer einen Raum und schickt den 5-stelligen Code an die anderen. Mehr über Rennen, Supercross und Tricks steht auf der Seite zum <a href="/de/motocross-spiel/">Motocross-Spiel</a>.</p>
 """,
         faq=[('Brauche ich für das Motorrad-Spiel einen Download?', 'Nein. MX Royale ist ein kostenloses Motocross-Spiel, das im Browser am PC und am Handy läuft, ohne Download, ohne Installation und ohne Konto.'),
-             ('Kostet das Motorrad-Spiel etwas?', 'Nein, MX Royale ist komplett kostenlos und hat keine In-Game-Käufe. Auf mxroyale.com gibt es keine Werbung, auf CrazyGames zeigt die Seite ihre eigene Werbung.'),
+             ('Kostet das Motorrad-Spiel etwas?', 'Nein, MX Royale ist komplett kostenlos und hat keine In-Game-Käufe. Auf mxroyale.com gibt es keine Werbung; die Version auf CrazyGames zeigt zwischen den Rennen Werbung.'),
              ('Kann ich am Handy Motorrad fahren?', 'Ja, MX Royale läuft am Handy und Tablet im Querformat mit Touch-Steuerung und auf Wunsch Neige-Steuerung.')],
     ),
     'mxde': dict(
